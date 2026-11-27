@@ -100,27 +100,35 @@ def last_two_closes(symbols: list[str]) -> dict[str, dict]:
     return out
 
 
-def latest_quote(symbol: str) -> dict:
-    """Latest price vs previous close, for futures that trade overnight."""
-    info = yf.Ticker(symbol).fast_info
-    last, prev = float(info["last_price"]), float(info["previous_close"])
-    return {"last": round(last, 2), "prev_close": round(prev, 2), "change_pct": pct(last, prev)}
+def latest_quote(symbol: str, digits: int = 2) -> dict:
+    """Latest price vs the previous daily close, for instruments that trade
+    around the clock (futures, FX). The last daily bar is the session in progress."""
+    closes = yf.Ticker(symbol).history(period="10d", interval="1d", auto_adjust=False)["Close"].dropna()
+    if len(closes) < 2:
+        raise ValueError("not enough data")
+    last, prev = float(closes.iloc[-1]), float(closes.iloc[-2])
+    return {
+        "last": round(last, digits),
+        "prev_close": round(prev, digits),
+        "change_pct": pct(last, prev),
+        "prev_close_date": closes.index[-2].date().isoformat(),
+    }
 
 
 def fetch_markets() -> dict:
-    named = {**INDICES, **FX}
-    closes = last_two_closes(list(named.values()))
+    closes = last_two_closes(list(INDICES.values()))
     indices = {name: closes[sym] | {"symbol": sym} for name, sym in INDICES.items()}
-    fx = {name: closes[sym] | {"symbol": sym} for name, sym in FX.items()}
 
-    futures = {}
-    for name, sym in FUTURES.items():
-        try:
-            futures[name] = latest_quote(sym) | {"symbol": sym}
-        except Exception as exc:  # noqa: BLE001
-            futures[name] = {"symbol": sym, "error": f"{type(exc).__name__}: {exc}"}
+    def quotes(table: dict, digits: int) -> dict:
+        out = {}
+        for name, sym in table.items():
+            try:
+                out[name] = latest_quote(sym, digits) | {"symbol": sym}
+            except Exception as exc:  # noqa: BLE001
+                out[name] = {"symbol": sym, "error": f"{type(exc).__name__}: {exc}"}
+        return out
 
-    return {"indices": indices, "futures": futures, "fx": fx}
+    return {"indices": indices, "futures": quotes(FUTURES, 2), "fx": quotes(FX, 4)}
 
 
 def fetch_watchlist() -> dict:

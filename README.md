@@ -6,7 +6,7 @@ and only uses web search for news and for explaining market moves.
 
 | Block | Source | Notes |
 |---|---|---|
-| `markets` | Yahoo Finance (yfinance) | S&P 500, Nasdaq, Dow prior-session close; futures; EUR/USD |
+| `markets` | Yahoo Finance (yfinance) | S&P 500, Nasdaq, Dow prior-session close; futures (vs previous settle); EUR/USD |
 | `watchlist` | Yahoo Finance | Close-to-close change for every ticker; `movers` = moves over 4% |
 | `crypto` | CoinGecko | BTC, ETH, SOL price and 24h change |
 | `weather` | Open-Meteo | Torres Vedras, today and tomorrow |
