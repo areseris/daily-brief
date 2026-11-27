@@ -21,11 +21,20 @@ from zoneinfo import ZoneInfo
 
 import requests
 import yfinance as yf
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 LISBON = ZoneInfo("Europe/Lisbon")
 OUT_DIR = Path(__file__).parent / "data"
 TIMEOUT = 20
 UA = {"User-Agent": "daily-brief-fetcher/1.0"}
+
+HTTP = requests.Session()
+HTTP.headers.update(UA)
+HTTP.mount("https://", HTTPAdapter(max_retries=Retry(
+    total=4, connect=4, read=4, backoff_factor=3,
+    status_forcelist=(429, 500, 502, 503, 504), allowed_methods=("GET",),
+)))
 
 MOVE_THRESHOLD = 4.0
 
@@ -158,7 +167,7 @@ def fetch_watchlist() -> dict:
 
 
 def fetch_crypto() -> dict:
-    resp = requests.get(
+    resp = HTTP.get(
         "https://api.coingecko.com/api/v3/simple/price",
         params={
             "ids": ",".join(CRYPTO.values()),
@@ -166,7 +175,7 @@ def fetch_crypto() -> dict:
             "include_24hr_change": "true",
             "include_last_updated_at": "true",
         },
-        headers=UA, timeout=TIMEOUT,
+        timeout=TIMEOUT,
     )
     resp.raise_for_status()
     data = resp.json()
@@ -189,7 +198,7 @@ def fetch_crypto() -> dict:
 
 def fetch_weather() -> dict:
     lat, lon = TORRES_VEDRAS
-    resp = requests.get(
+    resp = HTTP.get(
         "https://api.open-meteo.com/v1/forecast",
         params={
             "latitude": lat, "longitude": lon, "timezone": "Europe/Lisbon",
@@ -201,7 +210,7 @@ def fetch_weather() -> dict:
                 "wind_direction_10m_dominant", "sunrise", "sunset",
             ]),
         },
-        headers=UA, timeout=TIMEOUT,
+        timeout=TIMEOUT,
     )
     resp.raise_for_status()
     d = resp.json()["daily"]
@@ -225,9 +234,9 @@ def fetch_weather() -> dict:
 
 
 def fetch_ipma_warnings() -> dict:
-    resp = requests.get(
+    resp = HTTP.get(
         "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json",
-        headers=UA, timeout=TIMEOUT,
+        timeout=TIMEOUT,
     )
     resp.raise_for_status()
     now = datetime.now(timezone.utc)
