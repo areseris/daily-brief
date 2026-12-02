@@ -55,7 +55,7 @@ SECTIONS = {
             ("Hugging Face", "https://huggingface.co/blog/feed.xml"),
             ("The Verge AI", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
             ("MIT Tech Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed"),
-            ("Google News", gnews("LLM OR \"large language model\" OR \"AI model\" release")),
+            ("Ars Technica AI", "https://arstechnica.com/ai/feed/"),
         ],
     },
     "labs": {
@@ -75,7 +75,9 @@ SECTIONS = {
             ("Node.js", "https://github.com/nodejs/node/releases.atom"),
             ("Python", "https://github.com/python/cpython/tags.atom"),
             ("Git", "https://github.com/git/git/tags.atom"),
-            ("Google News", gnews("software release OR \"new version\" Windows OR Android OR iOS OR Chrome")),
+            ("Chrome", "https://github.com/chromium/chromium/tags.atom"),
+            ("Kotlin", "https://github.com/JetBrains/kotlin/releases.atom"),
+            ("Android Studio", "https://developer.android.com/feeds/androidstudio-releases.xml"),
         ],
     },
 }
