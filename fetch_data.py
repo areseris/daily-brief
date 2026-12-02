@@ -15,7 +15,7 @@ from __future__ import annotations
 import json
 import sys
 import traceback
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -23,6 +23,9 @@ import requests
 import yfinance as yf
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
+
+from news import collect_section, mover_news, upcoming_earnings
+from render import CSS, markets_html, movers_html, weather_html
 
 LISBON = ZoneInfo("Europe/Lisbon")
 OUT_DIR = Path(__file__).parent / "data"
@@ -59,6 +62,7 @@ VDE VGT VRT XOM ZS CNQ CTAS E EQNR MPC NRG ORCL PWR QTUM SHEL SPCX TDG
 """.split()
 
 CRYPTO = {"BTC": "bitcoin", "ETH": "ethereum", "SOL": "solana"}
+CRYPTO_NAMES = {"BTC": "Bitcoin", "ETH": "Ethereum", "SOL": "Solana"}
 
 TORRES_VEDRAS = (39.0911, -9.2586)
 IPMA_AREA = "LSB"
@@ -276,6 +280,65 @@ def run(block: str, fn) -> dict:
         return {"error": f"{type(exc).__name__}: {exc}"}
 
 
+def build_brief(payload: dict, now_utc: datetime) -> dict:
+    """Compact file the Daily Brief reads: prebuilt HTML blocks, today's headlines,
+    and which sections to include on this weekday."""
+    now_lisbon = now_utc.astimezone(LISBON)
+    weekday = now_lisbon.weekday()  # Mon=0
+    monday = weekday == 0
+    since = now_utc - timedelta(hours=84 if monday else 36)
+    since_releases = now_utc - timedelta(hours=96 if monday else 48)
+    sections_today = {
+        "pt_news": True,
+        "housing": weekday in (0, 3),
+        "immigration_tax": weekday in (0, 3),
+        "ai": True,
+        "labs": True,
+        "software": weekday < 5,
+    }
+    news = {}
+    for key, on in sections_today.items():
+        if not on:
+            news[key] = {"skipped": True}
+            continue
+        news[key] = run(key, lambda k=key: collect_section(
+            HTTP, k, since_releases if k == "software" else since))
+
+    wl, crypto = payload["watchlist"], payload["crypto"]
+    stock_movers = [] if "error" in wl else wl["movers"]
+    crypto_movers = [] if "error" in crypto else crypto["movers"]
+    mover_headlines: dict[str, list] = {}
+    for r in stock_movers:
+        mover_headlines[r["ticker"]] = mover_news(HTTP, r["ticker"], yahoo_symbol(r["ticker"]), since)
+    for r in crypto_movers:
+        mover_headlines[r["ticker"]] = mover_news(HTTP, r["ticker"], "", since, crypto_name=CRYPTO_NAMES[r["ticker"]])
+
+    earnings = run("earnings", lambda: {"next_7_days": upcoming_earnings(WATCHLIST, yahoo_symbol)})
+
+    failed = [k for k in ("markets", "watchlist", "crypto", "weather", "ipma_warnings") if "error" in payload[k]]
+    return {
+        "brief_date": payload["brief_date"],
+        "weekday": now_lisbon.strftime("%A"),
+        "generated_at_lisbon": payload["generated_at_lisbon"],
+        "blocks_failed": failed,
+        "sections_today": sections_today,
+        "css": CSS,
+        "html": {
+            "markets": "" if "markets" in failed else markets_html(payload["markets"]),
+            "weather": "" if "weather" in failed else weather_html(payload["weather"], payload["ipma_warnings"] if "ipma_warnings" not in failed else {"error": "x"}),
+            "movers": movers_html(stock_movers, crypto_movers, mover_headlines),
+        },
+        "watchlist": {
+            "session_date": None if "watchlist" in failed else wl["session_date"],
+            "threshold_pct": MOVE_THRESHOLD,
+            "no_movers": not stock_movers and not crypto_movers and not {"watchlist", "crypto"} & set(failed),
+            "mover_headlines": mover_headlines,
+        },
+        "earnings_next_7_days": earnings.get("next_7_days", []),
+        "news": news,
+    }
+
+
 def main() -> int:
     now_utc = datetime.now(timezone.utc)
     payload = {
@@ -294,6 +357,12 @@ def main() -> int:
     text = json.dumps(payload, indent=2, ensure_ascii=False)
     (OUT_DIR / "latest.json").write_text(text, encoding="utf-8")
     (OUT_DIR / f"{payload['brief_date']}.json").write_text(text, encoding="utf-8")
+    try:
+        brief = build_brief(payload, now_utc)
+        (OUT_DIR / "brief.json").write_text(json.dumps(brief, indent=1, ensure_ascii=False), encoding="utf-8")
+    except Exception:  # noqa: BLE001
+        traceback.print_exc()
+        print("brief.json failed; latest.json still written")
     print(f"wrote data/latest.json; failed blocks: {payload['errors'] or 'none'}")
     return 1 if len(payload["errors"]) == 5 else 0
 

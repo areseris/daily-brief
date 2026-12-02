@@ -4,7 +4,7 @@ on:
   schedule:
     # GitHub cron is UTC only. 05:05 UTC = 05:05 Lisbon in winter, 06:05 in summer,
     # so the file is ready before the 06:48 Lisbon brief year-round.
-    - cron: "5 5 * * *"
+    - cron: "5 5 * * 1-5"
   workflow_dispatch:
 
 permissions:
