@@ -1,0 +1,977 @@
+{
+  "generated_at_utc": "2026-12-02T11:07:59+00:00",
+  "generated_at_lisbon": "2026-12-02T11:07:59+00:00",
+  "brief_date": "2026-12-02",
+  "markets": {
+    "indices": {
+      "S&P 500": {
+        "close": 7404.2002,
+        "prev_close": 7344.73,
+        "change_pct": 0.81,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30",
+        "symbol": "^GSPC"
+      },
+      "Nasdaq Composite": {
+        "close": 24800.0508,
+        "prev_close": 24479.2109,
+        "change_pct": 1.31,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30",
+        "symbol": "^IXIC"
+      },
+      "Dow Jones": {
+        "close": 50935.3281,
+        "prev_close": 50823.7305,
+        "change_pct": 0.22,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30",
+        "symbol": "^DJI"
+      }
+    },
+    "futures": {
+      "S&P 500 futures": {
+        "last": 7399.5,
+        "prev_close": 7415.25,
+        "change_pct": -0.21,
+        "prev_close_date": "2026-12-01",
+        "symbol": "ES=F"
+      },
+      "Nasdaq 100 futures": {
+        "last": 27287.75,
+        "prev_close": 27563.25,
+        "change_pct": -1.0,
+        "prev_close_date": "2026-12-01",
+        "symbol": "NQ=F"
+      },
+      "Dow futures": {
+        "last": 51171.0,
+        "prev_close": 50980.0,
+        "change_pct": 0.37,
+        "prev_close_date": "2026-12-01",
+        "symbol": "YM=F"
+      }
+    },
+    "fx": {
+      "EUR/USD": {
+        "last": 1.0861,
+        "prev_close": 1.0883,
+        "change_pct": -0.2,
+        "prev_close_date": "2026-12-01",
+        "symbol": "EURUSD=X"
+      }
+    }
+  },
+  "watchlist": {
+    "threshold_pct": 4.0,
+    "session_date": "2026-12-01",
+    "stale": [],
+    "movers": [
+      {
+        "ticker": "BE",
+        "close": 227.22,
+        "prev_close": 192.42,
+        "change_pct": 18.09,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "GEMI",
+        "close": 1.55,
+        "prev_close": 1.39,
+        "change_pct": 11.51,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "RGTI",
+        "close": 9.92,
+        "prev_close": 8.91,
+        "change_pct": 11.34,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "PWR",
+        "close": 652.43,
+        "prev_close": 596.25,
+        "change_pct": 9.42,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "DOCN",
+        "close": 83.71,
+        "prev_close": 76.93,
+        "change_pct": 8.81,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "QBTS",
+        "close": 8.8,
+        "prev_close": 8.12,
+        "change_pct": 8.37,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "DDOG",
+        "close": 184.87,
+        "prev_close": 170.86,
+        "change_pct": 8.2,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "VRT",
+        "close": 202.65,
+        "prev_close": 187.74,
+        "change_pct": 7.94,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "ANET",
+        "close": 195.71,
+        "prev_close": 182.13,
+        "change_pct": 7.46,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "RKLB",
+        "close": 58.19,
+        "prev_close": 54.27,
+        "change_pct": 7.22,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "HOOD",
+        "close": 73.83,
+        "prev_close": 69.31,
+        "change_pct": 6.52,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "ETN",
+        "close": 351.36,
+        "prev_close": 330.46,
+        "change_pct": 6.32,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "MU",
+        "close": 731.58,
+        "prev_close": 690.46,
+        "change_pct": 5.96,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "CEG",
+        "close": 253.43,
+        "prev_close": 239.7,
+        "change_pct": 5.73,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "NRG",
+        "close": 101.53,
+        "prev_close": 96.1,
+        "change_pct": 5.65,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "BMNR",
+        "close": 14.21,
+        "prev_close": 13.46,
+        "change_pct": 5.57,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "AVGO",
+        "close": 341.86,
+        "prev_close": 324.3,
+        "change_pct": 5.41,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "KLAC",
+        "close": 152.66,
+        "prev_close": 145.97,
+        "change_pct": 4.58,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "ARQQ",
+        "close": 15.6,
+        "prev_close": 16.34,
+        "change_pct": -4.53,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      }
+    ],
+    "all": [
+      {
+        "ticker": "AAPL",
+        "close": 351.19,
+        "prev_close": 354.0,
+        "change_pct": -0.79,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "ABBV",
+        "close": 284.83,
+        "prev_close": 291.1,
+        "change_pct": -2.15,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "AFL",
+        "close": 124.61,
+        "prev_close": 126.28,
+        "change_pct": -1.32,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "AMZN",
+        "close": 262.48,
+        "prev_close": 258.74,
+        "change_pct": 1.45,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "ANET",
+        "close": 195.71,
+        "prev_close": 182.13,
+        "change_pct": 7.46,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "APO",
+        "close": 123.53,
+        "prev_close": 123.58,
+        "change_pct": -0.04,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "ARQQ",
+        "close": 15.6,
+        "prev_close": 16.34,
+        "change_pct": -4.53,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "ASML",
+        "close": 1332.5,
+        "prev_close": 1316.13,
+        "change_pct": 1.24,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "AVGO",
+        "close": 341.86,
+        "prev_close": 324.3,
+        "change_pct": 5.41,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "AXP",
+        "close": 314.51,
+        "prev_close": 315.85,
+        "change_pct": -0.42,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "BE",
+        "close": 227.22,
+        "prev_close": 192.42,
+        "change_pct": 18.09,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "BKR",
+        "close": 49.52,
+        "prev_close": 47.89,
+        "change_pct": 3.4,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "BMNR",
+        "close": 14.21,
+        "prev_close": 13.46,
+        "change_pct": 5.57,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "BRK.B",
+        "close": 573.72,
+        "prev_close": 574.12,
+        "change_pct": -0.07,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "BROS",
+        "close": 36.63,
+        "prev_close": 36.94,
+        "change_pct": -0.84,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "BX",
+        "close": 120.8,
+        "prev_close": 121.71,
+        "change_pct": -0.75,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "CAT",
+        "close": 590.01,
+        "prev_close": 572.28,
+        "change_pct": 3.1,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "CAVA",
+        "close": 57.78,
+        "prev_close": 56.77,
+        "change_pct": 1.78,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "CCJ",
+        "close": 66.53,
+        "prev_close": 65.64,
+        "change_pct": 1.36,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "CEG",
+        "close": 253.43,
+        "prev_close": 239.7,
+        "change_pct": 5.73,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "COP",
+        "close": 140.0,
+        "prev_close": 138.48,
+        "change_pct": 1.1,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "COST",
+        "close": 1077.0601,
+        "prev_close": 1079.73,
+        "change_pct": -0.25,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "CRWD",
+        "close": 232.97,
+        "prev_close": 235.24,
+        "change_pct": -0.96,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "DDOG",
+        "close": 184.87,
+        "prev_close": 170.86,
+        "change_pct": 8.2,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "DHI",
+        "close": 148.16,
+        "prev_close": 151.72,
+        "change_pct": -2.35,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "DOCN",
+        "close": 83.71,
+        "prev_close": 76.93,
+        "change_pct": 8.81,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "ETHA",
+        "close": 38.09,
+        "prev_close": 36.81,
+        "change_pct": 3.48,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "ETN",
+        "close": 351.36,
+        "prev_close": 330.46,
+        "change_pct": 6.32,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "FANG",
+        "close": 186.77,
+        "prev_close": 182.88,
+        "change_pct": 2.13,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "FAST",
+        "close": 53.49,
+        "prev_close": 52.86,
+        "change_pct": 1.19,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "FICO",
+        "close": 695.31,
+        "prev_close": 707.19,
+        "change_pct": -1.68,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "FTNT",
+        "close": 145.5,
+        "prev_close": 144.42,
+        "change_pct": 0.75,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "GEMI",
+        "close": 1.55,
+        "prev_close": 1.39,
+        "change_pct": 11.51,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "GEV",
+        "close": 802.72,
+        "prev_close": 776.26,
+        "change_pct": 3.41,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "GOOGL",
+        "close": 299.98,
+        "prev_close": 295.16,
+        "change_pct": 1.63,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "GS",
+        "close": 849.02,
+        "prev_close": 830.53,
+        "change_pct": 2.23,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "HOOD",
+        "close": 73.83,
+        "prev_close": 69.31,
+        "change_pct": 6.52,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "HUBB",
+        "close": 449.47,
+        "prev_close": 438.21,
+        "change_pct": 2.57,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "IBIT",
+        "close": 34.19,
+        "prev_close": 32.92,
+        "change_pct": 3.86,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "KLAC",
+        "close": 152.66,
+        "prev_close": 145.97,
+        "change_pct": 4.58,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "LIN",
+        "close": 523.75,
+        "prev_close": 530.34,
+        "change_pct": -1.24,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "LLY",
+        "close": 1376.9399,
+        "prev_close": 1394.3199,
+        "change_pct": -1.25,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "LRN",
+        "close": 79.26,
+        "prev_close": 77.77,
+        "change_pct": 1.92,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "MCK",
+        "close": 1044.6801,
+        "prev_close": 1076.64,
+        "change_pct": -2.97,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "MDB",
+        "close": 336.0,
+        "prev_close": 327.89,
+        "change_pct": 2.47,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "MELI",
+        "close": 1551.04,
+        "prev_close": 1542.0,
+        "change_pct": 0.59,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "META",
+        "close": 647.97,
+        "prev_close": 633.47,
+        "change_pct": 2.29,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "MS",
+        "close": 174.82,
+        "prev_close": 172.13,
+        "change_pct": 1.56,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "MSFT",
+        "close": 475.46,
+        "prev_close": 487.2,
+        "change_pct": -2.41,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "MU",
+        "close": 731.58,
+        "prev_close": 690.46,
+        "change_pct": 5.96,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "NET",
+        "close": 332.5,
+        "prev_close": 331.75,
+        "change_pct": 0.23,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "NFLX",
+        "close": 61.02,
+        "prev_close": 61.58,
+        "change_pct": -0.91,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "NVDA",
+        "close": 156.67,
+        "prev_close": 152.55,
+        "change_pct": 2.7,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "NVR",
+        "close": 5740.3398,
+        "prev_close": 5858.5298,
+        "change_pct": -2.02,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "ORLY",
+        "close": 92.65,
+        "prev_close": 94.6,
+        "change_pct": -2.06,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "PANW",
+        "close": 397.57,
+        "prev_close": 403.96,
+        "change_pct": -1.58,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "PGR",
+        "close": 226.57,
+        "prev_close": 231.66,
+        "change_pct": -2.2,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "QBTS",
+        "close": 8.8,
+        "prev_close": 8.12,
+        "change_pct": 8.37,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "RDDT",
+        "close": 98.8,
+        "prev_close": 95.6,
+        "change_pct": 3.35,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "RGTI",
+        "close": 9.92,
+        "prev_close": 8.91,
+        "change_pct": 11.34,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "RKLB",
+        "close": 58.19,
+        "prev_close": 54.27,
+        "change_pct": 7.22,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "SCCO",
+        "close": 148.78,
+        "prev_close": 145.75,
+        "change_pct": 2.08,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "SHOP",
+        "close": 140.88,
+        "prev_close": 136.86,
+        "change_pct": 2.94,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "STLD",
+        "close": 227.78,
+        "prev_close": 219.46,
+        "change_pct": 3.79,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "SYM",
+        "close": 41.46,
+        "prev_close": 39.99,
+        "change_pct": 3.68,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "TTE",
+        "close": 87.83,
+        "prev_close": 86.15,
+        "change_pct": 1.95,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "UBER",
+        "close": 65.96,
+        "prev_close": 65.84,
+        "change_pct": 0.18,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "UNH",
+        "close": 350.6,
+        "prev_close": 355.13,
+        "change_pct": -1.28,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "UNM",
+        "close": 82.13,
+        "prev_close": 82.83,
+        "change_pct": -0.85,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "VDE",
+        "close": 175.2,
+        "prev_close": 172.57,
+        "change_pct": 1.52,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "VGT",
+        "close": 108.23,
+        "prev_close": 106.08,
+        "change_pct": 2.03,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "VRT",
+        "close": 202.65,
+        "prev_close": 187.74,
+        "change_pct": 7.94,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "XOM",
+        "close": 162.11,
+        "prev_close": 161.5,
+        "change_pct": 0.38,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "ZS",
+        "close": 257.89,
+        "prev_close": 260.46,
+        "change_pct": -0.99,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "CNQ",
+        "close": 47.33,
+        "prev_close": 46.84,
+        "change_pct": 1.05,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "CTAS",
+        "close": 224.15,
+        "prev_close": 225.8,
+        "change_pct": -0.73,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "E",
+        "close": 54.35,
+        "prev_close": 53.72,
+        "change_pct": 1.17,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "EQNR",
+        "close": 40.25,
+        "prev_close": 39.5,
+        "change_pct": 1.9,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "MPC",
+        "close": 379.86,
+        "prev_close": 371.64,
+        "change_pct": 2.21,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "NRG",
+        "close": 101.53,
+        "prev_close": 96.1,
+        "change_pct": 5.65,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "ORCL",
+        "close": 109.23,
+        "prev_close": 110.44,
+        "change_pct": -1.1,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "PWR",
+        "close": 652.43,
+        "prev_close": 596.25,
+        "change_pct": 9.42,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "QTUM",
+        "close": 127.45,
+        "prev_close": 123.77,
+        "change_pct": 2.97,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "SHEL",
+        "close": 97.46,
+        "prev_close": 95.8,
+        "change_pct": 1.73,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "SPCX",
+        "close": 137.5,
+        "prev_close": 137.92,
+        "change_pct": -0.3,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      },
+      {
+        "ticker": "TDG",
+        "close": 1194.1,
+        "prev_close": 1184.5601,
+        "change_pct": 0.81,
+        "session_date": "2026-12-01",
+        "prev_session_date": "2026-11-30"
+      }
+    ],
+    "failed": []
+  },
+  "crypto": {
+    "threshold_pct": 4.0,
+    "movers": [],
+    "all": [
+      {
+        "ticker": "BTC",
+        "price_usd": 59686,
+        "change_24h_pct": -2.74,
+        "as_of_utc": "2026-12-02T11:07:23+00:00"
+      },
+      {
+        "ticker": "ETH",
+        "price_usd": 1668.39,
+        "change_24h_pct": -2.68,
+        "as_of_utc": "2026-12-02T11:07:37+00:00"
+      },
+      {
+        "ticker": "SOL",
+        "price_usd": 72.27,
+        "change_24h_pct": -2.04,
+        "as_of_utc": "2026-12-02T11:07:23+00:00"
+      }
+    ],
+    "source": "CoinGecko"
+  },
+  "weather": {
+    "place": "Torres Vedras",
+    "source": "Open-Meteo",
+    "today": {
+      "date": "2026-12-02",
+      "summary": "Overcast",
+      "temp_max_c": 15.0,
+      "temp_min_c": 9.3,
+      "rain_chance_pct": 0,
+      "rain_mm": 0.0,
+      "wind_max_kmh": 14.6,
+      "gusts_max_kmh": 26.3,
+      "wind_from_deg": 107,
+      "sunrise": "07:37",
+      "sunset": "17:14"
+    },
+    "tomorrow": {
+      "date": "2026-12-03",
+      "summary": "Overcast",
+      "temp_max_c": 12.6,
+      "temp_min_c": 7.8,
+      "rain_chance_pct": 0,
+      "rain_mm": 0.0,
+      "wind_max_kmh": 13.2,
+      "gusts_max_kmh": 24.1,
+      "wind_from_deg": 104,
+      "sunrise": "07:38",
+      "sunset": "17:14"
+    }
+  },
+  "ipma_warnings": {
+    "area": "Lisboa district",
+    "source": "IPMA",
+    "url": "https://www.ipma.pt/pt/otempo/prev-sam/",
+    "active": []
+  },
+  "errors": []
+}
