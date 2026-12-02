@@ -75,9 +75,8 @@ SECTIONS = {
             ("Node.js", "https://github.com/nodejs/node/releases.atom"),
             ("Python", "https://github.com/python/cpython/tags.atom"),
             ("Git", "https://github.com/git/git/tags.atom"),
-            ("Chrome", "https://github.com/chromium/chromium/tags.atom"),
+            ("Chrome", "https://chromereleases.googleblog.com/feeds/posts/default?alt=rss"),
             ("Kotlin", "https://github.com/JetBrains/kotlin/releases.atom"),
-            ("Android Studio", "https://developer.android.com/feeds/androidstudio-releases.xml"),
         ],
     },
 }
@@ -147,6 +146,9 @@ def fetch_feed(http, name: str, url: str) -> tuple[list[dict], str | None]:
     return items, None
 
 
+PRERELEASE_RE = re.compile(r"(?i)\b(dev|nightly|alpha|beta|canary|rc\d*|preview|build-|data_home|roll |incrementing)\b|build-")
+
+
 def _norm(title: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()[:70]
 
@@ -162,6 +164,8 @@ def collect_section(http, key: str, since: datetime, limit: int = 6, per_feed: i
         if err:
             failed.append(err)
         fresh = [i for i in items if i["published"] and i["published"] >= since and i["title"]]
+        if key == "software":
+            fresh = [i for i in fresh if not PRERELEASE_RE.search(i["title"])]
         fresh.sort(key=lambda i: i["published"], reverse=True)
         taken = 0
         for item in fresh:
