@@ -1,394 +1,390 @@
 {
- "brief_date": "2026-12-04",
- "weekday": "Friday",
- "generated_at_lisbon": "2026-12-04T05:50:35+00:00",
+ "brief_date": "2026-12-07",
+ "weekday": "Monday",
+ "generated_at_lisbon": "2026-12-07T16:49:54+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
-  "housing": false,
-  "immigration_tax": false,
+  "housing": true,
+  "immigration_tax": true,
   "ai": true,
   "labs": true,
   "software": true
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,405.98</td><td class=\"n\"><span class=\"up\">+0.06%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,773.02</td><td class=\"n\"><span class=\"up\">+0.34%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">51,156.87</td><td class=\"n\"><span class=\"down\">-0.20%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,327.00</td><td class=\"n\"><span class=\"down\">-1.19%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">26,996.25</td><td class=\"n\"><span class=\"down\">-2.39%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,958.00</td><td class=\"n\"><span class=\"down\">-0.55%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0812</td><td class=\"n\"><span class=\"down\">-0.30%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-03 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 8–14°C, rain 0%, wind 17 km/h E (gusts 32). Sun 07:39–17:14.</div><div class=\"mv\"><b>Tomorrow</b>: Partly cloudy, 8–16°C, rain 0%, wind 10 km/h E (gusts 18). Sun 07:40–17:14.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"up\">+39.12%</span> $26.05 — <!--CAUSE:ARQQ--> <a href=\"https://finance.yahoo.com/markets/article/quantum-stocks-surge-as-encryption-risk-fears-grip-crypto-market-133048139.html\">Yahoo Finance</a></div><div class=\"mv\"><b>RGTI</b> <span class=\"up\">+16.12%</span> $12.03 — <!--CAUSE:RGTI--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-rgti-stock-looks-021529798.html\">Simply Wall St.</a></div><div class=\"mv\"><b>ZS</b> <span class=\"up\">+14.27%</span> $302.75 — <!--CAUSE:ZS--> <a href=\"https://www.fool.com/investing/2026/12/03/one-government-warning-sent-cybersecurity-stocks-surging-and-bitcoin-plunging-more-than-10-here-s-what-investors-should-do/\">Motley Fool</a></div><div class=\"mv\"><b>PANW</b> <span class=\"up\">+14.17%</span> $461.91 — <!--CAUSE:PANW--> <a href=\"https://finance.yahoo.com/video/cybersecurity-stocks-pop-on-new-encryption-warnings-154851297.html\">Yahoo Finance Video</a></div><div class=\"mv\"><b>CRWD</b> <span class=\"up\">+13.53%</span> $271.62 — <!--CAUSE:CRWD--> <a href=\"https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html\">Yahoo Finance Video</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"up\">+13.43%</span> $10.64 — <!--CAUSE:QBTS--> <a href=\"https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-rigetti-computing-jumps-as-ai-security-warnings-boost-quantum-encryption-interest/\">Motley Fool</a></div><div class=\"mv\"><b>NET</b> <span class=\"up\">+13.23%</span> $373.65 — <!--CAUSE:NET--> <a href=\"https://finance.yahoo.com/video/the-nsa-never-said-bitcoin-was-at-risk-why-it-fell-13-anyway-182232354.html\">Yahoo Finance Video</a></div><div class=\"mv\"><b>IBIT</b> <span class=\"down\">-12.01%</span> $29.67 — <!--CAUSE:IBIT--> <a href=\"https://finance.yahoo.com/video/the-nsa-never-said-bitcoin-was-at-risk-why-it-fell-13-anyway-182232354.html\">Yahoo Finance Video</a></div><div class=\"mv\"><b>FTNT</b> <span class=\"up\">+11.32%</span> $164.58 — <!--CAUSE:FTNT--> <a href=\"https://247wallst.com/investing/2026/12/03/i-identified-7-cybersecurity-stocks-in-september-the-nsa-just-changed-the-investment-thesis/\">24/7 Wall St.</a></div><div class=\"mv\"><b>BMNR</b> <span class=\"down\">-6.20%</span> $13.17 — <!--CAUSE:BMNR--> <a href=\"https://www.cryptoprowl.com/releases/strategy-coinbase-shares-plunge-amid-quantum-security-fears-gold-surges-8198\">CryptoProwl</a></div><div class=\"mv\"><b>MU</b> <span class=\"up\">+5.78%</span> $761.10 — <!--CAUSE:MU--> <a href=\"https://www.fool.com/investing/2026/12/04/this-1-projection-could-be-why-micron-is-the-best-performing-s-and-p-500-stock-of-2027/\">Motley Fool</a></div><div class=\"mv\"><b>KLAC</b> <span class=\"up\">+4.99%</span> $154.29 — <!--CAUSE:KLAC--> <a href=\"https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html\">TipRanks</a></div><div class=\"mv\"><b>GEMI</b> <span class=\"down\">-4.67%</span> $1.43 — <!--CAUSE:GEMI--> <a href=\"https://www.cryptoprowl.com/releases/morgan-stanley-sees-robinhood-buying-opportunity-in-crypto-selloff-8212\">CryptoProwl</a></div><div class=\"mv\"><b>QTUM</b> <span class=\"up\">+4.66%</span> $133.29 — <!--CAUSE:QTUM--> <a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9zYW1qM095c1l1TVJOaEVLeVFpT08wQjdDRTlWbmpWZEdNSGhuNHNIMVpPQlM4UXNTZkdTdzh1UnpIczJVeXU5ZTBuZ3d0R1ZnLV9hNFhoOFBTUnZQamE2WTV5WFFhMDJ2V3c?oc=5\">Yahoo Finance</a></div><div class=\"mv\"><b>SYM</b> <span class=\"down\">-4.58%</span> $40.59 — <!--CAUSE:SYM--> <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNd20tR1VFSUFldlhpNk5ZMnFZanVoX3VCTU4wZkFDTXViVVJCQjMzV0otUjFIbHlDSmFvWnAzQmVzVDBndzRLY1Y5UnowRXl5UF84SHhScDdsY3RDOTAyNnQ4NWlTd2Y0Ykw3ZU5kSVJkcjJwamhIUkl0NUpCMzdLdS1DTnRhVnV1MjRZNXNOYlZhMnhhU0RWRnJxVlBYYTA?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>ASML</b> <span class=\"up\">+4.33%</span> $1,368.22 — <!--CAUSE:ASML--> <a href=\"https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/\">24/7 Wall St.</a></div><div class=\"mv\"><b>MDB</b> <span class=\"down\">-4.01%</span> $260.02 — <!--CAUSE:MDB--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/mongodb-mdb-stock-fair-value-001616827.html\">Simply Wall St.</a></div><div class=\"mv\"><b>BTC</b> <span class=\"down\">-9.43%</span> $51,802.00 — <!--CAUSE:BTC--> <a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOR3NfR0JyNXFybU5vRDRlSE8yY1QtY0dqYjc5Nlp4czBiWmt6X2VvcXhHRFVoaWpjNXMxUGM0WXhKX3Vic0hjVU9TMTdLM0dieHdUOEpfRXZBaHlWVlo1a3l0N0ZEU0hWRUhlOC12MUt1SnM2ajZMbWFubnNPQ2RZM0dsQ3VCQ3M3RDBhNUctSmJSQ2NCb3ZCNTZqWFNOb2FValhZWDU3Zw?oc=5\">DD News</a></div>"
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,220.86</td><td class=\"n\"><span class=\"down\">-1.04%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">23,811.56</td><td class=\"n\"><span class=\"down\">-1.55%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,485.72</td><td class=\"n\"><span class=\"down\">-0.54%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,217.75</td><td class=\"n\"><span class=\"down\">-1.19%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">26,425.75</td><td class=\"n\"><span class=\"down\">-1.90%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,473.00</td><td class=\"n\"><span class=\"down\">-0.66%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0870</td><td class=\"n\"><span class=\"up\">+0.52%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-07 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Clear, 9–17°C, rain 0%, wind 20 km/h E (gusts 37). Sun 07:42–17:14.</div><div class=\"mv\"><b>Tomorrow</b>: Clear, 7–18°C, rain 0%, wind 12 km/h E (gusts 21). Sun 07:43–17:14.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
+  "movers": "<div class=\"mv\"><b>GEMI</b> <span class=\"up\">+18.93%</span> $1.67 — <!--CAUSE:GEMI--> <a href=\"https://www.thestreet.com/crypto/markets/before-the-bell-crypto-has-a-new-night-owl-friend\">TheStreet</a></div><div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-13.72%</span> $20.64 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPS3VqY3M0NUdPUjZkNEV6NlUwN2pYcDdUWlk3dWoxRUFoRlg2SHp3ajVkTE01R1JWR3FNTkl3cWNtZnBObTl1LXZIc1ZNN0tDOXNkSjdyVDJkN1ZoeWFUTmdiZjI4Q04xYmY3Q2l6cERPaTRNVFZYYkV5ZHoxR2Z5eWFyWWxQSUdnd2d1SVU4QXpyY2JzcDV0WUZlUUY4ajRO?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>BE</b> <span class=\"down\">-9.39%</span> $195.28 — <!--CAUSE:BE--> <a href=\"https://www.investors.com/news/bloom-energy-quanta-vertiv-soared-fit-together-ai-stack/?src=A00220&amp;yptr=yahoo\">Investor&#x27;s Business Daily</a></div><div class=\"mv\"><b>VRT</b> <span class=\"down\">-8.28%</span> $175.69 — <!--CAUSE:VRT--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/vertiv-vrt-stock-still-looks-160812250.html\">Simply Wall St.</a></div><div class=\"mv\"><b>CRWD</b> <span class=\"down\">-7.90%</span> $246.18 — <!--CAUSE:CRWD--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-crwd-positioned-secure-163301135.html\">Insider Monkey</a></div><div class=\"mv\"><b>ZS</b> <span class=\"down\">-7.63%</span> $274.27 — <!--CAUSE:ZS--> <a href=\"https://www.tikr.com/blog/crowdstrike-is-up-16-5-since-its-43-9-billion-zscaler-bet-is-the-rally-getting-ahead-of-itself?ref=yahoofinance&amp;tlnk=yf-261207-r9p33rv3\">TIKR</a></div><div class=\"mv\"><b>GEV</b> <span class=\"down\">-7.38%</span> $727.21 — <!--CAUSE:GEV--> <a href=\"https://www.tikr.com/blog/ge-vernova-sinks-7-on-jpmorgan-downgrade-analyst-flags-peaking-power-orders-and-fcf?ref=yahoofinance&amp;tlnk=yf-261207-jc2789j3\">TIKR</a></div><div class=\"mv\"><b>MU</b> <span class=\"down\">-7.38%</span> $673.41 — <!--CAUSE:MU--> <a href=\"https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html\">Yahoo Finance</a></div><div class=\"mv\"><b>SHOP</b> <span class=\"up\">+6.42%</span> $150.77 — <!--CAUSE:SHOP--> <a href=\"https://www.tikr.com/blog/shopify-soars-9-as-meta-takes-muse-ai-agent-to-europe-in-push-for-personal-superintelligence?ref=yahoofinance&amp;tlnk=yf-261207-4cv3m4cv\">TIKR</a></div><div class=\"mv\"><b>NVDA</b> <span class=\"down\">-5.78%</span> $130.78 — <!--CAUSE:NVDA--> <a href=\"https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html\">Yahoo Finance</a></div><div class=\"mv\"><b>ETHA</b> <span class=\"down\">-5.51%</span> $32.80 — <!--CAUSE:ETHA--> <a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVRnVjYzJRRWJvSjZoazhuSU5COU5hV3ZVdEliWEF0OThxSVk0YXdjRXo4dDlXNVpyOHFNam9ITm15bGFJQTJ0dnJSZzdHUmFTZTYwVE91YzBETU9pa2VhdGNlSFVhQQ?oc=5\">Yahoo! Finance Canada</a></div><div class=\"mv\"><b>DOCN</b> <span class=\"down\">-5.07%</span> $76.78 — <!--CAUSE:DOCN--> <a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE84R3JQajh4RmhnZW5ZYTRCNXAzc25VYmJzWFBqdjRRbU45TzVUTFc2TjVINFppU0JZekN6em54WGw5YU5mZXJsVVU1T0NGNWNodF83dGRFYXNGRUdqeWc3MUp3?oc=5\">Yahoo Finance</a></div><div class=\"mv\"><b>FTNT</b> <span class=\"down\">-4.63%</span> $169.99 — <!--CAUSE:FTNT--> <a href=\"https://www.trefis.com/stock/tenb/articles/631823/how-did-fortinet-stock-leave-tenable-behind/2026-12-07\">Trefis</a></div><div class=\"mv\"><b>META</b> <span class=\"up\">+4.60%</span> $654.47 — <!--CAUSE:META--> <a href=\"https://finance.yahoo.com/media-advertising/articles/ai-enhanced-ad-targeting-powers-162928658.html\">Insider Monkey</a></div><div class=\"mv\"><b>KLAC</b> <span class=\"down\">-4.57%</span> $138.99 — <!--CAUSE:KLAC--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-predict-50-135502523.html\">Zacks</a></div><div class=\"mv\"><b>ORCL</b> <span class=\"down\">-4.21%</span> $93.41 — <!--CAUSE:ORCL--> <a href=\"https://247wallst.com/investing/2026/12/07/spacex-just-finalized-a-51-billion-ai-deal-its-a-big-expensive-bet-that-todays-technology-will-still-be-valuable-in-5-years/\">24/7 Wall St.</a></div><div class=\"mv\"><b>PWR</b> <span class=\"down\">-4.19%</span> $627.40 — <!--CAUSE:PWR--> <a href=\"https://www.investors.com/news/bloom-energy-quanta-vertiv-soared-fit-together-ai-stack/?src=A00220&amp;yptr=yahoo\">Investor&#x27;s Business Daily</a></div><div class=\"mv\"><b>DDOG</b> <span class=\"down\">-4.17%</span> $178.75 — <!--CAUSE:DDOG--> <a href=\"https://www.tikr.com/blog/george-soros-cathie-wood-and-another-famous-investor-own-datadog-heres-who-bought-recently?ref=yahoofinance&amp;tlnk=yf-261207-qg23p52r\">TIKR</a></div>"
  },
  "watchlist": {
-  "session_date": "2026-12-03",
+  "session_date": "2026-12-07",
   "threshold_pct": 4.0,
   "no_movers": false,
   "mover_headlines": {
+   "GEMI": [
+    {
+     "title": "Before the bell: Crypto has a new night owl friend",
+     "source": "TheStreet",
+     "link": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-has-a-new-night-owl-friend",
+     "published": "2026-12-07T15:57+00:00"
+    },
+    {
+     "title": "Morgan Stanley sends sharp warning on Circle, Coinbase",
+     "source": "TheStreet",
+     "link": "https://www.thestreet.com/crypto/investing/morgan-stanley-sends-sharp-warning-on-circle-coinbase",
+     "published": "2026-12-04T22:45+00:00"
+    },
+    {
+     "title": "Billionaire who sued Zuckerberg considers Amazon over Cloudflare",
+     "source": "TheStreet",
+     "link": "https://www.thestreet.com/crypto/markets/billionaire-who-sued-zuckerberg-considers-amazon-over-cloudflare",
+     "published": "2026-12-04T18:03+00:00"
+    }
+   ],
    "ARQQ": [
     {
-     "title": "Quantum stocks surge as encryption risk fears grip crypto market",
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/article/quantum-stocks-surge-as-encryption-risk-fears-grip-crypto-market-133048139.html",
-     "published": "2026-12-03T13:30+00:00"
-    },
-    {
-     "title": "Arqit Quantum (ARQQ) Stock Soars 56% on AI-Driven Cybersecurity Bets",
+     "title": "Arqit Quantum (ARQQ) Stock Is Down 16.4% Today Amid Tech Selloff",
      "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXl6d3NGVjlGbmFlbkJhZlIzLTVDX2lvLVRmNGdjZFFaM3ZkaEkzekZlTHY2UEQ2SkRPU1hCV3REd1FkYmFlaTNxT1R4SjdsNmlMV1AzUC0wM1ZsWk5QVkJxak5NR0VqbmNfOXZWYmRzYWI3VENBQ0pqbEpFTHdZczhobnFzQUhhNnNBQ1lYSjVieGFKNG1jQmtoZzBLTkZILVFmUVZn?oc=5",
-     "published": "2026-12-03T21:18+00:00"
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS3VqY3M0NUdPUjZkNEV6NlUwN2pYcDdUWlk3dWoxRUFoRlg2SHp3ajVkTE01R1JWR3FNTkl3cWNtZnBObTl1LXZIc1ZNN0tDOXNkSjdyVDJkN1ZoeWFUTmdiZjI4Q04xYmY3Q2l6cERPaTRNVFZYYkV5ZHoxR2Z5eWFyWWxQSUdnd2d1SVU4QXpyY2JzcDV0WUZlUUY4ajRO?oc=5",
+     "published": "2026-12-07T16:23+00:00"
     },
     {
-     "title": "Arqit Quantum Shares Jump 56% as Quantum Stocks Rally",
-     "source": "www.tokenpost.com",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wNWo5Y1BHOXFTYTlxMURnMFpVSndERkRkaTNMX2Y0cGV3RFplYTl0YmREY1VHbDZpVElfN3AwdFVtMVBUa3JBRjV0OWZ6Mmk5QkFRdnAxeDNEZw?oc=5",
-     "published": "2026-12-03T20:04+00:00"
+     "title": "Arqit Quantum (ARQQ) Stock Chart",
+     "source": "Stock Titan",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YWjg0RFZXN0tmSjJFVFVaOFFtU0xYRWhNSnloNGVBeUlHMTBvNENoSDJDVkNGcHlwdEdtV1c0R2N2Q0tEbEZibEplb2hhLXp1?oc=5",
+     "published": "2026-12-07T11:32+00:00"
+    },
+    {
+     "title": "Arqit Quantum - Hold Now, Decrypt Later (NASDAQ:ARQQ)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbEN3eFV5RDhfUmlIakdETHBpTFp3cTZBREpnYWRtcXBJYUZTMmJxclhyNmx1U1ItSzhUVlNtVG9zd2R2c3FTTC1qWlU3OFJBWjFCZWFUTnFTeVBFc3ZSNlNlRFZkamtXdnNIeVN2a002eGlPYy10QlNSWkxjazRjc24tTXhnUmp6THZj?oc=5",
+     "published": "2026-12-07T05:28+00:00"
     }
    ],
-   "RGTI": [
+   "BE": [
     {
-     "title": "Rigetti Computing (RGTI) Stock Looks Fully Priced On Book Value",
+     "title": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
+     "source": "Investor's Business Daily",
+     "link": "https://www.investors.com/news/bloom-energy-quanta-vertiv-soared-fit-together-ai-stack/?src=A00220&yptr=yahoo",
+     "published": "2026-12-07T15:40+00:00"
+    },
+    {
+     "title": "5 AI Infrastructure Stocks on Sale Right Now",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/5-ai-infrastructure-stocks-sale-153500894.html",
+     "published": "2026-12-07T15:35+00:00"
+    },
+    {
+     "title": "A 65-Year-Old Who Bought 1,000 Bloom Energy Shares at $14 Just Watched It Tumble 9% After a SpaceX-Fueled 32% Week. Here’s What’s Left of His $202,000 Gain",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/07/a-65-year-old-who-bought-1000-bloom-energy-shares-at-14-just-watched-it-tumble-9-after-a-spacex-fueled-32-week-heres-whats-left-of-his-202000-gain/",
+     "published": "2026-12-07T14:57+00:00"
+    }
+   ],
+   "VRT": [
+    {
+     "title": "Vertiv (VRT) Stock Still Looks Undervalued After A Very Large Run",
      "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-rgti-stock-looks-021529798.html",
-     "published": "2026-12-04T02:15+00:00"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/vertiv-vrt-stock-still-looks-160812250.html",
+     "published": "2026-12-07T16:08+00:00"
     },
     {
-     "title": "Stock Market Today, Dec. 3: Rigetti Computing Jumps as AI Security Warnings Boost Quantum Encryption Interest",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-rigetti-computing-jumps-as-ai-security-warnings-boost-quantum-encryption-interest/",
-     "published": "2026-12-03T22:58+00:00"
+     "title": "GE Vernova Sinks 7% on JPMorgan Downgrade: Analyst Flags “Peaking Power Orders and FCF”",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/ge-vernova-sinks-7-on-jpmorgan-downgrade-analyst-flags-peaking-power-orders-and-fcf?ref=yahoofinance&tlnk=yf-261207-jc2789j3",
+     "published": "2026-12-07T15:47+00:00"
     },
     {
-     "title": "D-Wave vs. Rigetti: 2 Quantum Stocks Sitting on Half a Billion Dollars But No Profits Yet",
-     "source": "Barchart",
-     "link": "https://www.barchart.com/story/news/9131221/d-wave-vs-rigetti-2-quantum-stocks-sitting-on-half-a-billion-dollars-but-no-profits-yet",
-     "published": "2026-12-03T22:42+00:00"
-    }
-   ],
-   "ZS": [
-    {
-     "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/investing/2026/12/03/one-government-warning-sent-cybersecurity-stocks-surging-and-bitcoin-plunging-more-than-10-here-s-what-investors-should-do/",
-     "published": "2026-12-03T21:59+00:00"
-    },
-    {
-     "title": "CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle",
+     "title": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
      "source": "Investor's Business Daily",
-     "link": "https://www.investors.com/research/ibd-stock-of-the-day/crowdstrike-stock-crwd-artificial-intelligence-cybersecurity-battle-intensifies/?src=A00220&yptr=yahoo",
-     "published": "2026-12-03T21:33+00:00"
-    },
-    {
-     "title": "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today",
-     "source": "Kiplinger",
-     "link": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today",
-     "published": "2026-12-03T21:09+00:00"
-    }
-   ],
-   "PANW": [
-    {
-     "title": "Cybersecurity stocks pop on new encryption warnings",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/cybersecurity-stocks-pop-on-new-encryption-warnings-154851297.html",
-     "published": "2026-12-03T15:48+00:00"
-    },
-    {
-     "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-     "source": "Investor's Business Daily",
-     "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/?src=A00220&yptr=yahoo",
-     "published": "2026-12-04T04:08+00:00"
-    },
-    {
-     "title": "NSA and Big Tech sound alarm over AI threat to encryption",
-     "source": "Reuters",
-     "link": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
-     "published": "2026-12-04T01:16+00:00"
+     "link": "https://www.investors.com/news/bloom-energy-quanta-vertiv-soared-fit-together-ai-stack/?src=A00220&yptr=yahoo",
+     "published": "2026-12-07T15:40+00:00"
     }
    ],
    "CRWD": [
     {
-     "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html",
-     "published": "2026-12-03T17:17+00:00"
+     "title": "CrowdStrike Holdings (CRWD) Positioned to Secure Expanding Enterprise AI Agent Ecosystem",
+     "source": "Insider Monkey",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-crwd-positioned-secure-163301135.html",
+     "published": "2026-12-07T16:33+00:00"
     },
     {
-     "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
-     "source": "Stocktwits",
-     "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-buys-stake-in-crcl-coin-stocks-amid-crypto-selloff-offloads-technology-stocks-for-a-second-day/cN54ZKnR9rQ",
-     "published": "2026-12-04T05:33+00:00"
-    },
-    {
-     "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+     "title": "Cybersecurity Stocks Fall Amid Questions Over Encryption Budget Boost",
      "source": "Investor's Business Daily",
-     "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/?src=A00220&yptr=yahoo",
-     "published": "2026-12-04T04:08+00:00"
-    }
-   ],
-   "QBTS": [
-    {
-     "title": "Stock Market Today, Dec. 3: Rigetti Computing Jumps as AI Security Warnings Boost Quantum Encryption Interest",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-rigetti-computing-jumps-as-ai-security-warnings-boost-quantum-encryption-interest/",
-     "published": "2026-12-03T22:58+00:00"
+     "link": "https://www.investors.com/news/technology/cybersecurity-stocks-buck-nasdaq-sell-off-it-budget-questions/?src=A00220&yptr=yahoo",
+     "published": "2026-12-07T15:28+00:00"
     },
     {
-     "title": "D-Wave vs. Rigetti: 2 Quantum Stocks Sitting on Half a Billion Dollars But No Profits Yet",
-     "source": "Barchart",
-     "link": "https://www.barchart.com/story/news/9131221/d-wave-vs-rigetti-2-quantum-stocks-sitting-on-half-a-billion-dollars-but-no-profits-yet",
-     "published": "2026-12-03T22:42+00:00"
-    },
-    {
-     "title": "“Q-Day Is Coming Much Faster Than Predicted”: IonQ Is Still Down 23% in 2026. Has It Bottomed?",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/q-day-is-coming-much-faster-than-predicted-ionq-is-still-down-23-in-2026-has-it-bottomed?ref=yahoofinance&tlnk=yf-261203-f68c2fg3",
-     "published": "2026-12-03T22:37+00:00"
-    }
-   ],
-   "NET": [
-    {
-     "title": "The NSA never said bitcoin was at risk: Why it fell 13% anyway",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/the-nsa-never-said-bitcoin-was-at-risk-why-it-fell-13-anyway-182232354.html",
-     "published": "2026-12-03T18:22+00:00"
-    },
-    {
-     "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html",
-     "published": "2026-12-03T17:17+00:00"
-    },
-    {
-     "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-     "published": "2026-12-03T16:33+00:00"
-    }
-   ],
-   "IBIT": [
-    {
-     "title": "The NSA never said bitcoin was at risk: Why it fell 13% anyway",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/the-nsa-never-said-bitcoin-was-at-risk-why-it-fell-13-anyway-182232354.html",
-     "published": "2026-12-03T18:22+00:00"
-    },
-    {
-     "title": "Bitcoin ETFs finally get a deposit after 10 days of outflows",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/bitcoin-etfs-finally-get-a-deposit-after-10-days-of-outflows-172620895.html",
-     "published": "2026-12-03T17:26+00:00"
-    },
-    {
-     "title": "BC-Most Active Stocks",
-     "source": "Associated Press",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153020572.html",
-     "published": "2026-12-03T15:30+00:00"
-    }
-   ],
-   "FTNT": [
-    {
-     "title": "I Identified 7 Cybersecurity Stocks in September. The NSA Just Changed the Investment Thesis",
-     "source": "24/7 Wall St.",
-     "link": "https://247wallst.com/investing/2026/12/03/i-identified-7-cybersecurity-stocks-in-september-the-nsa-just-changed-the-investment-thesis/",
-     "published": "2026-12-03T22:34+00:00"
-    },
-    {
-     "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
+     "title": "Cloudflare and More Cybersecurity Stocks That Offer Upside After a Stunning Rally",
      "source": "Barrons.com",
-     "link": "https://www.barrons.com/articles/stock-movers-0e348fdd?siteid=yhoof2&yptr=yahoo",
-     "published": "2026-12-03T22:13+00:00"
-    },
-    {
-     "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/investing/2026/12/03/one-government-warning-sent-cybersecurity-stocks-surging-and-bitcoin-plunging-more-than-10-here-s-what-investors-should-do/",
-     "published": "2026-12-03T21:59+00:00"
+     "link": "https://www.barrons.com/articles/cloudflare-stock-cybersecurity-crowdstrike-palo-alto-fde386f8?siteid=yhoof2&yptr=yahoo",
+     "published": "2026-12-07T15:27+00:00"
     }
    ],
-   "BMNR": [
+   "ZS": [
     {
-     "title": "Strategy, Coinbase Shares Plunge Amid Quantum Security Fears, Gold Surges",
-     "source": "CryptoProwl",
-     "link": "https://www.cryptoprowl.com/releases/strategy-coinbase-shares-plunge-amid-quantum-security-fears-gold-surges-8198",
-     "published": "2026-12-03T16:04+00:00"
+     "title": "CrowdStrike Is Up 16.5% Since Its $43.9 Billion Zscaler Bet. Is the Rally Getting Ahead of Itself?",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/crowdstrike-is-up-16-5-since-its-43-9-billion-zscaler-bet-is-the-rally-getting-ahead-of-itself?ref=yahoofinance&tlnk=yf-261207-r9p33rv3",
+     "published": "2026-12-07T10:08+00:00"
     },
     {
-     "title": "Fundstrat's Tom Lee Sees Small Caps Leading In 2027 Even As Tech Comes 'Roaring Back'",
+     "title": "3 US Cloud Stocks Investors Are Watching As Encryption Spending Comes Into Focus",
+     "source": "Simply Wall St.",
+     "link": "https://finance.yahoo.com/technology/ai/articles/3-us-cloud-stocks-investors-091116606.html",
+     "published": "2026-12-07T09:11+00:00"
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-crowdstrike-075700722.html",
+     "published": "2026-12-07T07:57+00:00"
+    }
+   ],
+   "GEV": [
+    {
+     "title": "GE Vernova Sinks 7% on JPMorgan Downgrade: Analyst Flags “Peaking Power Orders and FCF”",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/ge-vernova-sinks-7-on-jpmorgan-downgrade-analyst-flags-peaking-power-orders-and-fcf?ref=yahoofinance&tlnk=yf-261207-jc2789j3",
+     "published": "2026-12-07T15:47+00:00"
+    },
+    {
+     "title": "GEV Stock Gets A Downgrade From JPMorgan — Analyst Flags Valuation Concerns",
      "source": "Stocktwits",
-     "link": "https://stocktwits.com/news-articles/markets/equity/fundstrat-s-tom-lee-sees-small-caps-leading-in-2027-even-as-tech-comes-roaring-back/cN55WvZR9q1",
-     "published": "2026-12-03T05:53+00:00"
+     "link": "https://stocktwits.com/news-articles/markets/equity/gev-stock-gets-a-downgrade-from-jp-morgan-analyst-flags-valuation-concerns/cN5WZF1R9MN",
+     "published": "2026-12-07T15:22+00:00"
     },
     {
-     "title": "Metaplanet Expands Into U.S. With Nasdaq-Listed Bitcoin Treasury Superplanet",
-     "source": "CryptoProwl",
-     "link": "https://www.cryptoprowl.com/releases/metaplanet-expands-into-us-with-nasdaq-listed-bitcoin-treasury-superplanet-8185",
-     "published": "2026-12-02T20:14+00:00"
+     "title": "A 65-Year-Old Who Bought 1,000 Bloom Energy Shares at $14 Just Watched It Tumble 9% After a SpaceX-Fueled 32% Week. Here’s What’s Left of His $202,000 Gain",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/07/a-65-year-old-who-bought-1000-bloom-energy-shares-at-14-just-watched-it-tumble-9-after-a-spacex-fueled-32-week-heres-whats-left-of-his-202000-gain/",
+     "published": "2026-12-07T14:57+00:00"
     }
    ],
    "MU": [
     {
-     "title": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027",
+     "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+     "published": "2026-12-07T13:28+00:00"
+    },
+    {
+     "title": "Billionaire David Tepper Has Nearly 50% of His Portfolio in 4 AI Stocks, but He’s Only Been Adding to 2",
      "source": "Motley Fool",
-     "link": "https://www.fool.com/investing/2026/12/04/this-1-projection-could-be-why-micron-is-the-best-performing-s-and-p-500-stock-of-2027/",
-     "published": "2026-12-04T05:20+00:00"
+     "link": "https://www.fool.com/investing/2026/12/07/billionaire-david-tepper-has-nearly-50-of-his-portfolio-in-4-ai-stocks-but-he-s-only-been-adding-to-2/",
+     "published": "2026-12-07T16:35+00:00"
     },
     {
-     "title": "Elon Musk’s Tesla chip cut sends major signal on Micron stock",
-     "source": "TheStreet",
-     "link": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-chip-cut-micron-stock",
-     "published": "2026-12-03T23:17+00:00"
+     "title": "Should You Buy Micron Stock Before Dec. 17?",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/07/should-you-buy-micron-stock-before-dec-17th/",
+     "published": "2026-12-07T16:32+00:00"
+    }
+   ],
+   "SHOP": [
+    {
+     "title": "Shopify Soars 9% as Meta Takes Muse AI Agent to Europe in Push for “Personal Superintelligence”",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/shopify-soars-9-as-meta-takes-muse-ai-agent-to-europe-in-push-for-personal-superintelligence?ref=yahoofinance&tlnk=yf-261207-4cv3m4cv",
+     "published": "2026-12-07T15:48+00:00"
     },
     {
-     "title": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
+     "title": "Shopify rises 5% as Meta’s Muse expansion fuels AI commerce optimism",
+     "source": "Investing.com",
+     "link": "https://finance.yahoo.com/technology/ai/articles/shopify-rises-5-meta-muse-150334789.html",
+     "published": "2026-12-07T15:03+00:00"
+    },
+    {
+     "title": "AI-Driven Traffic and Orders Triple, Strengthening Shopify’s (SHOP) Growth Thesis",
      "source": "Insider Monkey",
-     "link": "https://finance.yahoo.com/technology/ai/articles/micron-mu-wall-street-underestimating-230822562.html",
-     "published": "2026-12-03T23:08+00:00"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ai-driven-traffic-orders-triple-150231300.html",
+     "published": "2026-12-07T15:02+00:00"
+    }
+   ],
+   "NVDA": [
+    {
+     "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html",
+     "published": "2026-12-07T16:04+00:00"
+    },
+    {
+     "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/article/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html",
+     "published": "2026-12-07T15:50+00:00"
+    },
+    {
+     "title": "A Fed tightening cycle could be bigger risk to stocks, AI trade",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/a-fed-tightening-cycle-could-be-bigger-risk-to-stocks-ai-trade-154103827.html",
+     "published": "2026-12-07T15:41+00:00"
+    }
+   ],
+   "ETHA": [
+    {
+     "title": "ETHA Jan 2027 60.000 call (ETHA270122C00060000) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVRnVjYzJRRWJvSjZoazhuSU5COU5hV3ZVdEliWEF0OThxSVk0YXdjRXo4dDlXNVpyOHFNam9ITm15bGFJQTJ0dnJSZzdHUmFTZTYwVE91YzBETU9pa2VhdGNlSFVhQQ?oc=5",
+     "published": "2026-12-07T06:01+00:00"
+    },
+    {
+     "title": "ETHA Dec 2026 26.000 call (ETHA261224C00026000) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PQV9rNUZUdmhMVnF3NThqZHlEczRPVmt1ZmpJMXRmeDB2eUtMZFhHdVg4VkhsQk9JMWY2N25xdk9OMTZuVDNNWTA5WmFZMWtRQkxUOHlCellGTjJxb01maXRqUDFYdw?oc=5",
+     "published": "2026-12-07T01:13+00:00"
+    },
+    {
+     "title": "ETHA Jan 2027 59.000 put (ETHA270115P00059000) Interactive Stock Chart - Yahoo Finance",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNZVU4c3I3VUZ2WnNTNnJKeG1oTWxXOURXbVRvRVlLSUpqRnRJc0xrU25QekJpalM3UFcyVzRBWTJrUmJhckIxT1VpTzdpY3FCbHVGVmhjUEtPX215YnVCekZoaW55S3ppVFRmZnlR?oc=5",
+     "published": "2026-12-06T06:05+00:00"
+    }
+   ],
+   "DOCN": [
+    {
+     "title": "DOCN261204P00080000 Interactive Stock Chart | DOCN Dec 2026 80.000 put Stock",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84R3JQajh4RmhnZW5ZYTRCNXAzc25VYmJzWFBqdjRRbU45TzVUTFc2TjVINFppU0JZekN6em54WGw5YU5mZXJsVVU1T0NGNWNodF83dGRFYXNGRUdqeWc3MUp3?oc=5",
+     "published": "2026-12-07T03:13+00:00"
+    },
+    {
+     "title": "DigitalOcean Holdings (DOCN) Stock Chart",
+     "source": "Stock Titan",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tX2k2S2RKRC15YS00UE5JbUR3S0daVnR5dXp2RWlOQVdtVmNkZVB1dnFuaE45VGJ1QVBMOHlITnhyd20xaWNhM1pBaGg0bHdC?oc=5",
+     "published": "2026-12-07T01:52+00:00"
+    },
+    {
+     "title": "DOCN261204C00094000 Interactive Stock Chart | DOCN Dec 2026 94.000 call Stock",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UOEhHSVozN0tyeEswTFdSMEMxMWZjNXFjWjJoNjZoLWtNZW5MSk41WkNIVDVMRWdfS2c4d3ZzQ0RWdWRhYWdkbUZnQkYxZEdNT1dhVHEtNjVJaUR3U1RxUA?oc=5",
+     "published": "2026-12-06T22:50+00:00"
+    }
+   ],
+   "FTNT": [
+    {
+     "title": "How Did Fortinet Stock Leave Tenable Behind?",
+     "source": "Trefis",
+     "link": "https://www.trefis.com/stock/tenb/articles/631823/how-did-fortinet-stock-leave-tenable-behind/2026-12-07",
+     "published": "2026-12-07T16:04+00:00"
+    },
+    {
+     "title": "Cybersecurity Stocks Fall Amid Questions Over Encryption Budget Boost",
+     "source": "Investor's Business Daily",
+     "link": "https://www.investors.com/news/technology/cybersecurity-stocks-buck-nasdaq-sell-off-it-budget-questions/?src=A00220&yptr=yahoo",
+     "published": "2026-12-07T15:28+00:00"
+    },
+    {
+     "title": "Cloudflare and More Cybersecurity Stocks That Offer Upside After a Stunning Rally",
+     "source": "Barrons.com",
+     "link": "https://www.barrons.com/articles/cloudflare-stock-cybersecurity-crowdstrike-palo-alto-fde386f8?siteid=yhoof2&yptr=yahoo",
+     "published": "2026-12-07T15:27+00:00"
+    }
+   ],
+   "META": [
+    {
+     "title": "AI-Enhanced Ad Targeting Powers Revenue Acceleration for Meta Platforms (META)",
+     "source": "Insider Monkey",
+     "link": "https://finance.yahoo.com/media-advertising/articles/ai-enhanced-ad-targeting-powers-162928658.html",
+     "published": "2026-12-07T16:29+00:00"
+    },
+    {
+     "title": "CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is F…",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/07/coreweave-cfo-nitin-agrawal-says-weve-spent-years-developing-and-proving-this-model-the-stock-is-down-3-after-a-3-billion-share-offering-and-nebius-is-falling-5/",
+     "published": "2026-12-07T15:58+00:00"
+    },
+    {
+     "title": "Shopify Soars 9% as Meta Takes Muse AI Agent to Europe in Push for “Personal Superintelligence”",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/shopify-soars-9-as-meta-takes-muse-ai-agent-to-europe-in-push-for-personal-superintelligence?ref=yahoofinance&tlnk=yf-261207-4cv3m4cv",
+     "published": "2026-12-07T15:48+00:00"
     }
    ],
    "KLAC": [
     {
-     "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
-     "source": "TipRanks",
-     "link": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
-     "published": "2026-12-03T21:36+00:00"
+     "title": "Wall Street Analysts Predict a 50.06% Upside in KLA (KLAC): Here's What You Should Know",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-predict-50-135502523.html",
+     "published": "2026-12-07T13:55+00:00"
     },
     {
-     "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
+     "title": "Here's How Much a $1000 Investment in KLA Made 10 Years Ago Would Be Worth Today",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/heres-much-1000-investment-kla-123002546.html",
+     "published": "2026-12-07T12:30+00:00"
+    },
+    {
+     "title": "KLA Sees 2027 Growth Outpacing Chip Equipment Market as Backlog Builds",
+     "source": "MarketBeat",
+     "link": "https://www.marketbeat.com/instant-alerts/event-kla-sees-2027-growth-outpacing-chip-equipment-market-as-backlog-builds-2026-12-06/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "published": "2026-12-06T23:12+00:00"
+    }
+   ],
+   "ORCL": [
+    {
+     "title": "SpaceX Just Finalized a $51 Billion AI Deal. It’s a Big, Expensive Bet That Today’s Technology Will Still Be Valuable in 5 Years",
      "source": "24/7 Wall St.",
-     "link": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/",
-     "published": "2026-12-03T19:42+00:00"
+     "link": "https://247wallst.com/investing/2026/12/07/spacex-just-finalized-a-51-billion-ai-deal-its-a-big-expensive-bet-that-todays-technology-will-still-be-valuable-in-5-years/",
+     "published": "2026-12-07T16:24+00:00"
     },
     {
-     "title": "Can KLA Stock Jump 40%?",
+     "title": "Musk Says Data Center Projects Are Spread So Thin “You Can Barely Taste It.” CoreWeave and Oracle Are Building Anyway",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/musk-says-data-center-projects-are-spread-so-thin-you-can-barely-taste-it-coreweave-and-oracle-are-building-anyway?ref=yahoofinance&tlnk=yf-261207-m28v567j",
+     "published": "2026-12-07T16:05+00:00"
+    },
+    {
+     "title": "CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is F…",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/07/coreweave-cfo-nitin-agrawal-says-weve-spent-years-developing-and-proving-this-model-the-stock-is-down-3-after-a-3-billion-share-offering-and-nebius-is-falling-5/",
+     "published": "2026-12-07T15:58+00:00"
+    }
+   ],
+   "PWR": [
+    {
+     "title": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
+     "source": "Investor's Business Daily",
+     "link": "https://www.investors.com/news/bloom-energy-quanta-vertiv-soared-fit-together-ai-stack/?src=A00220&yptr=yahoo",
+     "published": "2026-12-07T15:40+00:00"
+    },
+    {
+     "title": "What Just Happened To GE Vernova Stock?",
      "source": "Trefis",
-     "link": "https://www.trefis.com/stock/klac/articles/630933/can-kla-stock-jump-40-2/2026-12-03",
-     "published": "2026-12-03T18:11+00:00"
+     "link": "https://www.trefis.com/stock/gev/articles/631852/what-just-happened-to-ge-vernova-stock-2/2026-12-07",
+     "published": "2026-12-07T12:30+00:00"
+    },
+    {
+     "title": "Here's How Much You'd Have If You Invested $1000 in Quanta Services a Decade Ago",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/heres-much-youd-invested-1000-123003921.html",
+     "published": "2026-12-07T12:30+00:00"
     }
    ],
-   "GEMI": [
+   "DDOG": [
     {
-     "title": "Morgan Stanley Sees Robinhood Buying Opportunity in Crypto Selloff",
-     "source": "CryptoProwl",
-     "link": "https://www.cryptoprowl.com/releases/morgan-stanley-sees-robinhood-buying-opportunity-in-crypto-selloff-8212",
-     "published": "2026-12-04T01:22+00:00"
+     "title": "George Soros, Cathie Wood and Another Famous Investor Own Datadog. Here’s Who Bought Recently",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/george-soros-cathie-wood-and-another-famous-investor-own-datadog-heres-who-bought-recently?ref=yahoofinance&tlnk=yf-261207-qg23p52r",
+     "published": "2026-12-07T15:33+00:00"
     },
     {
-     "title": "GEMI261218P00001500 interactive stock chart | GEMI Dec 2026 1.500 put stock",
-     "source": "Yahoo Finance Australia",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xQ0k2VXBFdWc0WHI4MmpBbmtDajZNV2NhNU5YY3FSaFFPUEVYQjM1bUs5enRmMS1KOU1OTFl2OW5FWXRTU3lOTzVXZHFYYng5MTBBS25PQlFsTlpEU0N5R3I4LTc?oc=5",
-     "published": "2026-12-04T03:10+00:00"
-    },
-    {
-     "title": "GEMI Dec 2026 1.500 put (GEMI261218P00001500) stock price, news, quote and history",
-     "source": "Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkWEpFaXpkMnJHaHlrSVdpMFJzTU9qb3N6Q3hlU3V1RWVONjZQbURDV0VPc3RVdlFRZVNGSjhVeUU0T25lY1lSN2I4Q1ZLMHEyT2xGdEZUU0Z0ODZDdmY0TFFMQW5Udw?oc=5",
-     "published": "2026-12-04T01:43+00:00"
-    }
-   ],
-   "QTUM": [
-    {
-     "title": "QTUM Dec 2026 128.000 put (QTUM261218P00128000) Interactive Stock Chart",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zYW1qM095c1l1TVJOaEVLeVFpT08wQjdDRTlWbmpWZEdNSGhuNHNIMVpPQlM4UXNTZkdTdzh1UnpIczJVeXU5ZTBuZ3d0R1ZnLV9hNFhoOFBTUnZQamE2WTV5WFFhMDJ2V3c?oc=5",
-     "published": "2026-12-04T01:41+00:00"
-    },
-    {
-     "title": "Post Quantum Crypto Alert Puts Quantum Computing Stock Back In Focus",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeHNxZjZRLTBCVXMwWVpwSk1OR1FuSUhPTEk2WTlhQllJRXVTOE03b3JxZzd1T3VFTVJnWDA1N3drS0RtMEZJWVhhNjhMYk83eDB4Mk1NTElMSG9wUWo3YzNBMnZiRHBhZzlxNFljekNiM25MOFVPSUVPckpFTkhUOEZKTDZwa3dXMXRkem0wdXhMeTFRNWxtVFVRTQ?oc=5",
-     "published": "2026-12-04T01:14+00:00"
-    },
-    {
-     "title": "Stock Market Today, Dec. 3: Rigetti Computing Jumps as AI Security Warnings Boost Quantum Encryption Interest",
-     "source": "The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdmREN0RFSUJnMm5MXzBkbVZfSnZERUNvYlZhZ3huRERPRkpBTHQ0M2dQZkkybkFCX0c0VjBSR0x0bXZ5ZkxRakhuVkNyUFNxWXpucVJaMGRPLVdfVWZOOWVhS3VGMm9keU1XOC1uWE44ZC1nNHBNTGNNZzRXTDdKY3lUWC1KUXFjellZelpySHVLQktSVnNGc05CcWxXNDlJVi1IZTNzRnlLUlhIUnVsQVVkdUZHd3YzTTZtNnBIV01FTzFYM041TjJSVkFFeW5IZ3dub3c1ZkdaVjM3cGNIbElhc29yUzRZblVMVGtqMjI5Y2pQVzQwSkdwMA?oc=5",
-     "published": "2026-12-03T22:44+00:00"
-    }
-   ],
-   "SYM": [
-    {
-     "title": "Director Charles Kane Sells 2,000 Shares of Symbotic Inc (SYM)",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd20tR1VFSUFldlhpNk5ZMnFZanVoX3VCTU4wZkFDTXViVVJCQjMzV0otUjFIbHlDSmFvWnAzQmVzVDBndzRLY1Y5UnowRXl5UF84SHhScDdsY3RDOTAyNnQ4NWlTd2Y0Ykw3ZU5kSVJkcjJwamhIUkl0NUpCMzdLdS1DTnRhVnV1MjRZNXNOYlZhMnhhU0RWRnJxVlBYYTA?oc=5",
-     "published": "2026-12-04T02:46+00:00"
-    },
-    {
-     "title": "Symbotic Inc (SYM) Shares Fall 4.6% -- What GF Score of 58 Tells Investors",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUdGLU1SMTVyTGh1RXNiY2U2N1QzVnRkSS1DVkJEaFdZamFzemkyZ00yRWVGZTVQSTVrNnFiOE9lSTA5d3plQml1N3B2R3dBVkY2WU5RbGRIb0p2UTVmY1R2MW5Pd2xFcVk5cE5IR0wwYXZUWDUzcW9uWkFkUUJIYzNYR2lKeDFwa3JXMjh5eG5kQnhubkRlYzl2NlBFbTVrWER0WW5GSXpTdw?oc=5",
-     "published": "2026-12-04T00:32+00:00"
-    },
-    {
-     "title": "Symbotic (SYM) director Charles Kane redeemed units for 2,000 shares and sold them under a trading plan.",
-     "source": "Stock Titan",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPankwbF94T2JGUFl5eWVrcGdEZnNMeDNZWWktd05iZVpmemdEeGlGYnlwWTBIMWxFdjRBN1FaSW5PWlh5czIxdkViM1VrQ1ZUQTluMVhEamhMd0dyVVFWb2FXdlZfQTJfaHNyTWU3aDg5OWhIUWF0OV9IU08zQ3lwWUN1OFlzcXJoa0lXb0pFZEtXZENrdXdPYzhRd2JTX0lzdzJIcFl2dS0?oc=5",
-     "published": "2026-12-03T23:33+00:00"
-    }
-   ],
-   "ASML": [
-    {
-     "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
+     "title": "Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going?",
      "source": "24/7 Wall St.",
-     "link": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/",
-     "published": "2026-12-03T19:42+00:00"
+     "link": "https://247wallst.com/investing/2026/12/07/snowflake-is-jumping-after-earnings-and-up-30-this-year-can-the-rally-keep-going/",
+     "published": "2026-12-07T12:17+00:00"
     },
     {
-     "title": "Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment “the Key Segment”",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment?ref=yahoofinance&tlnk=yf-261203-pjgv9834",
-     "published": "2026-12-03T18:04+00:00"
-    },
-    {
-     "title": "UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders",
-     "source": "Stocktwits",
-     "link": "https://stocktwits.com/news-articles/markets/equity/ubs-sees-full-us-china-tech-decoupling-as-unlikely-amid-nvidia-ai-chip-scrutiny-favors-select-tech-leaders/cN55twsR9AI",
-     "published": "2026-12-03T15:15+00:00"
-    }
-   ],
-   "MDB": [
-    {
-     "title": "MongoDB (MDB) Stock Fair Value Falls After Slower Customer Adds And Cautious Guidance",
+     "title": "Workday Stock And Other Cash Rich Software Names If The Fed Pauses",
      "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/mongodb-mdb-stock-fair-value-001616827.html",
-     "published": "2026-12-04T00:16+00:00"
-    },
-    {
-     "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q",
-     "published": "2026-12-03T20:35+00:00"
-    },
-    {
-     "title": "BofA calls MongoDB stock 'good but not good enough' after beat",
-     "source": "TheStreet",
-     "link": "https://www.thestreet.com/investing/bofa-mongodb-stock-good-not-good-enough",
-     "published": "2026-12-03T19:37+00:00"
-    }
-   ],
-   "BTC": [
-    {
-     "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
-     "source": "DD News",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR3NfR0JyNXFybU5vRDRlSE8yY1QtY0dqYjc5Nlp4czBiWmt6X2VvcXhHRFVoaWpjNXMxUGM0WXhKX3Vic0hjVU9TMTdLM0dieHdUOEpfRXZBaHlWVlo1a3l0N0ZEU0hWRUhlOC12MUt1SnM2ajZMbWFubnNPQ2RZM0dsQ3VCQ3M3RDBhNUctSmJSQ2NCb3ZCNTZqWFNOb2FValhZWDU3Zw?oc=5",
-     "published": "2026-12-04T05:32+00:00"
-    },
-    {
-     "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa0FTQWhDWGJFb2VFWWJhZUpUN0JLQUpoWFNVcVBrNHJrOHFzeERmMHhmMTlGUUs2a2hoaEx3SHFWRUY0T1NBd3I4MFdnckhxeFBLWXZtUDc1d0dMU3VkYm4wQndPT3hQTzlCcXl6Ql81TVFHX01kVXRwTEdMa3h1TlozY1pSc2RPNjdWR2NURDQxb0VXcUVucUFGdVE?oc=5",
-     "published": "2026-12-04T05:26+00:00"
-    },
-    {
-     "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC falls to lowest level since August 2024 as ETH retreats to April 2025 levels and XRP slides to November 2024 levels",
-     "source": "www.tmgm.com",
-     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNMjk4ajZQeUtLVmF1b0lGeTBTV3g0R1VYZzdlYUVpeHNjR3g3VF9pQUltR2FzMFpwTTk0dnJUT1d5NGI1Z0w1V2oyWGFKZEVWV3ktaXpERDh4VGlXSzJJZi1oSnByWHFPNmpiOThiRS0weTlHTUlLc05IRWdIcC0yRXdLTS1LYWx3cXZzd1JXa0ZYNFpHZEdxeDNORXNURHZCaklKWnVNWFRXMXVBQ3daY09ESVFfdURMUW4wSVF1Nm9zOVEtRmlCUUJMQU5vcXFHaG16SWRSQlZBNUNpUVIxajExRW85V080QV84bmlfU3NBamJQTzVqZE56WGN0ZEZJSnJ6MDZDSUtJS0U2R29pYnZMQmJlVEpiSEFWRE9xYTczOFpjNFFFb1dVWnNiTWFW?oc=5",
-     "published": "2026-12-04T05:13+00:00"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/workday-stock-other-cash-rich-042331628.html",
+     "published": "2026-12-07T04:23+00:00"
     }
    ]
   }
  },
  "earnings_next_7_days": [
-  {
-   "ticker": "ARQQ",
-   "date": "2026-12-09"
-  },
   {
    "ticker": "AVGO",
    "date": "2026-12-09"
@@ -396,105 +392,183 @@
   {
    "ticker": "COST",
    "date": "2026-12-10"
+  },
+  {
+   "ticker": "ORCL",
+   "date": "2026-12-14"
   }
  ],
  "news": {
   "pt_news": {
    "items": [
     {
-     "title": "Bacalhau a preço de luxo. Como vão as famílias pagar este Natal?",
-     "source": "Público",
-     "link": "https://www.publico.pt/2026/12/04/economia/podcast/bacalhau-preco-luxo-vao-familias-pagar-natal-2197159",
-     "published": "2026-12-04T05:30+00:00",
-     "summary": "O bacalhau está 34% mais caro do que há um ano e o cabaz de Natal atingiu um novo máximo. Quanto vai custar sentar a família à mesa? Neste episódio, conversamos com o porta-voz da Deco Proteste."
-    },
-    {
-     "title": "Seguro não pode ter medo de infligir uma derrota ao PS",
-     "source": "Público",
-     "link": "https://www.publico.pt/2026/12/04/opiniao/opiniao/seguro-nao-medo-infligir-derrota-ps-2197171",
-     "published": "2026-12-04T05:29+00:00",
-     "summary": "O Presidente da República é o único órgão cuja actuação respeitará quer os respectivos poderes constitucionais quer a urgência de uma clarificação. Opinião de Francisco Mendes da Silva"
-    },
-    {
-     "title": "Cartas ao director",
-     "source": "Público",
-     "link": "https://www.publico.pt/2026/12/04/opiniao/opiniao/cartas-director-2197079",
-     "published": "2026-12-04T04:47+00:00",
-     "summary": ""
-    },
-    {
-     "title": "4h. PM avisou Seguro sobre recusa de aplicação do IVA zero",
+     "title": "TAP. “Sec. Estado não diz o que fazer, faz uma pergunta”",
      "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/4h-pm-avisou-seguro-sobre-recusa-de-aplicacao-do-iva-zero/",
-     "published": "2026-12-04T04:37+00:00",
-     "summary": "O Expresso avança que António José Seguro já tinha conhecimento da posição do Executivo a 25 de novembro. Ainda, a presidência aberta do Presidente da República está quase cumprida."
+     "link": "https://observador.pt/programas/resposta-pronta/tap-sec-estado-nao-diz-o-que-fazer-faz-uma-pergunta/",
+     "published": "2026-12-07T16:47+00:00",
+     "summary": "Ana Suspiro explica que o Hugo Espírito Santo não anunciou uma decisão, mas lançou um desafio aos partidos. A grande repórter do Observador sublinha que a oferta da Lufthansa não dura para sempre."
     },
     {
-     "title": "4h Edmundo González aterra na Venezuela após mais de dois anos no exílio",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/4h-edmundo-gonzalez-aterra-na-venezuela-apos-mais-de-dois-anos-no-exilio_a1_1783259",
-     "published": "2026-12-04T04:13+00:00",
-     "summary": ""
+     "title": "Miguel Oliveira é o único português no Mundial de Superbikes em 2027",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/07/desporto/noticia/miguel-oliveira-unico-portugues-mundial-superbikes-2027-2197507",
+     "published": "2026-12-07T16:41+00:00",
+     "summary": "Listas de pilotos inscritos nos quatro campeonatos do Mundial de Superbikes de 2027 foram divulgadas nesta segunda-feira pela Federação Internacional de Motociclismo."
     },
     {
-     "title": "3h. Marco Rubio diz que Rússia não está interessada na paz",
+     "title": "Mina do Barroso bate recorde em consulta pública",
      "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2514/",
-     "published": "2026-12-04T03:17+00:00",
-     "summary": "Rubio terá dito a diplomatas da NATO que a Rússia não quer negociar seriamente um acordo com a Ucrânia. Ainda, o PS admite deixar cair a proposta do IVA zero, se o governo a substituir."
+     "link": "https://observador.pt/2026/12/07/consulta-publica-do-recape-da-mina-do-barroso-fecha-com-recorde-de-21-491-participacoes-e-oposicao-em-peso/",
+     "published": "2026-12-07T16:41+00:00",
+     "summary": "A consulta pública do relatório ambiental da Mina do Barroso terminou na sexta-feira com 21.491 participações — um máximo nacional. APA terá agora de decidir sobre a conformidade do projeto de lítio."
+    },
+    {
+     "title": "Reassess support for EU green hydrogen transport corridor, urges ZERO",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/reassess-support-for-eu-green-hydrogen-transport-corridor-urges-zero/",
+     "published": "2026-12-07T16:41+00:00",
+     "summary": "Portuguese environmental organisation ZERO has urged reassessment of the European Hydrogen Strategy, arguing that green hydrogen should be reserved for sectors that are difficult to decarbonise and no more. In The post…"
+    },
+    {
+     "title": "Major earthquake drill brings over 150 emergency responders to Lagos",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/lagos-rescue-day-earthquake-emergency-exercise/",
+     "published": "2026-12-07T16:40+00:00",
+     "summary": "Over 150 emergency responders from mainland Portugal, Madeira and Spain descended on Lagos on Saturday (December 5) to take part in a large-scale civil protection exercise designed to test the The post Major earthquake…"
+    },
+    {
+     "title": "Governo relança apoio de 35 milhões a jovens agricultores",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/07/governo-reabre-apoio-a-instalacao-de-jovens-agricultores-com-35-milhoes-de-euros-e-condicoes-simplificadas/",
+     "published": "2026-12-07T16:39+00:00",
+     "summary": "O concurso abre esta semana e as candidaturas decorrem durante dois meses. Com esta medida, o total de apoios disponibilizados a jovens agricultores ultrapassa os 350 milhões de euros."
     }
    ],
    "failed_feeds": []
   },
   "housing": {
-   "skipped": true
+   "items": [
+    {
+     "title": "Julian Casablancas é herdeiro? Saiba a verdadeira fonte de renda do cantor do The Strokes",
+     "source": "Rolling Stone Brasil",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRHBMOVdhLUZpLTBWU2lBWlBkYlpnVUdkUzJqM3FkT2FVVVlha1JmUlk5clgtcmFoWWFLQXJVWmpYd010U1d0Y1R5d2xoMFJBa3VJMEZCbUhJeDI3aTRaT1VaMEhPQUFwVVluUVB6dXl6VHJQdUVfaFdVa2pWTWNSSTU0NVB4MnEwSEx6dU9zOGZsUmpTWlNidTI3SmlxRkctU2ZSZzNNeXkzMUdQdXNEQkhUSkxNaWhjN2tiSEMzYndMQQ?oc=5",
+     "published": "2026-12-07T16:46+00:00",
+     "summary": "Julian Casablancas é herdeiro? Saiba a verdadeira fonte de renda do cantor do The Strokes Rolling Stone Brasil"
+    },
+    {
+     "title": "BMP, liquidada pelo BC, tem conexão com R$ 8,1 bilhões em títulos de renda fixa",
+     "source": "Exame",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZXZXU2tYdHA4Tzl5bEhnRUwtMDJrSE9RemVBQ3k2eTJxeEhfY1JIT1RkVEEwY0l4RU9KVUN0QVZnc2lIYkxPdzItMjFxRk83RTBtSGItMW1nRXRycVFiUUV2R3o2bkJpOEVHYXpWaVdUME91OGhFY2NvTm1BWU0xcjVzM1dLXy1Xb2JiQWpsTzZENkNJcWpqUS16Tm8yV0dxUkxaWUgyMW5hbVFBdWJV?oc=5",
+     "published": "2026-12-07T16:40+00:00",
+     "summary": "BMP, liquidada pelo BC, tem conexão com R$ 8,1 bilhões em títulos de renda fixa Exame"
+    },
+    {
+     "title": "Mais de um quinto do parque habitacional municipal precisa de obras",
+     "source": "Vida Imobiliária",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLU1pNHFIQmFCVTlsaVZCMktPNWVWaEF1OFJBNmh0WXR2eHJ0Z0hHYmdPZ3Fqa2QxZW1zR0xYMXY1VnVtN2dxNFR3NkNWUWIyV2djeGdkaGtsazZITWtDT09rS0Y1N1JRejQyMVN3Xy1DNHNhSmU1SkFfaXkxUjZUblZ2Mlk3YmJXaHNMZmZZRDgxbTFJNGRCSlJCN0dLOEQ1N3VVTnMwUFV3VldXUVdVOTRaX2Z3QQ?oc=5",
+     "published": "2026-12-07T16:34+00:00",
+     "summary": "Mais de um quinto do parque habitacional municipal precisa de obras Vida Imobiliária"
+    },
+    {
+     "title": "Portugal’s rents per square metre rise 5.3% in 2026",
+     "source": "Essential Business",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbC0tak9rc0RDM0VRNjlDZXBHMDk4eTZySHltM0ZtX0ZFdHRaT0dNWHFwXy1nRjF0M252SXRCRXpNZ0xqNEFEZHpWQUxPdXFVUkdxWFpvM2NFa1NJWjhsMFFTVEw2UlNiREp0X0haNnpzOVExMWRDbVFCMHhyRFFDU2J2elZQdkNlbFFNZEF2dTVKenYxTkpyN3Fscw?oc=5",
+     "published": "2026-12-07T12:18+00:00",
+     "summary": "Portugal’s rents per square metre rise 5.3% in 2026 Essential Business"
+    },
+    {
+     "title": "Renting in Spain: why most tenants deal with small landlords",
+     "source": "Idealista",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQkJjZ2VabVNFYkpLWmdXZ2ttVE1BZ3JXRmkzTXN0UnJ0MGtjS3drQ1ZCMHFrUFROS25hcTIxbjNBVDZILTFsUTJnOVVvSTRZbWVzejhmZlczeEh5dlYzaElzdE9VNjFsb3oxdTF6LUNLVzI2SDB0clZxUzZRdDJLLXcwblg1RzhScUgwLVEtZ05YRFhrUzh4b3JUVGg2M1B3Yml6Z3ZObWRoVUlMYnF1dVM2c202S0lBOFFTN252blNMVDdNbEtIZGFPbFpnQjN1TDBDNtIB2gFBVV95cUxQb2VJc2EzYkVyVWpTTGV4anpyMEtnVFV6aEV0Y0FVc21SUDYxbFQ0WVJ4aENhWFFSLTl2T25obHhRTUtRakFLOXY4V21pUi0zcGZHZ29UY01jUG1xdnh0WE5EZUxNMjlWWVNnZURVWDBLTnpZVGZWcHllQ1h4WUM5aUlvd1pjVzRIdHBkMXVBa2VZSzFxV05kX1lZclBZVTdaaTJiaDB2LTVFNG9qa3JsZnFHYmp0MWxQeFp5ZjktVXJKLVZDSi1fZUQ1dGZ6ZnhNWnJVYlhxeG16dw?oc=5",
+     "published": "2026-12-07T08:00+00:00",
+     "summary": "Renting in Spain: why most tenants deal with small landlords Idealista"
+    },
+    {
+     "title": "Shared housing law: Can apartment owners rent out rooms individually? | Khaleej Times - newspaper",
+     "source": "Magzter",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ2cySGVrZmRJQ1dzczNzd1FDeXJUUlI4R1M2ZzJicHAxYmdCQ1J2UWNhbE5DbkN0aXhYVUl6REJOZHVTYnRVVDllYUdBU1dHVkg4d0VPRExmUFdlQVFCemp0NjQyd2c0RjhZUnpqbENuVlNXeTdBU3NJX19sbnJPZ2ZSekx3YmFGMmJFWmREMTE0RVREc0trSWpLQjBtZ2wxQU9Kc2NHYkY2MER5cTNIQTI5NkJOdTlDN0pOQ1RGT00?oc=5",
+     "published": "2026-12-07T05:41+00:00",
+     "summary": "Shared housing law: Can apartment owners rent out rooms individually? | Khaleej Times - newspaper Magzter"
+    }
+   ],
+   "failed_feeds": []
   },
   "immigration_tax": {
-   "skipped": true
+   "items": [
+    {
+     "title": "Vai viajar para a Europa? Conheça as novas regras de imigração e saiba como evitar transtornos",
+     "source": "Rádio Itatiaia",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWGlSVWxTbUpSeFdjcFg2VUJxTDdWUzY5VkM2ZGtrVzdaTmhSR2F4RzkzSEo0aDlrZnlMVVBncF9mbUhMLVpEUndOa1lidmdSUlhwS1BsU1lBRDdHM0MzVlJrdURoOWozZ2ktckFwZEFDaUJiSzJXN19FdmFYR0k1Z2kxdklzTG9YUWpnakxQMmMtaktUZVA4SkpZV0E3ZGdidnhjdEtTY0lORW1GZ1JYNzR3NlpvblpLS040dEMyTjAtbk1RVmxVTlUxNjZidjdDY2pwVUplZ1VaUThFb0NTbWRSMWs4QmhSTVM3S0FR?oc=5",
+     "published": "2026-12-07T15:30+00:00",
+     "summary": "Vai viajar para a Europa? Conheça as novas regras de imigração e saiba como evitar transtornos Rádio Itatiaia"
+    },
+    {
+     "title": "Comunicado de fim de Ano do Museu da Imigração Japonesa",
+     "source": "Bunkyo",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UQXJBQ3JEV1VmSTVlcG1zalF3NjJQVFlvTWxYYllSV0lrR3J4Q2VqSFlObFlOVG93ZVVWaUZJYnJiZVF3VFJoX1NRUHRxV2hxZzdWMzBLMmxUVGdDUmlJdm9pY3dFX3hKOFRsVA?oc=5",
+     "published": "2026-12-07T15:13+00:00",
+     "summary": "Comunicado de fim de Ano do Museu da Imigração Japonesa Bunkyo"
+    },
+    {
+     "title": "Justiça dos EUA determina soltura de brasileiro e impõe condições para nova detenção",
+     "source": "Jornal Nossa Gente",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjFmUmlDUUxtbm1wSGRLa2pPQmZVY2loYnJWZ2ZZRTlKc0JtcldWY2ZDbGN5T3AtNWRoSzdYeEF2RU4xWDFXZWtmZE5GTWFjNVp4VE9PcFVTcnprSkpINXRVeVlMSF9TSllGRktjSGk1QUhOOFROLXNHb0luRmd1SHVaSnphdU5JX25pd3FpOWpJNmkxcGJXbklEZEZpb3pmQ0J3RV96clBtZGczN3R2TkV3?oc=5",
+     "published": "2026-12-07T14:20+00:00",
+     "summary": "Justiça dos EUA determina soltura de brasileiro e impõe condições para nova detenção Jornal Nossa Gente"
+    },
+    {
+     "title": "Latvia's 'golden visa' scheme under renewed scrutiny / Article",
+     "source": "Latvian Public Media",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPanZZQkQxdk82UWVuV2FWMnRsOVlWQWR3SXVFSHN5UG90NFBHaUhNcHVnOTRzZmFXRWgyUXkxM2poamxCV1Q3UnhtOHhNSjFWSnNLS2FBQnF3eVp2cWp2VDk1NjJwbFUtV29BYkY4SExwQ3JGcnROdFM3Yjl3TjFTVXViNEUtV0JQN21oZ3IxYnc3b1ZnNmJxS0xlVTZmVnVfbjRRRUVhckhHQmhWZlBJMUF3?oc=5",
+     "published": "2026-12-06T06:19+00:00",
+     "summary": "Latvia's 'golden visa' scheme under renewed scrutiny / Article Latvian Public Media"
+    }
+   ],
+   "failed_feeds": []
   },
   "ai": {
    "items": [
     {
-     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "title": "Ars Live: How to make sure AI benefits society",
+     "source": "Ars Technica AI",
+     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "published": "2026-12-07T16:00+00:00",
+     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+    },
+    {
+     "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+     "source": "Ars Technica AI",
+     "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+     "published": "2026-12-07T14:27+00:00",
+     "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
+    },
+    {
+     "title": "Welcome to the age of AI paranoia",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+     "published": "2026-12-07T07:30-05:00",
+     "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when t…"
+    },
+    {
+     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+     "source": "MIT Tech Review",
+     "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+     "published": "2026-12-07T11:21+00:00",
+     "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he t…"
+    },
+    {
+     "title": "Harness Adapters for All, Now!",
      "source": "Hugging Face",
-     "link": "https://huggingface.co/blog/qwen4",
-     "published": "2026-12-04T00:00+00:00",
+     "link": "https://huggingface.co/blog/harness-adapters-for-all",
+     "published": "2026-12-07T00:00+00:00",
      "summary": ""
     },
     {
-     "title": "Silicon Valley, is this your king?",
+     "title": "Apple could build an App Store for AI agents",
      "source": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-     "published": "2026-12-03T18:15-05:00",
-     "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiat…"
-    },
-    {
-     "title": "Rumors of the encryption AI apocalypse keep coming",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-     "published": "2026-12-03T17:59-05:00",
-     "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption stand…"
-    },
-    {
-     "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-     "source": "Ars Technica AI",
-     "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-     "published": "2026-12-03T21:38+00:00",
-     "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
-    },
-    {
-     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-     "published": "2026-12-03T15:22-05:00",
-     "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint m…"
-    },
-    {
-     "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-     "source": "Ars Technica AI",
-     "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-     "published": "2026-12-03T18:39+00:00",
-     "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says."
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+     "published": "2026-12-06T14:11-05:00",
+     "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of…"
     }
    ],
    "failed_feeds": []
@@ -502,46 +576,46 @@
   "labs": {
    "items": [
     {
-     "title": "Bitcoin Dodged the Anthropic Scare, but the NSA Warning Hits Closer to Home",
-     "source": "www.blockhead.co",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON3ZGM0cwdWVORklRQXFRZXlxYlBHanJveUU5ck1nUUllb1FDTlZhbGl0ZWc1VTBLdGFjOThpRmFJd19YS19nNjFjeUJCcEVWVzVGa2IzZXk2Sll6TGFNamgwNkItQjlYaUFCUGs4blBZLTY5MXowQm5TUkRjUmN0VHV2ZmNTNUNRc05pWTE1RGF2d3k2S2RGYi1LUDRmTW8?oc=5",
-     "published": "2026-12-04T05:34+00:00",
-     "summary": "Bitcoin Dodged the Anthropic Scare, but the NSA Warning Hits Closer to Home www.blockhead.co"
+     "title": "OpenAI, Anthropic say they are speeding up efforts to prevent cryptography attacks",
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZqdnZkQlVzczd4MkRPRUYyRFM5RDlXMmxYQ3l5cUdiWVd6djRPYXZHQlNVUXNMcFRReFdZVENuMDN5UmRBUEtQNU5BblRNUDNoRHUtaDktMXhIczF2T1M4TVdXZGZYVldlcWhCQkhrd1hVMlNvei0yRkVmcDRKak00VDBKT3pNbzZQcVpaN2IzOHNiVzRfU3ZlUjJYeWVhclVzOXctYVVfMUFRWnZBNVpmaFBDVl9sRjlySGNJT1dpdw?oc=5",
+     "published": "2026-12-07T16:42+00:00",
+     "summary": "OpenAI, Anthropic say they are speeding up efforts to prevent cryptography attacks CNBC"
     },
     {
-     "title": "Nscale pushes its IPO into 2027, adding pressure to fund its Anthropic data centre",
-     "source": "Dealroom",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXd5SjA4Q04xeXlyc09JaFdtVzJnYjYzR2JsMEtNVXdhUkx2T3ZKdjJVR3dPNDY1Tm9SZE8xcnB6emwwQnlIMWFybjZuanBPVWwwc2xxcFoySm44RnV3Qzg5c2k3Ylk5V3NFTW9oOGJiTzdFa2JRZ3pIakpUN01tMVljWmMwNExXT0s3djR5UEdnY0x4OW1ZR3pkcFB3VTlJcU9NRW1adm5IRHRjdXhDRFpWMmZ2Zw?oc=5",
-     "published": "2026-12-04T05:31+00:00",
-     "summary": "Nscale pushes its IPO into 2027, adding pressure to fund its Anthropic data centre Dealroom"
+     "title": "OpenAI, Anthropic Uncover Cryptographic Weaknesses",
+     "source": "BankInfoSecurity",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWHZ1R09qWE43d1FRSVo5OXhRRHpKdzRfR3o0akwxaXJKbDNsQnppTzQ0V0F1eUpIX1dXX2pIUm1FWW5aUnRpdDBESllsSTdhQWVtb3gwN2dOVVNGZzNNdjhYTGhrQ1QwT2h6WmhaTUFSaDh4RWpTeExQemtIWUVHMUZGZU5USTNOQ0YyM2pXTVpGd1ZP?oc=5",
+     "published": "2026-12-07T16:34+00:00",
+     "summary": "OpenAI, Anthropic Uncover Cryptographic Weaknesses BankInfoSecurity"
     },
     {
-     "title": "NEC launches AI-assisted modernisation service using Claude Code",
-     "source": "Telecompaper",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMV80ZGRTUC1qVlpTNzFfaTZGR2kxY0ZTOERiZDNnRHozbFlyd2FvbHQwNnRBYnVZZlY4VExIajlGVVpwUWk3WGVMeUdjd2ZaVGZ5N1dzVnFBbXM4a3ZqUHg1RkplN0w0cV9PSlZZLW9QdzVPdnRRVXY5MU5FdW5tLXdmNEpVT0pxd0ExR2hLZm1sMEEwcmlPZkZsSnFsWFpyM0NPZEZMd3Atc1U?oc=5",
-     "published": "2026-12-04T05:28+00:00",
-     "summary": "NEC launches AI-assisted modernisation service using Claude Code Telecompaper"
+     "title": "OpenAI finally brings a useful Claude Code feature to ChatGPT and Codex",
+     "source": "Neowin",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1JocGNzTlVSbmE2M0h3UFliYTNkUU82bzlmbkk0VWlLN1lQTzJFcHF0M0J1TUx3RW4zczlMRTBSQ3ZRX1FQT2doSDU2ZnotSVpCV3AtX1RHN0dLVkR1U3Mxb1FsN3FPbHd0WnN2NHlIa2JVbW1EMjhQY1hrV3dHNm9OODRDVjQwaE5JelZQYTgzRndta2pEZjF0UUVzeXdSamc?oc=5",
+     "published": "2026-12-07T16:30+00:00",
+     "summary": "OpenAI finally brings a useful Claude Code feature to ChatGPT and Codex Neowin"
     },
     {
-     "title": "v0.40.21",
-     "source": "Ollama releases",
-     "link": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
-     "published": "2026-12-04T05:22+00:00",
-     "summary": "Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. What's Changed build: add sm120 to cuda woa preset by @sarahwu185 in #20138 llama.cpp: version bump b12973 by @dhiltgen in #20145 docs: document licenses field…"
+     "title": "OpenAI asks federal courts to dismiss Tumbler Ridge shooting suits",
+     "source": "NewsBytes",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYzRfTVF2ZzMwbHIwMGhkcFpmWkI2ZG9PbE9yQXRYMzBBc01YdU9CMF9QXzBiOWZGbHVGSncyMnNydEctd3Jxb2cySkYtMmFWeUJrcjlCRmUtZmtiQ3VwWEx4cHI5NW5YTms3M3ZuZFMtbkJrbk93LVlnZHRJaVpSTlBCWE1UNUZYeXFoekRHUWJyVURYamhCOFNaNEh1c0FueGRMeGFzMG1CQjZCZl9VQW5NQQ?oc=5",
+     "published": "2026-12-07T16:24+00:00",
+     "summary": "OpenAI asks federal courts to dismiss Tumbler Ridge shooting suits NewsBytes"
     },
     {
-     "title": "LingX-Live-1 vs GPT-Live-1: 0.3 Points, 2.4x Price",
-     "source": "OrcaRouter",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SUlUwR2s1NnNsZ2dseVVaMXI5dnNvWVRWT1paZDN4aW9Bc2FROEJnRU13ak9OZFQ0UzBhYVFHdjRGemhzV2x3Sm9mcldCNlJGdTJDc2xuTU0zTW1POXVsZFItdUszdUhj?oc=5",
-     "published": "2026-12-04T05:08+00:00",
-     "summary": "LingX-Live-1 vs GPT-Live-1: 0.3 Points, 2.4x Price OrcaRouter"
+     "title": "OpenAI, Anthropic Say No Immediate Quantum Threat, Yet Fast-Track Security Upgrades; Fed Chair's Dilemma",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ2xRVUpYRUc3VTUxSFk2VExaMjNjR2FFWHBwWDAyOXV1SlU1b2xDZVhUVTlEakdQV2FzalNPSHZPaGJDclpEQXdFUERuT0dlRXBSLVBsQWN0VzFjbU56c2RpTnAyVG5aRHN4dzdtR1NGUjh3eUJuc29jMG5pRTQyTU94bzJYVEROV1FQUjBmcG01anBQc2NjV25FbVJDeEdzNmtIUWxTUU9SY1JNem9ISS1VMXM4UTJObExDRnZBMDBsR0FWdVZMRkVCTmY5MWVyRGZ6SDd1OWZ6bGo5cGlKNURR?oc=5",
+     "published": "2026-12-07T16:22+00:00",
+     "summary": "OpenAI, Anthropic Say No Immediate Quantum Threat, Yet Fast-Track Security Upgrades; Fed Chair's Dilemma Benzinga"
     },
     {
-     "title": "OpenAI Revenue Growth Stalls Abruptly; Taiwan Stocks Plunge Over 800 Points Intraday as AI Supply Chain Selloff Spreads",
-     "source": "BigGo Finance",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYzZEeHdsYU1qdHF2d3VPZHBCWHJ1SlJHckJXTWw4ZVg4Q29Fd2czLUE2SGJ2bjNrdFd0eWxwMDVXckRuck4zVDQ2N1hoNWs3S3JTcnJfc0tUT0lhWkxpR1VkNDdsbW1IZEtQTXpSX2JIc25iS2c?oc=5",
-     "published": "2026-12-04T04:55+00:00",
-     "summary": "OpenAI Revenue Growth Stalls Abruptly; Taiwan Stocks Plunge Over 800 Points Intraday as AI Supply Chain Selloff Spreads BigGo Finance"
+     "title": "OpenAI says ChatGPT refused Tumbler Ridge shooter over 1,800 times",
+     "source": "MLQ.ai",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRkVoZnlDaE90T0NFM2pMSkpSdi1JT2g2VjVaeUhiUENYNFVCbU9obS1hSFFidmlLaFNya1pFRVk3azFhNjF4ZTRkaUxRSWprclRPLThCUXhyVl9wTV9qTko1ZTlVRjZ4Q0FaR3U2dEFtNlNZRmlSOWsxZ05rUkIzdkFXS1ZycXI5Ujc3czBDOA?oc=5",
+     "published": "2026-12-07T16:20+00:00",
+     "summary": "OpenAI says ChatGPT refused Tumbler Ridge shooter over 1,800 times MLQ.ai"
     }
    ],
    "failed_feeds": []
@@ -549,39 +623,11 @@
   "software": {
    "items": [
     {
-     "title": "dart_internal-v0.2.20",
-     "source": "Dart",
-     "link": "https://github.com/dart-lang/sdk/releases/tag/dart_internal-v0.2.20",
-     "published": "2026-12-03T13:22+00:00",
-     "summary": "Publish dart_internal version 0.2.20"
-    },
-    {
-     "title": "Chrome for Android Update",
-     "source": "Chrome",
-     "link": "http://chromereleases.googleblog.com/2026/12/chrome-for-android-update_02017500733.html",
-     "published": "2026-12-02T16:00-08:00",
-     "summary": "Hello Everyone! We've just released Chrome 159 (159.0.8154.58) for Android to a small percentage of users. It'll become available on Google Play over the next few days. You can find more details about early Stable relea…"
-    },
-    {
-     "title": "Early Stable Update for Desktop",
-     "source": "Chrome",
-     "link": "http://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop.html",
-     "published": "2026-12-02T13:25-08:00",
-     "summary": "The Stable channel has been updated to 159.0.8154.58/.59 for Windows , Mac as part of our early stable release to a small percentage of users. A full list of changes in this build is available in the log . You can find…"
-    },
-    {
-     "title": "Stable Channel Update for ChromeOS / ChromeOS Flex",
-     "source": "Chrome",
-     "link": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos.html",
-     "published": "2026-12-02T10:36-08:00",
-     "summary": "The Stable channel is being updated to OS version 16868.37.0 (Browser version 158.0.8127.123) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug Visit our ChromeO…"
-    },
-    {
-     "title": "1.149.0",
-     "source": "VS Code",
-     "link": "https://github.com/microsoft/vscode/releases/tag/1.149.0",
-     "published": "2026-12-02T14:32+00:00",
-     "summary": "https://code.visualstudio.com/updates/v1_149"
+     "title": "Update CHANGELOG for 3.50.2 (#197966)",
+     "source": "Flutter",
+     "link": "https://github.com/flutter/flutter/releases/tag/3.50.2",
+     "published": "2026-12-04T23:16+00:00",
+     "summary": "Update CHANGELOG.md for Flutter 3.50.2 stable hotfix"
     }
    ],
    "failed_feeds": []
