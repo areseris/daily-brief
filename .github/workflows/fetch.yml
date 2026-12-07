@@ -2,9 +2,12 @@ name: Fetch daily brief data
 
 on:
   schedule:
-    # GitHub cron is UTC only. 05:05 UTC = 05:05 Lisbon in winter, 06:05 in summer,
-    # so the file is ready before the 06:48 Lisbon brief year-round.
-    - cron: "5 5 * * 1-5"
+    # GitHub cron is UTC only and scheduled runs are often delayed or dropped, so
+    # run several times before the 06:48 Lisbon brief. Odd minutes avoid the
+    # top-of-hour queue. Each run overwrites the same day's files.
+    - cron: "17 1 * * 1-5"
+    - cron: "41 3 * * 1-5"
+    - cron: "23 5 * * 1-5"
   workflow_dispatch:
 
 permissions:
