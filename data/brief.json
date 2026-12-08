@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-08",
  "weekday": "Tuesday",
- "generated_at_lisbon": "2026-12-08T14:52:20+00:00",
+ "generated_at_lisbon": "2026-12-08T16:56:30+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,9 +13,9 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,268.71</td><td class=\"n\"><span class=\"up\">+0.64%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,070.35</td><td class=\"n\"><span class=\"up\">+1.03%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,627.68</td><td class=\"n\"><span class=\"up\">+0.41%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,261.00</td><td class=\"n\"><span class=\"up\">+0.41%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">26,685.50</td><td class=\"n\"><span class=\"up\">+0.74%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,601.00</td><td class=\"n\"><span class=\"up\">+0.24%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0855</td><td class=\"n\"><span class=\"up\">+0.31%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-08 session; futures and FX vs previous close.</div>",
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,229.23</td><td class=\"n\"><span class=\"up\">+0.09%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">23,897.42</td><td class=\"n\"><span class=\"up\">+0.30%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,479.08</td><td class=\"n\"><span class=\"up\">+0.12%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,226.00</td><td class=\"n\"><span class=\"down\">-0.07%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">26,544.50</td><td class=\"n\"><span class=\"up\">+0.20%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,458.00</td><td class=\"n\"><span class=\"down\">-0.05%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0874</td><td class=\"n\"><span class=\"up\">+0.49%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-08 session; futures and FX vs previous close.</div>",
   "weather": "<div class=\"mv\"><b>Today</b>: Clear, 8–18°C, rain 0%, wind 13 km/h E (gusts 22). Sun 07:43–17:14.</div><div class=\"mv\"><b>Tomorrow</b>: Partly cloudy, 6–16°C, rain 0%, wind 13 km/h NE (gusts 24). Sun 07:44–17:14.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": "<div class=\"mv\"><b>DDOG</b> <span class=\"up\">+9.95%</span> $192.02 — <!--CAUSE:DDOG--> <a href=\"https://www.tikr.com/blog/george-soros-cathie-wood-and-another-famous-investor-own-datadog-heres-who-bought-recently?ref=yahoofinance&amp;tlnk=yf-261207-qg23p52r\">TIKR</a></div><div class=\"mv\"><b>FTNT</b> <span class=\"up\">+7.33%</span> $180.72 — <!--CAUSE:FTNT--> <a href=\"https://finance.yahoo.com/technology/articles/palo-alto-networks-platform-strategy-121300489.html\">Zacks</a></div><div class=\"mv\"><b>CRWD</b> <span class=\"up\">+7.00%</span> $262.67 — <!--CAUSE:CRWD--> <a href=\"https://247wallst.com/investing/2026/12/08/jim-cramers-club-just-took-profits-on-crowdstrike-stock-for-a-186-gain/\">24/7 Wall St.</a></div><div class=\"mv\"><b>ZS</b> <span class=\"up\">+6.84%</span> $292.58 — <!--CAUSE:ZS--> <a href=\"https://247wallst.com/investing/2026/12/08/jim-cramers-club-just-took-profits-on-crowdstrike-stock-for-a-186-gain/\">24/7 Wall St.</a></div><div class=\"mv\"><b>NET</b> <span class=\"up\">+6.25%</span> $384.95 — <!--CAUSE:NET--> <a href=\"https://www.tikr.com/blog/mizuho-raises-its-cloudflare-target-to-415-on-the-post-quantum-push-is-it-still-too-low?ref=yahoofinance&amp;tlnk=yf-261208-fh2gr3xc\">TIKR</a></div><div class=\"mv\"><b>PANW</b> <span class=\"up\">+5.04%</span> $478.06 — <!--CAUSE:PANW--> <a href=\"https://247wallst.com/investing/2026/12/08/jim-cramers-club-just-took-profits-on-crowdstrike-stock-for-a-186-gain/\">24/7 Wall St.</a></div><div class=\"mv\"><b>MDB</b> <span class=\"up\">+4.26%</span> $268.08 — <!--CAUSE:MDB--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-crowdstrike-071300880.html\">Zacks</a></div>"
+  "movers": "<div class=\"mv\"><b>DDOG</b> <span class=\"up\">+11.40%</span> $194.55 — <!--CAUSE:DDOG--> <a href=\"https://www.fool.com/coverage/better-buy/2026/12/08/datadog-vs-okta-which-tech-stock-is-a-better-buy-for-2027/\">Motley Fool</a></div><div class=\"mv\"><b>FTNT</b> <span class=\"up\">+8.29%</span> $182.35 — <!--CAUSE:FTNT--> <a href=\"https://www.tikr.com/blog/sailpoint-soars-12-as-ai-driven-arr-tops-120-million-ceo-calls-non-human-identity-security-non-negotiable?ref=yahoofinance&amp;tlnk=yf-261208-fjv8wpj9\">TIKR</a></div><div class=\"mv\"><b>CRWD</b> <span class=\"up\">+7.26%</span> $263.28 — <!--CAUSE:CRWD--> <a href=\"https://www.fool.com/investing/2026/12/08/ai-coming-cybersecurity-1-stock-buy-right-now-no-hesitation-crowdstrike/\">Motley Fool</a></div><div class=\"mv\"><b>ZS</b> <span class=\"up\">+7.07%</span> $293.20 — <!--CAUSE:ZS--> <a href=\"https://finance.yahoo.com/markets/stocks/article/sailpoint-stock-jumps-after-earnings-lifting-cybersecurity-stocks-as-valuations-come-under-fire-151631318.html\">Yahoo Finance</a></div><div class=\"mv\"><b>GEMI</b> <span class=\"down\">-6.82%</span> $1.44 — <!--CAUSE:GEMI--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/gemini-space-station-gemi-stock-043028102.html\">Simply Wall St.</a></div><div class=\"mv\"><b>NET</b> <span class=\"up\">+6.09%</span> $384.37 — <!--CAUSE:NET--> <a href=\"https://www.tikr.com/blog/sailpoint-soars-12-as-ai-driven-arr-tops-120-million-ceo-calls-non-human-identity-security-non-negotiable?ref=yahoofinance&amp;tlnk=yf-261208-fjv8wpj9\">TIKR</a></div><div class=\"mv\"><b>BMNR</b> <span class=\"down\">-5.95%</span> $11.13 — <!--CAUSE:BMNR--> <a href=\"https://www.fool.com/investing/2026/12/08/bitmine-tom-lee-says-ethereum-is-as-scarce-as-bitcoin/\">Motley Fool</a></div><div class=\"mv\"><b>PANW</b> <span class=\"up\">+5.39%</span> $479.67 — <!--CAUSE:PANW--> <a href=\"https://www.tikr.com/blog/palo-alto-rose-31-in-6-days-on-the-nsa-warning-a-director-sold-30-of-his-direct-stake-mid-run?ref=yahoofinance&amp;tlnk=yf-261208-hxq7g6rp\">TIKR</a></div><div class=\"mv\"><b>BE</b> <span class=\"down\">-5.35%</span> $184.83 — <!--CAUSE:BE--> <a href=\"https://www.tikr.com/blog/bloom-energy-sinks-7-as-some-oracle-lenders-look-to-sell-slices-of-18-billion-data-center-loans?ref=yahoofinance&amp;tlnk=yf-261208-m599grp6\">TIKR</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-08",
@@ -24,66 +24,72 @@
   "mover_headlines": {
    "DDOG": [
     {
+     "title": "Datadog vs. Okta: Which Tech Stock Is a Better Buy for 2027?",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/08/datadog-vs-okta-which-tech-stock-is-a-better-buy-for-2027/",
+     "published": "2026-12-08T16:42+00:00"
+    },
+    {
+     "title": "Datadog Has Lost 36% Since September. Its Q4 Guide Points to 25% Growth",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/datadog-has-lost-36-since-september-its-q4-guide-points-to-25-growth?ref=yahoofinance&tlnk=yf-261208-vw825h2c",
+     "published": "2026-12-08T12:52+00:00"
+    },
+    {
      "title": "George Soros, Cathie Wood and Another Famous Investor Own Datadog. Here’s Who Bought Recently",
      "source": "TIKR",
      "link": "https://www.tikr.com/blog/george-soros-cathie-wood-and-another-famous-investor-own-datadog-heres-who-bought-recently?ref=yahoofinance&tlnk=yf-261207-qg23p52r",
      "published": "2026-12-07T15:33+00:00"
-    },
-    {
-     "title": "Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going?",
-     "source": "24/7 Wall St.",
-     "link": "https://247wallst.com/investing/2026/12/07/snowflake-is-jumping-after-earnings-and-up-30-this-year-can-the-rally-keep-going/",
-     "published": "2026-12-07T12:17+00:00"
-    },
-    {
-     "title": "Workday Stock And Other Cash Rich Software Names If The Fed Pauses",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/workday-stock-other-cash-rich-042331628.html",
-     "published": "2026-12-07T04:23+00:00"
     }
    ],
    "FTNT": [
+    {
+     "title": "SailPoint Soars 12% as AI-Driven ARR Tops $120 Million: CEO Calls Non-Human Identity Security “Non-Negotiable”",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/sailpoint-soars-12-as-ai-driven-arr-tops-120-million-ceo-calls-non-human-identity-security-non-negotiable?ref=yahoofinance&tlnk=yf-261208-fjv8wpj9",
+     "published": "2026-12-08T16:22+00:00"
+    },
+    {
+     "title": "Palo Alto Rose 31% in 6 Days on the NSA Warning. A Director Sold 30% of His Direct Stake Mid-Run",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/palo-alto-rose-31-in-6-days-on-the-nsa-warning-a-director-sold-30-of-his-direct-stake-mid-run?ref=yahoofinance&tlnk=yf-261208-hxq7g6rp",
+     "published": "2026-12-08T15:50+00:00"
+    },
     {
      "title": "Can Palo Alto Networks' Platform Strategy Boost Its Revenue Growth?",
      "source": "Zacks",
      "link": "https://finance.yahoo.com/technology/articles/palo-alto-networks-platform-strategy-121300489.html",
      "published": "2026-12-08T12:13+00:00"
-    },
-    {
-     "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks",
-     "source": "Bloomberg",
-     "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-ai-winners-hacks-105203875.html",
-     "published": "2026-12-08T10:52+00:00"
-    },
-    {
-     "title": "Rubrik (RBRK) Shares Lose Momentum as Investors React",
-     "source": "Insider Monkey",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/rubrik-rbrk-shares-lose-momentum-034605399.html",
-     "published": "2026-12-08T03:46+00:00"
     }
    ],
    "CRWD": [
     {
-     "title": "Jim Cramer’s Club Just Took Profits on CrowdStrike Stock for a 186% Gain",
-     "source": "24/7 Wall St.",
-     "link": "https://247wallst.com/investing/2026/12/08/jim-cramers-club-just-took-profits-on-crowdstrike-stock-for-a-186-gain/",
-     "published": "2026-12-08T13:53+00:00"
+     "title": "AI Is Coming for Cybersecurity. Here's the 1 Stock I'd Buy Right Now Without Hesitation",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/08/ai-coming-cybersecurity-1-stock-buy-right-now-no-hesitation-crowdstrike/",
+     "published": "2026-12-08T16:38+00:00"
     },
     {
-     "title": "Palo Alto Networks Stock And 2 Cybersecurity Picks For Rising AI Security Spending",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-stock-2-131102535.html",
-     "published": "2026-12-08T13:11+00:00"
+     "title": "SailPoint Q3 Earnings Call Highlights",
+     "source": "MarketBeat",
+     "link": "https://www.marketbeat.com/instant-alerts/transcript-sailpoint-q3-earnings-call-highlights-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "published": "2026-12-08T16:14+00:00"
     },
     {
-     "title": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-     "source": "Investor's Business Daily",
-     "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
-     "published": "2026-12-08T13:05+00:00"
+     "title": "Palo Alto Rose 31% in 6 Days on the NSA Warning. A Director Sold 30% of His Direct Stake Mid-Run",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/palo-alto-rose-31-in-6-days-on-the-nsa-warning-a-director-sold-30-of-his-direct-stake-mid-run?ref=yahoofinance&tlnk=yf-261208-hxq7g6rp",
+     "published": "2026-12-08T15:50+00:00"
     }
    ],
    "ZS": [
     {
+     "title": "SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/stocks/article/sailpoint-stock-jumps-after-earnings-lifting-cybersecurity-stocks-as-valuations-come-under-fire-151631318.html",
+     "published": "2026-12-08T15:16+00:00"
+    },
+    {
      "title": "Jim Cramer’s Club Just Took Profits on CrowdStrike Stock for a 186% Gain",
      "source": "24/7 Wall St.",
      "link": "https://247wallst.com/investing/2026/12/08/jim-cramers-club-just-took-profits-on-crowdstrike-stock-for-a-186-gain/",
@@ -94,72 +100,100 @@
      "source": "TIKR",
      "link": "https://www.tikr.com/blog/mizuho-raises-its-cloudflare-target-to-415-on-the-post-quantum-push-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261208-fh2gr3xc",
      "published": "2026-12-08T13:35+00:00"
+    }
+   ],
+   "GEMI": [
+    {
+     "title": "Gemini Space Station (GEMI) Stock Fair Value Moves Lower As Analysts Cut Estimates",
+     "source": "Simply Wall St.",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/gemini-space-station-gemi-stock-043028102.html",
+     "published": "2026-12-08T04:30+00:00"
     },
     {
-     "title": "Zscaler, Inc. (ZS) is Attracting Investor Attention: Here is What You Should Know",
-     "source": "Zacks",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/zscaler-inc-zs-attracting-investor-130003714.html",
-     "published": "2026-12-08T13:00+00:00"
+     "title": "Before the bell: Crypto has a new night owl friend",
+     "source": "TheStreet",
+     "link": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-has-a-new-night-owl-friend",
+     "published": "2026-12-07T15:57+00:00"
     }
    ],
    "NET": [
     {
-     "title": "Mizuho Raises Its Cloudflare Target to $415 on the Post-Quantum Push. Is It Still Too Low?",
+     "title": "SailPoint Soars 12% as AI-Driven ARR Tops $120 Million: CEO Calls Non-Human Identity Security “Non-Negotiable”",
      "source": "TIKR",
-     "link": "https://www.tikr.com/blog/mizuho-raises-its-cloudflare-target-to-415-on-the-post-quantum-push-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261208-fh2gr3xc",
-     "published": "2026-12-08T13:35+00:00"
+     "link": "https://www.tikr.com/blog/sailpoint-soars-12-as-ai-driven-arr-tops-120-million-ceo-calls-non-human-identity-security-non-negotiable?ref=yahoofinance&tlnk=yf-261208-fjv8wpj9",
+     "published": "2026-12-08T16:22+00:00"
     },
     {
-     "title": "Cloudflare CEO Thinks Something Other Than Quantum Could Break Bitcoin",
-     "source": "BeInCrypto",
-     "link": "https://beincrypto.com/cloudflare-ceo-bitcoin-cryptography-warning-fud/",
-     "published": "2026-12-08T13:07+00:00"
+     "title": "SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/stocks/article/sailpoint-stock-jumps-after-earnings-lifting-cybersecurity-stocks-as-valuations-come-under-fire-151631318.html",
+     "published": "2026-12-08T15:16+00:00"
     },
     {
-     "title": "Jamie Dimon Compares AI Labs’ Cyber Defense to a “Fire Extinguisher From the Arsonists.” JPMorgan Faces the Bill",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/jamie-dimon-compares-ai-labs-cyber-defense-to-a-fire-extinguisher-from-the-arsonists-jpmorgan-faces-the-bill?ref=yahoofinance&tlnk=yf-261208-v4f267hc",
-     "published": "2026-12-08T11:34+00:00"
+     "title": "Zacks Investment Ideas feature highlights: Anthropic, Cloudflare, Alphabet, Microsoft, Amazon, IBIT and Palo Alto Networks",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-140000946.html",
+     "published": "2026-12-08T14:00+00:00"
+    }
+   ],
+   "BMNR": [
+    {
+     "title": "Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/08/bitmine-tom-lee-says-ethereum-is-as-scarce-as-bitcoin/",
+     "published": "2026-12-08T14:50+00:00"
+    },
+    {
+     "title": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong.",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/08/bitmine-s-tom-lee-makes-the-case-for-ethereum-as-a-store-of-value-here-s-why-he-s-wrong/",
+     "published": "2026-12-08T12:50+00:00"
+    },
+    {
+     "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+     "source": "decrypt",
+     "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+     "published": "2026-12-07T16:25+00:00"
     }
    ],
    "PANW": [
     {
-     "title": "Jim Cramer’s Club Just Took Profits on CrowdStrike Stock for a 186% Gain",
-     "source": "24/7 Wall St.",
-     "link": "https://247wallst.com/investing/2026/12/08/jim-cramers-club-just-took-profits-on-crowdstrike-stock-for-a-186-gain/",
-     "published": "2026-12-08T13:53+00:00"
+     "title": "Palo Alto Rose 31% in 6 Days on the NSA Warning. A Director Sold 30% of His Direct Stake Mid-Run",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/palo-alto-rose-31-in-6-days-on-the-nsa-warning-a-director-sold-30-of-his-direct-stake-mid-run?ref=yahoofinance&tlnk=yf-261208-hxq7g6rp",
+     "published": "2026-12-08T15:50+00:00"
     },
     {
-     "title": "MTUM Owns About 130 Momentum Stocks. QMOM Owns About 50 in Roughly Equal Slices",
-     "source": "24/7 Wall St.",
-     "link": "https://247wallst.com/investing/etf/2026/12/08/mtum-owns-about-130-momentum-stocks-qmom-owns-about-50-in-roughly-equal-slices/",
-     "published": "2026-12-08T13:33+00:00"
+     "title": "Can Palo Alto Networks Stock Fall 30%?",
+     "source": "Trefis",
+     "link": "https://www.trefis.com/stock/panw/articles/632181/can-palo-alto-networks-stock-fall-30-2/2026-12-08",
+     "published": "2026-12-08T15:05+00:00"
     },
     {
-     "title": "Palo Alto Networks Stock And 2 Cybersecurity Picks For Rising AI Security Spending",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-stock-2-131102535.html",
-     "published": "2026-12-08T13:11+00:00"
+     "title": "Zacks Investment Ideas feature highlights: Anthropic, Cloudflare, Alphabet, Microsoft, Amazon, IBIT and Palo Alto Networks",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-140000946.html",
+     "published": "2026-12-08T14:00+00:00"
     }
    ],
-   "MDB": [
+   "BE": [
     {
-     "title": "The Zacks Analyst Blog Highlights CrowdStrike, Similarweb, Cellebrite, monday.com and MongoDB",
-     "source": "Zacks",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-crowdstrike-071300880.html",
-     "published": "2026-12-08T07:13+00:00"
+     "title": "Bloom Energy Sinks 7% as Some Oracle Lenders Look to Sell Slices of $18 Billion Data Center Loans",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-some-oracle-lenders-look-to-sell-slices-of-18-billion-data-center-loans?ref=yahoofinance&tlnk=yf-261208-m599grp6",
+     "published": "2026-12-08T16:32+00:00"
     },
     {
-     "title": "5 AI Stocks to Buy for 2027 as Investors Look for Real Profit Growth",
-     "source": "Zacks",
-     "link": "https://finance.yahoo.com/technology/ai/articles/5-ai-stocks-buy-2027-171500137.html",
-     "published": "2026-12-07T17:15+00:00"
+     "title": "GE Vernova Is Up 18% in a Year, Down 39% From Its High. Is JPMorgan Right About “Peaking Power Orders”?",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/ge-vernova-is-up-18-in-a-year-down-39-from-its-high-is-jpmorgan-right-about-peaking-power-orders?ref=yahoofinance&tlnk=yf-261208-wc562cfw",
+     "published": "2026-12-08T14:35+00:00"
     },
     {
-     "title": "Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going?",
-     "source": "24/7 Wall St.",
-     "link": "https://247wallst.com/investing/2026/12/07/snowflake-is-jumping-after-earnings-and-up-30-this-year-can-the-rally-keep-going/",
-     "published": "2026-12-07T12:17+00:00"
+     "title": "Nvidia, SpaceX, Tesla, AT&T, Toll Brothers, and More Stocks That Explain Today’s Market",
+     "source": "Barrons.com",
+     "link": "https://www.barrons.com/articles/nvidia-amd-bloom-spacex-gamestop-and-more-stocks-that-explain-todays-market-d7807206?siteid=yhoof2&yptr=yahoo",
+     "published": "2026-12-08T14:17+00:00"
     }
    ]
   }
@@ -182,46 +216,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "Quarteira prepares two-day Christmas celebration for all",
-     "source": "Portugal Resident",
-     "link": "https://www.portugalresident.com/quarteira-prepares-two-day-christmas-celebration-for-all/",
-     "published": "2026-12-08T14:49+00:00",
-     "summary": "Quarteira is preparing to celebrate Christmas with two days of music, entertainment and community spirit as the 12th edition of Natal das Ruas returns on December 23 and 24. Launched The post Quarteira prepares two-day…"
-    },
-    {
-     "title": "All they want for Christmas is a family: Lagos appeals for dog adoption",
-     "source": "Portugal Resident",
-     "link": "https://www.portugalresident.com/lagos-christmas-animal-adoption-campaign/",
-     "published": "2026-12-08T14:44+00:00",
-     "summary": "The festive spirit has reached Lagos’ municipal animal shelter, where four-legged residents have been treated to Christmas presents, tasty snacks, plenty of cuddles and even a festive photo shoot in The post All they wa…"
-    },
-    {
-     "title": "Chanceler alemão diz que vitória da extrema-direita é \"profunda rutura\" para o país",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/chanceler-alemao-diz-que-vitoria-da-extrema-direita-e-profunda-rutura-para-o-pais_n1784106",
-     "published": "2026-12-08T14:40+00:00",
-     "summary": "O chanceler alemão Friedrich Merz disse hoje que a vitória do partido de extrema-direita Alternativa para a Alemanha (AfD) é \"uma profunda rutura\" para o país e o Presidente alemão pediu respeito pela Constituição."
-    },
-    {
-     "title": "Sara Correia canta para plateia esgotada no Porto",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/cultura/sara-correia-canta-para-plateia-esgotada-no-porto_v1784108",
-     "published": "2026-12-08T14:33+00:00",
-     "summary": "Sara Correia esgotou, na primeira de duas noites de concertos, a maior sala de espetáculos no Porto."
-    },
-    {
-     "title": "Natal de Coimbra implicou investimento de 300 mil euros",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/cultura/natal-de-coimbra-implicou-investimento-de-300-mil-euros_v1784104",
-     "published": "2026-12-08T14:26+00:00",
-     "summary": "Coimbra investiu perto de 300 Mil euros no programa de Natal e ano novo que decorre até 6 de janeiro, na zona histórica da cidade."
-    },
-    {
-     "title": "Como Kiran Desai voltou aos romances, 19 anos após o Booker",
+     "title": "Ventura acusa Montenegro de criar \"nova crise artificial\"",
      "source": "Observador",
-     "link": "https://observador.pt/especiais/depois-de-ganhar-o-booker-kiran-desai-levou-19-anos-a-escrever-o-novo-romance-esgravatei-a-minha-vida-e-coloquei-a-no-meu-trabalho/",
-     "published": "2026-12-08T14:23+00:00",
-     "summary": "\"A Solidão de Sonia e Sunny\" chegou em 2025 e foi agora publicado em Portugal. Em entrevista, a escritora indiana fala-nos sobre solidão, imigração, a Índia de Modi e o preço de escrever sem pressa."
+     "link": "https://observador.pt/2026/12/08/ventura-acusa-montenegro-de-tentar-criar-nova-crise-artificial-e-suspeita-de-negociata/",
+     "published": "2026-12-08T16:53+00:00",
+     "summary": "Ventura acusou o primeiro-ministro de querer desviar as atenções de temas como a descida da idade da reforma ou a mudança de posição do PSD na votação de diplomas para regular o jogo online."
+    },
+    {
+     "title": "Polícia pede ponto final para evitar detenção em protesto",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/08/o-ponto-final-no-cartaz-que-evitou-uma-detencao-no-reino-unido-policia-pediu-a-manifestante-para-separar-palestine-e-action/",
+     "published": "2026-12-08T16:41+00:00",
+     "summary": "Numa manifestação no Reino Unido, a polícia pediu a uma mulher para pôr um ponto final entre \"Palestine\" e \"Action\" no cartaz para não ser detida por violar Lei do Terrorismo. Mulher riu-se e acatou."
+    },
+    {
+     "title": "Amarante e AVS empatam e prolongam série sem vencer",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/futebol-nacional/amarante-e-avs-empatam-e-prolongam-serie-sem-vencer_d1784137",
+     "published": "2026-12-08T16:38+00:00",
+     "summary": "Amarante e AVS empataram hoje 1-1, em partida da 13ª jornada da II Liga portuguesa de futebol, somando a quarta e quinta jornada sem vencer, respetivamente."
+    },
+    {
+     "title": "16h Ciberataque não afetou processos judiciais, diz Ministério",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/16h-ciberataque-nao-afetou-processos-judiciais-diz-ministerio_a1_1784136",
+     "published": "2026-12-08T16:38+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Ulrich Siegmund reivindica mandato claro e promete mudanças na utilização dos dinheiros públicos",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/mundo/ulrich-siegmund-reivindica-mandato-claro-e-promete-mudancas-na-utilizacao-dos-dinheiros-publicos_n1784135",
+     "published": "2026-12-08T16:36+00:00",
+     "summary": "O novo chefe do governo regional alemão, Ulrich Siegmund, reivindica um mandato claro dos eleitores e promete mudanças na utilização dos dinheiros públicos. Pela primeira vez desde a fundação da República Federal da Ale…"
+    },
+    {
+     "title": "Democrata Alexandria Ocasio-Cortez vai concorrer ao Senado",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/08/apontada-como-potencial-candidata-presidencial-a-democrata-alexandria-ocasio-cortez-vai-concorrer-ao-senado/",
+     "published": "2026-12-08T16:21+00:00",
+     "summary": "A política de Nova Iorque que se situa à esquerda do Partido Democrata era apontada como potencial candidata presidencial em 2028. Mas Ocasio-Cortez prefere concorrer ao Senado."
     }
    ],
    "failed_feeds": []
@@ -234,6 +268,13 @@
   },
   "ai": {
    "items": [
+    {
+     "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+     "published": "2026-12-08T11:00-05:00",
+     "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and hel…"
+    },
     {
      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
      "source": "Ars Technica AI",
@@ -268,13 +309,6 @@
      "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
      "published": "2026-12-07T19:02+00:00",
      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat."
-    },
-    {
-     "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-     "source": "MIT Tech Review",
-     "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-     "published": "2026-12-07T18:28+00:00",
-     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets b…"
     }
    ],
    "failed_feeds": []
@@ -282,52 +316,66 @@
   "labs": {
    "items": [
     {
-     "title": "Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research",
-     "source": "STAT",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSHNCcnRZVlQ0d3Y3dlJCSS1PRDViUzV1VEgtSThfa25EME5ENENZSU55dEF3eEJPNkx5bmlBT2pIVS1mTmh3d0pnYnpfaGt4RkhpTDlwT081U1c2YWl6eWs5WVY5Znpzd2pwWmRzZURIRDVzN3IxTGVzVktydFdjU3hBSDRpcG42RnAyRVNkdV8tTXdwclROT2ZpUmx6Zw?oc=5",
-     "published": "2026-12-08T14:42+00:00",
-     "summary": "Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research STAT"
+     "title": "Intuit and Anthropic Enable Businesses to Use QuickBooks Within Claude",
+     "source": "PYMNTS.com",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQVN4SjZPa3MxZE04UHRxSkVpNXRxTm5hN0FxMUV1dGQ5aEZzN0tNYkc0d0ZMWEd2cjRlMkxZVE8xNkNiMWFGYzFrdDExRlNKdWlIWWlQSFVKbFpXMVhBb3ZzdXAwNVppS25VRkd1U052TlY5ZmRqczBoN29rbm0zbUQtdGlTbnNlRG9nUllscWItR2VwSEZ0V1k5bk91UTlteEl1Vk5ZSTVoWVFsMGxENU5PN1E2YTJMdnJ5ZmE0VHYyM3JMSXkw?oc=5",
+     "published": "2026-12-08T16:45+00:00",
+     "summary": "Intuit and Anthropic Enable Businesses to Use QuickBooks Within Claude PYMNTS.com"
     },
     {
-     "title": "How can Anthropic solve its AI messaging problem? End disease, says American Center for Cures",
-     "source": "Fierce Pharma",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2tkZHlNQUV3QXFXVVNOTWUyVjdjUVl4VXZXNlRnMkl1XzRqWURuUm9FR3B6Mlk4WnZiaEI4VDZOT1hCQmdta1g5Y1dPMzlyLWxDaDBpMTVUVUhzbzQybFN3eXhmaFdsc1hwTmpMdUx6YkMxV0tGWHRqbUlyV1pac2s1QWZoSTZlaWpzaTdFaWR4SHo1ak56ajlKbjZyMlEwN3M2RWozTzFvUVdwMG1ad3dvOHlKYjBOa184Y0s0UE9tQmEy?oc=5",
-     "published": "2026-12-08T14:40+00:00",
-     "summary": "How can Anthropic solve its AI messaging problem? End disease, says American Center for Cures Fierce Pharma"
+     "title": "AI Agent Consortium: 4 Backers, Anthropic, Google Out",
+     "source": "shattered.io",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeG9BU04xTUU2Z2pLQTk5WDR0RHFOSGhvOEluRVRrdmtWdVJVd2ZHTmE4d1lFX0pnMFdsOGtPVGMxQ2t2SWg0XzJUTXQxbTdQZVlmRjBTZUNNTWtfUjJzMkNCVXBGQmVQTmxkUjQxNWpEbFJJYU1mRnFGUFpGQ09yME1lOXpPQkUzRWlPNW5UdmpzM3h2ckFDYXdnS3YwUVk?oc=5",
+     "published": "2026-12-08T16:36+00:00",
+     "summary": "AI Agent Consortium: 4 Backers, Anthropic, Google Out shattered.io"
     },
     {
-     "title": "Anthropic Stock: Here's the Price I'd Pay",
-     "source": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV2pJUjhsQ0R6SkVKVGhlVHR2SzI2NldXN01fQ0xQT3lRckZIYXJKUG9JSWZtbTVEOFl6dkZmb3N3djZYN2hOclV3TTJSNWR0YTJkeElDZUdUMDBob1poemxJM3ZuS2Y1OFlHR2NLZjZoY1FkU1VpTE1PY25tWl9pMmg2NW8wYU96NzdyREJ1Q0VSRThydUs5RWRxSEc2MGVwZDJnNVZlRW9tRkFaWld3bFFsNTE3X29vOGNqSnhWX1Y?oc=5",
-     "published": "2026-12-08T14:34+00:00",
-     "summary": "Anthropic Stock: Here's the Price I'd Pay The Globe and Mail"
+     "title": "Why OpenAI could rebound after GPT-6.2",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOXJPdE1DOEhjLTkybzhxeE1hU2tZeHVtay1lSkZQOGZTMGNfZmJHRHVqT3BlTkJVbXhlN3ZZcGpmSzF5LUpfUkhLN1Z2TTQwN0xGRkVTY1NkdGotaldDTTJPQjhhR3BJY1BOc0FqTTdRS3pqYXVHNVliT3oxMFQ4bWF1UGRrU3hlWTlDYw?oc=5",
+     "published": "2026-12-08T16:24+00:00",
+     "summary": "Why OpenAI could rebound after GPT-6.2 Yahoo Finance"
     },
     {
-     "title": "Millennium Signs Multiyear OpenAI Deal for ChatGPT, Codex, and Embedded Engineers",
-     "source": "MLQ.ai",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSW5qUFNJc0ZTZ2xjQVNja2QzZWc5QXhENllvT0xBWUFpcXFqVEV4cnE4T29oRlFEa1Z2Si1oa2xxa1ZkNnBWNzRtUXVZbWg0V0RZZVRHanF1VTVPQUp1ZEVmZEdlZ1B4ZzNRMDB1bjZjREo4WmZsQUcwVGlJVkF5bWx3TzZnQ0N5dEZCdlN6dXF2dnFRbmJOMUJUeXFYdXlQTXc?oc=5",
-     "published": "2026-12-08T14:29+00:00",
-     "summary": "Millennium Signs Multiyear OpenAI Deal for ChatGPT, Codex, and Embedded Engineers MLQ.ai"
+     "title": "Can Anthropic Save Intuit? Why I'm Not Buying the Stock Yet.",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNk1zQzM0YUxpWXRyS2RKVlZIblAyTkpzT1BoaDhTbWlWbzNIbTN4ZEFjUEZ6S1VjU0I5emQ4Rkx5UFktdVJzcDVCb3RCcHJwXy10cUNDLUh1ZzMzRUFRcm00bnRwMEpZb3JTR2pITWl4UFd3MmFkUFlDVnNVNlk2dUt0RFZEbXVVNlpUX0I0VC1BeGFKVlBxUnJUZW5rQU01MUZR?oc=5",
+     "published": "2026-12-08T16:15+00:00",
+     "summary": "Can Anthropic Save Intuit? Why I'm Not Buying the Stock Yet. The Motley Fool"
     },
     {
-     "title": "OpenAI embeds engineers inside Millennium Management teams",
-     "source": "Crypto Briefing",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44UGtfS1RaRDc2S2ZlUGtScDlqZmxfSzZaZmRVNE5EcmwyNFpyM3hvRHI0Wlhnc3NTc05XNVNZZ2pidWQtZExuWVFMSzZHUTFHbVMxaXVsSWpGN0ZHUFFuOU1MMlhCUi0tT0pleExnUmFfS0tSc1B5LVJBdmpQUQ?oc=5",
-     "published": "2026-12-08T13:58+00:00",
-     "summary": "OpenAI embeds engineers inside Millennium Management teams Crypto Briefing"
+     "title": "ChatGPT Pro is 80% off for some users, and for others, OpenAI is giving away a free month of ChatGPT Plus",
+     "source": "PC Guide",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM1FJOTNRRWhwRnpvX0xWMHM2OGxqRUtJQzYyOVFDQlNSbFlIazdvMkxZRzYzaTBCbmxwNWxtNDlrMEJVT1o0dGV2NmpjeExkTzUyZ1A0NWd5UWZnMnZIR252c1E5T09xY1BfTm9xRlZiWDBuRzJRbFpuSDNBTlNlbmVSYWcwTkJjMEE4MkRHelhxT1FYQURRZWJramJYc09ZWUg0YXJtMHZBRjNPWXBHUmhHaFZJMDRYZmQxUEJIcGNnNVVscFlOUEtYeTFWckI3VTVBU1VBRQ?oc=5",
+     "published": "2026-12-08T16:02+00:00",
+     "summary": "ChatGPT Pro is 80% off for some users, and for others, OpenAI is giving away a free month of ChatGPT Plus PC Guide"
     },
     {
-     "title": "US Judge denies OpenAI bid to seal chat messages",
-     "source": "Digital Watch Observatory",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb2NYMVVSazdWOGxib0N5U3FET2hiX2NOSDBMSkp4Q0s2UzdYZzVhM01GT2U3dUpvSFpaUFllS0g2QUxVaUJOUjZZQVpielVNWndoQVVQQllkZEJVRTFIS1dwQTZPTkRpdWlhdHMxcGxqZHdmcFV6S1pBdUh4QXA0cQ?oc=5",
-     "published": "2026-12-08T13:26+00:00",
-     "summary": "US Judge denies OpenAI bid to seal chat messages Digital Watch Observatory"
+     "title": "DeepSeek-V3.2 Tops 13.55M Downloads, Six Times OpenAI's Model",
+     "source": "Dataconomy",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHZscFlwNnNMVkpvdlVxOXo5Vml6YmtVUHVqWmpBNHppcU5wNkRMWDl5OXBYWGlnVFVWYm5XWnNXSGRqc1FuRS14OEgwdmZ3Q185ZUlEZk9mZDRBN1ZxaVFDREszdldvdW1ZUlFkU2J5SFdTdTJrNWdEcVJZWElWY283US1JNm15RDJ4aUhnSkhyYlNILXln?oc=5",
+     "published": "2026-12-08T15:45+00:00",
+     "summary": "DeepSeek-V3.2 Tops 13.55M Downloads, Six Times OpenAI's Model Dataconomy"
     }
    ],
    "failed_feeds": []
   },
   "software": {
    "items": [
+    {
+     "title": "v3.14.11",
+     "source": "Python",
+     "link": "https://github.com/python/cpython/releases/tag/v3.14.11",
+     "published": "2026-12-08T12:24+00:00",
+     "summary": ""
+    },
+    {
+     "title": "v3.15.3",
+     "source": "Python",
+     "link": "https://github.com/python/cpython/releases/tag/v3.15.3",
+     "published": "2026-12-08T12:07+00:00",
+     "summary": ""
+    },
     {
      "title": "3.14.3",
      "source": "Dart",
