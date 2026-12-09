@@ -87,6 +87,18 @@ def pct(new: float, old: float) -> float:
     return round((new - old) / old * 100, 2)
 
 
+NEW_YORK = ZoneInfo("America/New_York")
+
+
+def completed_closes(closes):
+    """Drop today's daily bar while the US session is still open (or just closed),
+    so a late-running job never reports a half-finished day as a close."""
+    now = datetime.now(NEW_YORK)
+    if len(closes) and closes.index[-1].date() == now.date() and now.hour * 60 + now.minute < 16 * 60 + 15:
+        return closes.iloc[:-1]
+    return closes
+
+
 def last_two_closes(symbols: list[str]) -> dict[str, dict]:
     """Close-to-close change for the most recent completed daily bar."""
     frame = yf.download(
@@ -96,7 +108,7 @@ def last_two_closes(symbols: list[str]) -> dict[str, dict]:
     out: dict[str, dict] = {}
     for sym in symbols:
         try:
-            closes = frame[sym]["Close"].dropna() if len(symbols) > 1 else frame["Close"].dropna()
+            closes = completed_closes(frame[sym]["Close"].dropna() if len(symbols) > 1 else frame["Close"].dropna())
             if len(closes) < 2:
                 out[sym] = {"error": "not enough data"}
                 continue
