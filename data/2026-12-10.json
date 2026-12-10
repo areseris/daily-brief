@@ -1,11 +1,15 @@
 {
-  "generated_at_utc": "2026-12-10T18:52:53+00:00",
-  "generated_at_lisbon": "2026-12-10T18:52:53+00:00",
+  "generated_at_utc": "2026-12-10T21:04:15+00:00",
+  "generated_at_lisbon": "2026-12-10T21:04:15+00:00",
   "brief_date": "2026-12-10",
   "markets": {
     "indices": {
       "S&P 500": {
-        "error": "not enough data",
+        "close": 7258.0698,
+        "prev_close": 7257.0801,
+        "change_pct": 0.01,
+        "session_date": "2026-12-09",
+        "prev_session_date": "2026-12-08",
         "symbol": "^GSPC"
       },
       "Nasdaq Composite": {
@@ -27,32 +31,32 @@
     },
     "futures": {
       "S&P 500 futures": {
-        "last": 7072.75,
+        "last": 7064.0,
         "prev_close": 7264.25,
-        "change_pct": -2.64,
+        "change_pct": -2.76,
         "prev_close_date": "2026-12-09",
         "symbol": "ES=F"
       },
       "Nasdaq 100 futures": {
-        "last": 26096.5,
+        "last": 26086.5,
         "prev_close": 26884.25,
-        "change_pct": -2.93,
+        "change_pct": -2.97,
         "prev_close_date": "2026-12-09",
         "symbol": "NQ=F"
       },
       "Dow futures": {
-        "last": 49339.0,
+        "last": 49227.0,
         "prev_close": 50793.0,
-        "change_pct": -2.86,
+        "change_pct": -3.08,
         "prev_close_date": "2026-12-09",
         "symbol": "YM=F"
       }
     },
     "fx": {
       "EUR/USD": {
-        "last": 1.0789,
+        "last": 1.076,
         "prev_close": 1.0866,
-        "change_pct": -0.71,
+        "change_pct": -0.98,
         "prev_close_date": "2026-12-09",
         "symbol": "EURUSD=X"
       }
@@ -849,35 +853,35 @@
     "movers": [
       {
         "ticker": "BTC",
-        "price_usd": 47425,
-        "change_24h_pct": -6.54,
-        "as_of_utc": "2026-12-10T18:51:43+00:00"
+        "price_usd": 47324,
+        "change_24h_pct": -5.61,
+        "as_of_utc": "2026-12-10T21:03:38+00:00"
       },
       {
         "ticker": "SOL",
-        "price_usd": 59.03,
-        "change_24h_pct": -5.24,
-        "as_of_utc": "2026-12-10T18:51:43+00:00"
+        "price_usd": 58.81,
+        "change_24h_pct": -5.12,
+        "as_of_utc": "2026-12-10T21:03:35+00:00"
       }
     ],
     "all": [
       {
         "ticker": "BTC",
-        "price_usd": 47425,
-        "change_24h_pct": -6.54,
-        "as_of_utc": "2026-12-10T18:51:43+00:00"
+        "price_usd": 47324,
+        "change_24h_pct": -5.61,
+        "as_of_utc": "2026-12-10T21:03:38+00:00"
       },
       {
         "ticker": "ETH",
-        "price_usd": 1464.33,
-        "change_24h_pct": -2.8,
-        "as_of_utc": "2026-12-10T18:51:53+00:00"
+        "price_usd": 1462.43,
+        "change_24h_pct": -2.92,
+        "as_of_utc": "2026-12-10T21:03:23+00:00"
       },
       {
         "ticker": "SOL",
-        "price_usd": 59.03,
-        "change_24h_pct": -5.24,
-        "as_of_utc": "2026-12-10T18:51:43+00:00"
+        "price_usd": 58.81,
+        "change_24h_pct": -5.12,
+        "as_of_utc": "2026-12-10T21:03:35+00:00"
       }
     ],
     "source": "CoinGecko"
@@ -888,13 +892,13 @@
     "today": {
       "date": "2026-12-10",
       "summary": "Overcast",
-      "temp_max_c": 14.5,
+      "temp_max_c": 14.9,
       "temp_min_c": 7.1,
       "rain_chance_pct": 0,
       "rain_mm": 0.0,
-      "wind_max_kmh": 6.2,
-      "gusts_max_kmh": 10.8,
-      "wind_from_deg": 39,
+      "wind_max_kmh": 6.8,
+      "gusts_max_kmh": 11.9,
+      "wind_from_deg": 25,
       "sunrise": "07:44",
       "sunset": "17:14"
     },
@@ -905,9 +909,9 @@
       "temp_min_c": 6.0,
       "rain_chance_pct": 0,
       "rain_mm": 0.0,
-      "wind_max_kmh": 9.5,
-      "gusts_max_kmh": 16.9,
-      "wind_from_deg": 41,
+      "wind_max_kmh": 8.3,
+      "gusts_max_kmh": 14.8,
+      "wind_from_deg": 25,
       "sunrise": "07:45",
       "sunset": "17:14"
     }

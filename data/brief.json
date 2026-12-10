@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-10",
  "weekday": "Thursday",
- "generated_at_lisbon": "2026-12-10T18:52:53+00:00",
+ "generated_at_lisbon": "2026-12-10T21:04:15+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,9 +13,9 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n muted\" colspan=\"2\">unavailable</td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,063.38</td><td class=\"n\"><span class=\"up\">+0.16%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,735.17</td><td class=\"n\"><span class=\"down\">-0.01%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,072.75</td><td class=\"n\"><span class=\"down\">-2.64%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">26,096.50</td><td class=\"n\"><span class=\"down\">-2.93%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">49,339.00</td><td class=\"n\"><span class=\"down\">-2.86%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0789</td><td class=\"n\"><span class=\"down\">-0.71%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-09 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 7–14°C, rain 0%, wind 6 km/h NE (gusts 11). Sun 07:44–17:14.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 6–15°C, rain 0%, wind 10 km/h NE (gusts 17). Sun 07:45–17:14.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": "<div class=\"mv\"><b>MU</b> <span class=\"up\">+11.11%</span> $739.08 — <!--CAUSE:MU--> <a href=\"https://www.tikr.com/blog/opinion-sinking-micron-would-require-an-80-decline-in-dram-from-here-per-nancy-tengler?ref=yahoofinance&amp;tlnk=yf-261210-j87qg5mr\">TIKR</a></div><div class=\"mv\"><b>BMNR</b> <span class=\"up\">+7.30%</span> $12.50 — <!--CAUSE:BMNR--> <a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQcmsya1VucWJleU1nTzE1Q2l1aFN1Z1J1UzRCOXJxdnd4NEx1THZ6T3BDcHI3aDFFbkxkaEJrMURvNDA4MzYwMU1Iek1KMUVTZlhwV2hZOVZjbmZKbW1WcDRGMUZrMUZoMmZLTjFfSGFaSExiUmliMkxWUTNZUkJXWXVNb0tGRko4cnNvVjF6Vmlmdi03MVVkVzllVjRraDJQR0pLazlyM2xqYjROZXBWSWJJQlFzbVdwQ3c3VGxVYWhrVTdBbWc?oc=5\">Benzinga</a></div><div class=\"mv\"><b>HOOD</b> <span class=\"up\">+7.16%</span> $74.35 — <!--CAUSE:HOOD--> <a href=\"https://www.bankless.com/read/the-court-case-under-robinhoods-perps\">Bankless</a></div><div class=\"mv\"><b>NET</b> <span class=\"down\">-7.02%</span> $349.60 — <!--CAUSE:NET--> <a href=\"https://www.coinage.media/2026/why-bitcoins-security-scare-is-overblown-bitgo-ceo\">Coinage Coop</a></div><div class=\"mv\"><b>TDG</b> <span class=\"up\">+5.80%</span> $1,277.99 — <!--CAUSE:TDG--> <a href=\"https://www.trefis.com/stock/tdg/articles/633698/what-explains-the-move-in-transdigm-stock/2026-12-10\">Trefis</a></div><div class=\"mv\"><b>IBIT</b> <span class=\"up\">+5.66%</span> $28.37 — <!--CAUSE:IBIT--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153314671.html\">Associated Press</a></div><div class=\"mv\"><b>ETHA</b> <span class=\"up\">+4.91%</span> $34.00 — <!--CAUSE:ETHA--> <a href=\"https://finance.yahoo.com/markets/crypto/articles/crypto-etfs-rebound-quantum-fears-130000004.html\">Zacks</a></div><div class=\"mv\"><b>FTNT</b> <span class=\"down\">-4.74%</span> $175.81 — <!--CAUSE:FTNT--> <a href=\"https://www.investors.com/stock-lists/ibd-big-cap-20/fortinet-stock-encryption-buy-point-cybersecurity/?src=A00220&amp;yptr=yahoo\">Investor&#x27;s Business Daily</a></div><div class=\"mv\"><b>NRG</b> <span class=\"up\">+4.51%</span> $101.45 — <!--CAUSE:NRG--> <a href=\"https://finance.yahoo.com/energy/articles/nrg-energy-nrg-growing-electricity-143555581.html\">Insider Monkey</a></div><div class=\"mv\"><b>ZS</b> <span class=\"down\">-4.28%</span> $275.07 — <!--CAUSE:ZS--> <a href=\"https://finance.yahoo.com/economy/policy/articles/trump-signals-extended-china-trade-150757376.html\">Investing.com</a></div><div class=\"mv\"><b>CRWD</b> <span class=\"down\">-4.22%</span> $246.37 — <!--CAUSE:CRWD--> <a href=\"https://247wallst.com/investing/2026/12/10/microsoft-quadrupled-its-anthropic-stake-now-its-own-cash-cow-is-in-the-crosshairs/\">24/7 Wall St.</a></div><div class=\"mv\"><b>BTC</b> <span class=\"down\">-6.54%</span> $47,425.00 — <!--CAUSE:BTC--> <a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNMDlqbVpSeHVGajVZQUlyUGthSGtMcThXY0tBRGVXd1h3cXcyZnpJMnpfLUpSU0tlNDJ4cWFHcVBtbTNPRHAwWGhuME80Qnh6c0FsVU1XcEhqM2FVWTc2Wm0yd053ckFXamlVMWJkRWxjNGdOOGZlTm01SHFQeEJMSllLem5YZmh0SXEwYUhNc2t6bUNtRWdYMDV1SFBMNllROHpBT0JIWkx2SThJSjRmZkVJME0ySWNxVzVlMQ?oc=5\">Benzinga</a></div><div class=\"mv\"><b>SOL</b> <span class=\"down\">-5.24%</span> $59.03 — <!--CAUSE:SOL--> <a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPVVhIS3d3dEFnRkVidHVGQXlDWkk3MHV1OEpuVk92LVJQallCVy1nRzV1Sk81Z3dSVEVNZTVPQjFCTTEyTmJtR2NKVTdIWWxVVUo2bUJwcHl1R0pGeFdkZ3JQSElTSjBQbFVjenk3c3BNRld1ZEdvN2JYd3Q1SmNNRUZGcUxLeVcyRVM1elExUDVnazJOeEptMml0bU5FUzhnbzZNRG9NTnk5SnYxSzlsWjRvVGYwVnRQRW8wSzlWSkxDbEE3THZ0OUdRaTNWQzA?oc=5\">FXEmpire</a></div>"
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,258.07</td><td class=\"n\"><span class=\"up\">+0.01%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,063.38</td><td class=\"n\"><span class=\"up\">+0.16%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,735.17</td><td class=\"n\"><span class=\"down\">-0.01%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,064.00</td><td class=\"n\"><span class=\"down\">-2.76%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">26,086.50</td><td class=\"n\"><span class=\"down\">-2.97%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">49,227.00</td><td class=\"n\"><span class=\"down\">-3.08%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0760</td><td class=\"n\"><span class=\"down\">-0.98%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-09 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 7–15°C, rain 0%, wind 7 km/h NE (gusts 12). Sun 07:44–17:14.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 6–15°C, rain 0%, wind 8 km/h NE (gusts 15). Sun 07:45–17:14.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
+  "movers": "<div class=\"mv\"><b>MU</b> <span class=\"up\">+11.11%</span> $739.08 — <!--CAUSE:MU--> <a href=\"https://www.fool.com/investing/2026/12/10/prediction-micron-stock-will-be-worth-this-much-by-the-end-of-2027/\">Motley Fool</a></div><div class=\"mv\"><b>BMNR</b> <span class=\"up\">+7.30%</span> $12.50 — <!--CAUSE:BMNR--> <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBPY3lLbEZoNE5tTjJic0loVG9RX1dWVmdnVDlBSFhZaFdHXzFVclgwajdfaFNsVV9VNEtFN0g4RUxsalh1WkFiVTJaQzBwVWttZF9ESTZIM3dDX0lGcnQ5cUR5R3JXcVdDNU1BeWlqM0xRaFpLSndCN01UOWE1QQ?oc=5\">MarketBeat</a></div><div class=\"mv\"><b>HOOD</b> <span class=\"up\">+7.16%</span> $74.35 — <!--CAUSE:HOOD--> <a href=\"https://www.fool.com/coverage/better-buy/2026/12/10/robinhood-markets-vs-morningstar-which-financial-stock-is-a-better-buy-for-2027/\">Motley Fool</a></div><div class=\"mv\"><b>NET</b> <span class=\"down\">-7.02%</span> $349.60 — <!--CAUSE:NET--> <a href=\"https://www.coinage.media/2026/why-bitcoins-security-scare-is-overblown-bitgo-ceo\">Coinage Coop</a></div><div class=\"mv\"><b>TDG</b> <span class=\"up\">+5.80%</span> $1,277.99 — <!--CAUSE:TDG--> <a href=\"https://www.trefis.com/stock/tdg/articles/633698/what-explains-the-move-in-transdigm-stock/2026-12-10\">Trefis</a></div><div class=\"mv\"><b>IBIT</b> <span class=\"up\">+5.66%</span> $28.37 — <!--CAUSE:IBIT--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153314671.html\">Associated Press</a></div><div class=\"mv\"><b>ETHA</b> <span class=\"up\">+4.91%</span> $34.00 — <!--CAUSE:ETHA--> <a href=\"https://finance.yahoo.com/markets/crypto/articles/crypto-etfs-rebound-quantum-fears-130000004.html\">Zacks</a></div><div class=\"mv\"><b>FTNT</b> <span class=\"down\">-4.74%</span> $175.81 — <!--CAUSE:FTNT--> <a href=\"https://www.investors.com/stock-lists/ibd-big-cap-20/fortinet-stock-encryption-buy-point-cybersecurity/?src=A00220&amp;yptr=yahoo\">Investor&#x27;s Business Daily</a></div><div class=\"mv\"><b>NRG</b> <span class=\"up\">+4.51%</span> $101.45 — <!--CAUSE:NRG--> <a href=\"https://finance.yahoo.com/energy/articles/nrg-energy-nrg-growing-electricity-143555581.html\">Insider Monkey</a></div><div class=\"mv\"><b>ZS</b> <span class=\"down\">-4.28%</span> $275.07 — <!--CAUSE:ZS--> <a href=\"https://finance.yahoo.com/economy/policy/articles/trump-signals-extended-china-trade-150757376.html\">Investing.com</a></div><div class=\"mv\"><b>CRWD</b> <span class=\"down\">-4.22%</span> $246.37 — <!--CAUSE:CRWD--> <a href=\"https://247wallst.com/investing/2026/12/10/microsoft-quadrupled-its-anthropic-stake-now-its-own-cash-cow-is-in-the-crosshairs/\">24/7 Wall St.</a></div><div class=\"mv\"><b>BTC</b> <span class=\"down\">-5.61%</span> $47,324.00 — <!--CAUSE:BTC--> <a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0s3ZlNzWUJ6aDluUTN4LVZNYzZVb1pCX3BRODJTR1pLR0QyS3JOWFd4N3Q2ak9VcmZqQTFRaXotQkVpZ25RU0RVLXdwdGhrb2c5UXB0T05PMVd1bjFVQVpxWkpfT2UxeGtLQmFaN1FTNG5vT1NXVjlvOGQtQUJBY2hoY2pyUFdhOC1RRlVfQTktTExiVEZsZk44cGtoZHU0VnJxTTFwZ2lKUTZlU0NaLXg5MW5Rdnkwc09uTFB1d1ViWlB6VHdWUXgybG5GQQ?oc=5\">24/7 Wall St.</a></div><div class=\"mv\"><b>SOL</b> <span class=\"down\">-5.12%</span> $58.81 — <!--CAUSE:SOL--> <a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN3FjX2plVGh1cG16RXRCOXZtclpGUjdhVkFIaU4yd0w5dGhRYVhGSVFYQzRzdmd6a2VoNWQ2dmVjZVNqc2V3TzZHVVBjRjhDU3FMczhGX1h1d3hrR2c3VGJ2MzZOSXhhdjBSZWU5R3BnMVZlMUZ0ZGtUUUYzVTBkSEYtSGtKSFZWVEdLdXZyUGhONktMX1FIR2FzbXRvel9fY3E3X2JfRVRqdmZ2MzExMjR3c1cxZjdMNkEyT20tWGZWY0RLVlFVWEpjYzVsQU5OM0lfai1wYU1ad21K?oc=5\">24/7 Wall St.</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-09",
@@ -24,25 +24,31 @@
   "mover_headlines": {
    "MU": [
     {
-     "title": "Opinion: Sinking Micron Would Require “an 80% Decline in DRAM From Here” per Nancy Tengler",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/opinion-sinking-micron-would-require-an-80-decline-in-dram-from-here-per-nancy-tengler?ref=yahoofinance&tlnk=yf-261210-j87qg5mr",
-     "published": "2026-12-10T18:07+00:00"
+     "title": "Prediction: Micron Stock Will Be Worth This Much by the End of 2027",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/10/prediction-micron-stock-will-be-worth-this-much-by-the-end-of-2027/",
+     "published": "2026-12-10T20:50+00:00"
     },
     {
-     "title": "Micron Sees Supply Growth “in the Low 20s” for 2027 and 2028, Yet Tighter Than 2026. Bernstein Has a Problem",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/micron-sees-supply-growth-in-the-low-20s-for-2027-and-2028-yet-tighter-than-2026-bernstein-has-a-problem?ref=yahoofinance&tlnk=yf-261210-h8xvjmpw",
-     "published": "2026-12-10T18:06+00:00"
+     "title": "Is J.M Smucker the Best Dividend Stock to Own for 2027?",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/10/is-j-m-smucker-the-best-dividend-stock-to-own-for-2027/",
+     "published": "2026-12-10T20:20+00:00"
     },
     {
-     "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html",
-     "published": "2026-12-10T17:52+00:00"
+     "title": "Micron Stocks Climb 4% as $35.16 Billion Buyback Authorization Becomes Usable",
+     "source": "GuruFocus.com",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-climb-4-35-200834201.html",
+     "published": "2026-12-10T20:08+00:00"
     }
    ],
    "BMNR": [
+    {
+     "title": "Top BitMine Immersion Technologies (BMNR) Competitors 2026",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPY3lLbEZoNE5tTjJic0loVG9RX1dWVmdnVDlBSFhZaFdHXzFVclgwajdfaFNsVV9VNEtFN0g4RUxsalh1WkFiVTJaQzBwVWttZF9ESTZIM3dDX0lGcnQ5cUR5R3JXcVdDNU1BeWlqM0xRaFpLSndCN01UOWE1QQ?oc=5",
+     "published": "2026-12-10T20:02+00:00"
+    },
     {
      "title": "BitMine Stock Falls as Crypto Sell-Off Weighs on Ethereum Holdings",
      "source": "Benzinga",
@@ -54,32 +60,26 @@
      "source": "MarketBeat",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSjNfazFYVjVIci0tSFE1a3Q0MU5TWFNvd0ZVSFZSUUwxSE5Tb2ItelE0cHh3WkZmOWwxMGM1SkE4TUVjLVpfWlJaTDdsTVZadFAySThJZFhXQmh3SmMzM09nODU4VkhjdC1YWm90bjZkNy0xNkVtSEtsNi1MNGJNX2p2cmxmUnAzWGFfS1JIQXNMbDFtYlZFLWhhWUpnR2l1TWdveWtuSUhiR0V1aFJrRkZOUzA5Ql9xRWpXOWdQOG80QzE1X1hpMUVoMXlEU0U?oc=5",
      "published": "2026-12-10T17:03+00:00"
-    },
-    {
-     "title": "Tom Lee and Ethereum: who is behind BitMine's 6.07 million ETH?",
-     "source": "CryptoTicker.io",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JZTh2RHRXaUNQUGFNQ3NFX0pJeXN1aWdOZ3M2TE9vd3gzUUJya2F2dUZhSWt5d1ltcGtaUkNkOGZTLU8tOEk2dVN4a2N6aTg3bTlGeTBkdmw1YkpvNFl4N05qZ0w5aVN4ZEJJVl8wMA?oc=5",
-     "published": "2026-12-10T16:13+00:00"
     }
    ],
    "HOOD": [
+    {
+     "title": "Robinhood Markets vs. Morningstar: Which Financial Stock Is a Better Buy for 2027?",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/10/robinhood-markets-vs-morningstar-which-financial-stock-is-a-better-buy-for-2027/",
+     "published": "2026-12-10T20:37+00:00"
+    },
+    {
+     "title": "131-year-old investment bank sees 48% upside for Robinhood",
+     "source": "TheStreet",
+     "link": "https://www.thestreet.com/crypto/investing/131-year-old-investment-bank-sees-48-upside-for-robinhood",
+     "published": "2026-12-10T19:15+00:00"
+    },
     {
      "title": "The Court Case Under Robinhood’s Perps",
      "source": "Bankless",
      "link": "https://www.bankless.com/read/the-court-case-under-robinhoods-perps",
      "published": "2026-12-10T18:41+00:00"
-    },
-    {
-     "title": "Chainlink Launches AI-Backed Service to Settle Prediction Markets Faster",
-     "source": "CryptoProwl",
-     "link": "https://www.cryptoprowl.com/releases/chainlink-launches-ai-backed-service-to-settle-prediction-markets-faster-8337",
-     "published": "2026-12-10T18:01+00:00"
-    },
-    {
-     "title": "Overnight Flows “Have Doubled in the Last Year,” per Stephanie Guild. Good News for Robinhood",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/overnight-flows-have-doubled-in-the-last-year-per-stephanie-guild-good-news-for-robinhood?ref=yahoofinance&tlnk=yf-261210-hq6457wp",
-     "published": "2026-12-10T16:15+00:00"
     }
    ],
    "NET": [
@@ -238,25 +238,31 @@
    ],
    "BTC": [
     {
-     "title": "Robinhood Stock Tumbles as Fed Hikes Weigh on Crypto Assets",
-     "source": "Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMDlqbVpSeHVGajVZQUlyUGthSGtMcThXY0tBRGVXd1h3cXcyZnpJMnpfLUpSU0tlNDJ4cWFHcVBtbTNPRHAwWGhuME80Qnh6c0FsVU1XcEhqM2FVWTc2Wm0yd053ckFXamlVMWJkRWxjNGdOOGZlTm01SHFQeEJMSllLem5YZmh0SXEwYUhNc2t6bUNtRWdYMDV1SFBMNllROHpBT0JIWkx2SThJSjRmZkVJME0ySWNxVzVlMQ?oc=5",
-     "published": "2026-12-10T18:43+00:00"
-    },
-    {
-     "title": "Claude Predicts XRP’s and Stellar’s Prices if Crypto Enters Another Bull Market",
+     "title": "Bitcoin Flashed a Bottom Signal Seen Only 3 Times Before. Can It Be Trusted?",
      "source": "24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObU8tdDdfd3RTRy1RMUNnejd2NjBKRkZCenltX0RpbmIwUDJCeU5mc0pPbHVxMWxBd2oyYmtGQnV5TlA0QkZnWDN3NFZ6bmtnN1RTTV8tZVZ3Q2c0T0dYMG10ZVFDMlVDUDkyV25QcGNWSHlMdXFrZV9Sdl9waXZodnVKekpVSnBzbDJFUUljSUg4LXFfcU9jQXVVVFJHS2wyRlJueU5tZzB2andEZWZlOXQ2czg1SGZiZGZ4RExEeVIya0ZpeExycy15c0hWZWRsTEE?oc=5",
-     "published": "2026-12-10T18:31+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0s3ZlNzWUJ6aDluUTN4LVZNYzZVb1pCX3BRODJTR1pLR0QyS3JOWFd4N3Q2ak9VcmZqQTFRaXotQkVpZ25RU0RVLXdwdGhrb2c5UXB0T05PMVd1bjFVQVpxWkpfT2UxeGtLQmFaN1FTNG5vT1NXVjlvOGQtQUJBY2hoY2pyUFdhOC1RRlVfQTktTExiVEZsZk44cGtoZHU0VnJxTTFwZ2lKUTZlU0NaLXg5MW5Rdnkwc09uTFB1d1ViWlB6VHdWUXgybG5GQQ?oc=5",
+     "published": "2026-12-10T20:49+00:00"
     },
     {
-     "title": "Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum Upgrades",
-     "source": "Bitcoin Magazine",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WME1hOVlVSWN6N1pwUVczbzlUTmlEWlFSYmw2dnNnWjhjeVI5aEg4VkdvaE1VNFB3SEZMcTJfYXppZmd0eWpKeHdkU3JTOF9QWmJVcDFqaEdrRmdES1VnbEw5elJpbWJMVWVXeHQwZW5ES0Y5Zmg4?oc=5",
-     "published": "2026-12-10T18:15+00:00"
+     "title": "Retail’s Dip Buying Discussions Have Cooled, Bitcoin and Altcoins Testing Patience",
+     "source": "Santiment",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeXhHMDdwSTc5NEw4QXNMRDYxWGo0alFaNmw3OTJaS0JxS0hXZDBCeVNQOE1oTUhyN3puSGl3TDQyVGxiWUJDNTRsbXV2YlZjdkFJb2tKOFhRUWo0MF9KTUs5V1VTQjZjMXJZNzAxamhzcWpxWHJweHM4TVc3V2JrZnpVclpNRDJGRVpmNkVqSWZlSEEtQk9NV0l2U1lwMkd0amRrOVViT1FxS0RCWjBXcFE4MDZPSGwzeUllQjNyc08xQ19aNFE?oc=5",
+     "published": "2026-12-10T20:43+00:00"
+    },
+    {
+     "title": "Bitcoin Spot ETFs Attract Over $800 million in 3 Consecutive Days",
+     "source": "Coinpedia",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaTFlQ3BUaVJpN1Jzb01tUTJsUlBlcnozbUFYRFVLMmZjN3VScEkxdHpXX1gzeUFmNHVLQVk2bDZWYy0yUmRtUjN5RENtanpWajdYSHpZaGJlclNpLW8xRkpoYVozdWxKS3g5OGFENk9INlR0YVpJUmFOM1l0WmxTNHdURlk3WERYckRzOVlrNDE4NGltOVRUVVFSYU7SAZwBQVVfeXFMUGkxZUNwVGlSaTdSc29NbVEybFJQZXJ6M21BWERVSzJmYzd1UnBJMXR6V19YM3lBZjR1S0FZNmw2VmMtMlJkbVIzeURDbWp6Vmo3WEh6WWhiZXJTaS1vMUZKaGFaM3VsSkt4OThhRDZPSDZUdGFaSVJhTjNZdFpsUzR3VEZZN1hEWHJEczlZazQxODRpbTlUVFVRUmFO?oc=5",
+     "published": "2026-12-10T20:43+00:00"
     }
    ],
    "SOL": [
+    {
+     "title": "Gemini Predicts Bitcoin, XRP, Solana, and Ethereum Prices if the Fed Hikes Twice in 2027",
+     "source": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN3FjX2plVGh1cG16RXRCOXZtclpGUjdhVkFIaU4yd0w5dGhRYVhGSVFYQzRzdmd6a2VoNWQ2dmVjZVNqc2V3TzZHVVBjRjhDU3FMczhGX1h1d3hrR2c3VGJ2MzZOSXhhdjBSZWU5R3BnMVZlMUZ0ZGtUUUYzVTBkSEYtSGtKSFZWVEdLdXZyUGhONktMX1FIR2FzbXRvel9fY3E3X2JfRVRqdmZ2MzExMjR3c1cxZjdMNkEyT20tWGZWY0RLVlFVWEpjYzVsQU5OM0lfai1wYU1ad21K?oc=5",
+     "published": "2026-12-10T19:23+00:00"
+    },
     {
      "title": "Solana Price Prediction: SOL Could Drop by 12% as Rate Hike Triggers Another Sell-Off",
      "source": "FXEmpire",
@@ -268,12 +274,6 @@
      "source": "CoinMarketCap",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DNGQzT2IwOFhlUVA1VDFqQWR6Q05xalM3TEhtLXpXWnVwcGRMaTFGQmVjOFh3YkdpSThrWVp3N3kteThRLXAyclNmRlFFMHJoQjlyNXRMQXlCbTZTOHZNN0ZwbUlmSnlOcFItTlJnNlg?oc=5",
      "published": "2026-12-10T15:33+00:00"
-    },
-    {
-     "title": "Solana price falls 30%: Can SOL hold above $50?",
-     "source": "Crypto News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ETHM4WTVpYWtmUGtpcmZQbFdQVmU4azR1cVFvY0xtN0hSX201dmlsYzhoaU5LemlUOFBEZ1R6LWxzbHFGVktQdVVVeG9Pdk9TOEt0dEFkakd6a3MyX09hbHhkbzVTcDdnaGI3NQ?oc=5",
-     "published": "2026-12-10T15:14+00:00"
     }
    ]
   }
@@ -304,46 +304,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "Ação do Benfica é alerta para a criação de \"consenso\"",
+     "title": "As notícias das 21h",
      "source": "Observador",
-     "link": "https://observador.pt/2026/12/10/acao-do-benfica-e-alerta-para-governo-fpf-e-liga-criarem-consenso-afirma-jurista/",
-     "published": "2026-12-10T18:41+00:00",
-     "summary": "O Benfica impugnou duas deliberações da Liga sobre centralização dos direitos audiovisuais. Jurista vê a ação como pressão para Governo, FPF e LPFP chegarem a acordo — e não como solução em si mesma."
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1841/",
+     "published": "2026-12-10T21:02+00:00",
+     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
     },
     {
-     "title": "Zelensky é o mais influente na Europa para o Politico",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/10/zelensky-e-eleito-a-personalidade-mais-influente-na-europa-em-2027-pelo-jornal-politico/",
-     "published": "2026-12-10T18:40+00:00",
-     "summary": "Da guerra na Ucrânia às presidenciais em França, o Politico identifica os 28 nomes que moldarão a política europeia em 2027. António Costa entra como mediador, mas com o seu legado em risco."
-    },
-    {
-     "title": "As \"muitas linhas em aberto\" na morte do jovem em Coimbra",
-     "source": "Observador",
-     "link": "https://observador.pt/especiais/a-viagem-ao-porto-antes-do-rapto-a-videochamada-e-o-cadaver-num-eucaliptal-as-muitas-linhas-em-aberto-na-morte-do-jovem-em-coimbra/",
-     "published": "2026-12-10T18:40+00:00",
-     "summary": "Rogério desapareceu, levado num carro à frente de amigos. Corpo encontrado com sinais de violência. Pelo meio, uma videochamada com raptores e o telemóvel terá 'passeado'. Autores estão \"organizados\"."
-    },
-    {
-     "title": "Moradores de Árgea pedem ao Parlamento chumbo ambiental de unidade de biometano",
-     "source": "Público",
-     "link": "https://www.publico.pt/2026/12/10/azul/noticia/moradores-argea-pedem-parlamento-chumbo-ambiental-unidade-biometano-2197880",
-     "published": "2026-12-10T18:20+00:00",
-     "summary": "Há grandes diferenças em valores mencionados na avaliação técnica do projecto no concelho de Torres Novas, cuja localização está a sofrer forte contestação dos moradores."
-    },
-    {
-     "title": "FIA cria superlicença nos ralis e confirma regresso dos motores V8 à Fórmula 1",
+     "title": "OE2027. Redação final aprovada após Chega juntar declaração sobre IVA zero",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/motores/fia-cria-superlicenca-nos-ralis-e-confirma-regresso-dos-motores-v8-a-formula-1_d1784656",
-     "published": "2026-12-10T18:20+00:00",
-     "summary": "A Federação Internacional do Automóvel (FIA) aprovou hoje a introdução de uma superlicença no Mundial de Ralis em 2027 e o regresso dos motores V8 à Fórmula 1 em 2030, além de medidas para proteger os pilotos mais novos."
+     "link": "https://www.rtp.pt/noticias/mundo/oe2027-redacao-final-aprovada-apos-chega-juntar-declaracao-sobre-iva-zero_n1784672",
+     "published": "2026-12-10T20:53+00:00",
+     "summary": ""
     },
     {
-     "title": "Canadiano Mikyle McIntosh reforça equipa de basquetebol do Sporting",
+     "title": "Após críticas, FIFA não entrega Prémio da Paz em 2026",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/10/apos-criticas-por-premiar-trump-em-2025-fifa-suspende-entrega-do-premio-da-paz-este-ano/",
+     "published": "2026-12-10T20:25+00:00",
+     "summary": "Após Donald Trump ter recebido o Prémio da Paz em 2025 das mãos de Infantino, FIFA decide suspender entrega do galardão este ano. Decisão de dar galardão ao Presidente dos EUA motivou muitas críticas."
+    },
+    {
+     "title": "BES/Venezuela. Tribunal recusa adiar e marca datas até 2028",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/10/tribunal-recusa-pedidos-para-adiar-julgamento-do-caso-de-corrupcao-bes-venezuela-e-marca-datas-ate-abril-de-2028/",
+     "published": "2026-12-10T20:20+00:00",
+     "summary": "O julgamento do caso BES/Venezuela, em que o ex-banqueiro Ricardo Salgado responde por alegada corrupção de funcionários públicos venezuelanos, começa a 5 de abril de 2027."
+    },
+    {
+     "title": "Novo primeiro-ministro em Israel. Knesset aprova Governo de Eisenkot",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/sporting/canadiano-mikyle-mcintosh-reforca-equipa-de-basquetebol-do-sporting_d1784654",
-     "published": "2026-12-10T18:16+00:00",
-     "summary": "O Sporting anunciou hoje a contratação do basquetebolista canadiano Mikyle McIntosh, com o extremo a regressar a Portugal após ter representado a Oliveirense."
+     "link": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/novo-primeiro-ministro-em-israel-knesset-aprova-governo-de-eisenkot_n1784650",
+     "published": "2026-12-10T20:17+00:00",
+     "summary": "Gadi Eisenkot comprometeu-se a curar uma sociedade dividida e tem um plano para desarmar o grupo islamita Hamas e impedir o Irão de obter armas nucleares."
+    },
+    {
+     "title": "Ponte atingida durante ataques russos a Kiev",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/mundo/ponte-atingida-durante-ataques-russos-a-kiev_n1784670",
+     "published": "2026-12-10T19:44+00:00",
+     "summary": "As forças russas atingiram uma das principais pontes de Kiev num ataque desta noite."
     }
    ],
    "failed_feeds": []
@@ -351,25 +351,25 @@
   "housing": {
    "items": [
     {
-     "title": "IRS de 10% nas rendas acaba mesmo sem IVA zero, dizem fiscalistas",
+     "title": "Acampada de Lisboa monta tendas no sábado à porta da câmara para pressionar Moedas",
+     "source": "Público",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQWdreWtoWUVNY3FxTEVCcVBqWE9QaEtFdTNNU3VyNEVtQ1dWdG5sT19ReHdMb2E1TWpVeDg5VFZFVFp0eDhnaEswZW5sdk9tTUFyZ1ZKVVNhLTJtYkk3Q2p6ODEyZlBnd3hqN0V4ZU5RZi1qUy1UNUswWlR4Z05HaUx5SC1ZY1BSQTFTUE4zaEZXLW50ZHZpNVBGQVpLWm5kWF8xdkZUWGxacnM4UHBwcjZKb2UzQk9iWDJFajl3Rjd5N3Zy?oc=5",
+     "published": "2026-12-10T20:35+00:00",
+     "summary": "Acampada de Lisboa monta tendas no sábado à porta da câmara para pressionar Moedas Público"
+    },
+    {
+     "title": "Ponta Delgada entrega 24 habitações em regime de arrendamento apoiado",
+     "source": "Notícias ao Minuto",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMW1HeVlSamY4ODRmUU93MmFjX2JCV3dKeVFldUFHUXotNWVHOVd0T2FsVjFERjJnZFFaRFRNWHpqcUl2ekgwYURneENKUjdFZHp2S1AzbnhHU3NtcTVnX3dkRlpKUzQyUzQ3VEphcTV6MGlrZ1g1cy1OUm1yVzlMckw1U1JienlGMzRYVExDaDlUOXVldklMTGFHMWRsbC1xeFNTN2FTbWFmTnN6VG1uMG5JVQ?oc=5",
+     "published": "2026-12-10T20:18+00:00",
+     "summary": "Ponta Delgada entrega 24 habitações em regime de arrendamento apoiado Notícias ao Minuto"
+    },
+    {
+     "title": "Comprar casa é 16% mais barato que arrendar, mas exige ter poupanças",
      "source": "A voz do Algarve",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPby0yejZ4TzdNa1BUQk9FTFlxdThic0FJb0owSjdrZF9ZcVpiSTBHT2lseF82VzBacUc3SmVhMWU2ekp4SWNDbGpDcDBFTnViQWN6MDlFNVdNZlRyUVRWSHVFa1ZjSm14eEZvZE9wNV9BNHJja09FRm1fU3I2NnRJSXJFZlZrNWd1eFdVMmNDVnhjbV8wWU9XRE5hc2wwcTNqNHc?oc=5",
-     "published": "2026-12-10T18:04+00:00",
-     "summary": "IRS de 10% nas rendas acaba mesmo sem IVA zero, dizem fiscalistas A voz do Algarve"
-    },
-    {
-     "title": "\"Não vamos legislar\". Montenegro volta a rejeitar IVA Zero nos alimentos e subida do IRS nas rendas",
-     "source": "RTP",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb19XcXRubzFOVDRTZm1GdXEya3g3QWkweHJRUkg3UXdaYWtWamUxX1pnbFdjWDdOa2liS0d6eUhlNFdvZFNEMWNOWnVVaDY4bjVXU0FpY3E1UFEzS2RkR0s5SGtyekVBWXJybzJCUGFDRkhZWHd6blFMSHl0Z2VHT1hYT1Fadk5HdVJqcXdsU3dCMmIxTW5ucHduOVVZcVE2RHltQUxGcVFLT2hZcUJmZEtoUU12M1Z5TFp4TkJOalFhRzZfZkJ4UFpyNHRZbThSU0ZlenBnYXd3Zw?oc=5",
-     "published": "2026-12-10T18:02+00:00",
-     "summary": "\"Não vamos legislar\". Montenegro volta a rejeitar IVA Zero nos alimentos e subida do IRS nas rendas RTP"
-    },
-    {
-     "title": "Obras da Habitação a Custos Acessíveis avançam em Vila Nova da Barquinha",
-     "source": "EntroncamentoOnline",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUdoUEZTQThGU0ZiVmFNYXctQXp6T2ZKWFhUMUstRF9jcTMybjBjbGtsd0lIRnhtQ3RxUFZoYjBWQVF5WTByTFBOSTJHaEJvdm84VWJaLS1KbGZUS0ZtaVJYc3E1VG5kVU1UZllTTzBRUUd3MTR3NS1tX2hENDNtdmRidzF2UWsxUXNQYlBXbDFDUXVsSW1XU2NHQ2lkX3N1Q1hBVmZjX1NpNGRMTmNLeW5sMURLZw?oc=5",
-     "published": "2026-12-10T17:35+00:00",
-     "summary": "Obras da Habitação a Custos Acessíveis avançam em Vila Nova da Barquinha EntroncamentoOnline"
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2xjd3RvRXdDLW9JckFScUxCN1JNV2t3SDhlS1dhNkFtYktEOFpzbnJKcjB0SWsybzFEV2JzNERTbWR3cFQ4Y3ozb2dFYllPWTZVLUR1eDhHUW92S01wc2V3RVdWeGp1ejFCTU0xQV9rcUxsdlBpdC1PN1l4N0phelVUVlF4MmgydGJQbWh2a2J2c2Mwc2FNdnVrckJhSXNmR3lDQ1h3?oc=5",
+     "published": "2026-12-10T19:05+00:00",
+     "summary": "Comprar casa é 16% mais barato que arrendar, mas exige ter poupanças A voz do Algarve"
     },
     {
      "title": "Holiday rentals in Spain after the 10% VAT change: checks for second-home owners",
@@ -386,17 +386,24 @@
      "summary": "Tenant Guarantee: what it is and how it can help you rent a home Idealista"
     },
     {
-     "title": "Spain’s rental market: an increasingly uneven burden",
-     "source": "CaixaBank Research",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN0lzS3RLVlo1TFZRM3Z6TUpQSm8yQW94QVU1aXpIYldlaTFPaE9tdnRZVFl1Z0QzSXF4S3NHR0M3akY4eDRMc19udXZQNWtRZDQ4UG0tcUlVU3BNN2hiZzdQRURLQ19kTTRoUWljeDVtX1I5VVRWYXZtOVBtNEluWHJQdDhHZVVvYWV0VGRMajRub3VsTGRkaHBrZDFPZllrR0ZkX0tUTFZxbUR0aWtpNHdDSWg?oc=5",
-     "published": "2026-12-09T22:52+00:00",
-     "summary": "Spain’s rental market: an increasingly uneven burden CaixaBank Research"
+     "title": "Rents may rise by more than 2% across Portugal in 2027",
+     "source": "The Portugal News",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0RnWTdYaXVSbU1wV1MtVER0WGpjclNrQmJVZUxmcENHcDFrUElmRnc3Mkp0ZGZzT3BXZE1QU2NkRWZyMU1hVWExal81bTBoWU9KbXJSbzM2a1VDdVRxVmNvbmZrTkJCSEhTTHpaenhpcWhPZ2lEZkVvYXYwSHV2TlBjNWN4ZGsxcWhBNV9wb2o2UWFvUDVKNTRrXzZxTTVlZFNTaUExcWxDOW1NeXc?oc=5",
+     "published": "2026-12-09T16:47+00:00",
+     "summary": "Rents may rise by more than 2% across Portugal in 2027 The Portugal News"
     }
    ],
    "failed_feeds": []
   },
   "immigration_tax": {
    "items": [
+    {
+     "title": "Russos que se passam por advogados estariam por trás de esquema de venda de autorização de residência no Brasil; ENTENDA",
+     "source": "Terra Brasil Notícias",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWkFRTFZDNDhRaTNEaDg1WDdMYVBnX1doRlhkYTEwT2o1ZFZkVHFCbnIzQm9Rd2ZGRm1iREVtLW9IT2E5VjdOQ0xSR2hnRVpmTjVSdEdad3JkTFdiZDVDZ0kwRHZ1TkQzYTA5cVF5X1RMSmFoWEZGX0lpNGNRbWRVWWhKamYyZFdDRXgzTUJBZzVwMkNYZnA1bDQ5WHR4U2ctakcxUEc0cHlrUnFBcDNZVlVvdmVLd1VYT2dTMjA5bVZHQmxrYlI2Z2F4UFJ6WTJDa081NHRwanVIMUVybVBsZHNfRE4ycWJMdk1tOGh1dWNwZw?oc=5",
+     "published": "2026-12-10T19:52+00:00",
+     "summary": "Russos que se passam por advogados estariam por trás de esquema de venda de autorização de residência no Brasil; ENTENDA Terra Brasil Notícias"
+    },
     {
      "title": "AIMA e Faculdade de Ciências da ULisboa assinam protocolo de colaboração",
      "source": "Olhares de Lisboa",
@@ -412,11 +419,11 @@
      "summary": "O jornal do Brasil em Portugal DN Brasil"
     },
     {
-     "title": "PF inaugura nova central de emissão de passaportes em Campina Grande",
-     "source": "83 Agora",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZFVSSldXX2FhMkVIUzNnN2VJTnUyZ2ZFZF94aUt0TUw4ZDJkd0FZLXNWMWtzM2dDYjlxOU0xdGVyaEllNDJPQWJYczlfaVU5WWNFYUlsVENXelZHSW15Zm9JSDk0bmExbGxqRHBUNHNvTjRNRzV4aTVKQVp0cHFrM09Ta2ZJRUhQVEVXa0VNcGZtZDNtUjdR?oc=5",
-     "published": "2026-12-10T18:13+00:00",
-     "summary": "PF inaugura nova central de emissão de passaportes em Campina Grande 83 Agora"
+     "title": "What Eight European Countries Require of Foreign Retirees",
+     "source": "IMI Daily",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLYVlWWk5hUnpqbGt1eWRjbkZjTGRBaEYxbnNicDRKQ0oxTndiV2Y2SUg5OFg3WWNUMGIybUtZTDdLbE1ENGhpbHB2cWw0LWFzYzRPQXBiTTA1bW5kc1VxR1FTWVpqbWNkM1VyTE00eXhoUTBCbTFYZXJ3?oc=5",
+     "published": "2026-12-10T15:55+00:00",
+     "summary": "What Eight European Countries Require of Foreign Retirees IMI Daily"
     },
     {
      "title": "Forget Spain! The expert-appproved alternative expat destinations",
@@ -431,13 +438,6 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGRUSm1teWVSb3ZuTVM4ZFhFNFdoTGJ1Wjh6eEgzcGNtbWRfTnlJRThjOFFFMlRpUnc1WTF0U1J5NkpJMkdMTzBwMjNnaUxmRF9OS05tLWlRX095NW8tQlk4c3Vpb2RKcXBKM3Y2R0pQUDdHbzdRTUFIQUNYTHQxaVpHVThOODAxWWZjWmV2YVVncm85MDZjdm9ZNEI0UjZ1WkpEZFBTOWdxczVJbWc?oc=5",
      "published": "2026-12-10T11:00+00:00",
      "summary": "Turkey’s US$150,000 Permit Can Compete With Dubai, If Ankara Gets 4 Rules Right IMI Daily"
-    },
-    {
-     "title": "Retiring in Portugal: D7 visa and costs",
-     "source": "AOL.com",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc1VyX25WRGRTbDdEaUxTdm02OGgzQW5UdmFhZExCaUhMWWJCTDBYQWRiRC00TEU1WUZwZ3VxWkRFbU5jRzFyTko1QzNDVGU1a3dQTWJtbWZlLVdMdU1yQlZLZklKbGxoTk5zdk9rcVJreWttWkJkdjY0UGRDNkdvVg?oc=5",
-     "published": "2026-12-09T14:56+00:00",
-     "summary": "Retiring in Portugal: D7 visa and costs AOL.com"
     }
    ],
    "failed_feeds": []
@@ -445,10 +445,24 @@
   "ai": {
    "items": [
     {
-     "title": "Why Open Models Matter, and When Should Teams Customize Them",
+     "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+     "source": "Ars Technica AI",
+     "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+     "published": "2026-12-10T19:48+00:00",
+     "summary": "Panos Panay hints at smart glasses and various form factors."
+    },
+    {
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "published": "2026-12-10T14:29-05:00",
+     "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accur…"
+    },
+    {
+     "title": "The Open Data Behind Nemotron Models",
      "source": "Hugging Face",
-     "link": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-     "published": "2026-12-10T18:37+00:00",
+     "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+     "published": "2026-12-10T19:15+00:00",
      "summary": ""
     },
     {
@@ -471,20 +485,6 @@
      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
      "published": "2026-12-10T15:05+00:00",
      "summary": ""
-    },
-    {
-     "title": "Meet the man who designed Anthropic’s wild corporate structure",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-     "published": "2026-12-10T10:00-05:00",
-     "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of…"
-    },
-    {
-     "title": "I wore Google’s trendy new AI glasses for a week",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-     "published": "2026-12-10T09:00-05:00",
-     "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few n…"
     }
    ],
    "failed_feeds": []
@@ -492,46 +492,46 @@
   "labs": {
    "items": [
     {
-     "title": "Anthropic Drops the Waitlist for Its Claude Duet App",
-     "source": "The Defiant",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcG54UmYxaTBPS1ZwejdSMDFEcGY4MWs2LVJ3Rld3WGJfN0s0WVB2WXo3LUpxX2xmMnJzUFkyVTcwNDl3ZDBXdmZvdTFnVUFyZkhPMUdmSlliR2xocFAwTGZVMVRZZDIzM0V1dmVzT3NLUlVTclNGdzRwRy16NV9qcEVPWFBiZmMyZllMWk5ITQ?oc=5",
-     "published": "2026-12-10T18:51+00:00",
-     "summary": "Anthropic Drops the Waitlist for Its Claude Duet App The Defiant"
+     "title": "ChatGPT creator OpenAI loses second trademark opposition in Singapore",
+     "source": "The Straits Times",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM09zM3Nac21GOWVlYkZuS3NzNXIyNGJWXzZyNFh1RFRwaEdYaFJaeEZsZW55aDBTSWh1MG00ZWYxVmVZWWRYRGFUeVA1eHRzZ1hKODdaSjB3dDY5VXp4TU14LUpsX2xUdjA3bmMxbm5ud0Vmc0tJMWp0TWxiZzg3UXVHV01jWlVaY1kwODNFMnhJWFFfeDItSXhmOWRITUFhcmdoM3Q5Y2otRjJPVEs0TDZfX1Bpazl3bEE?oc=5",
+     "published": "2026-12-10T21:00+00:00",
+     "summary": "ChatGPT creator OpenAI loses second trademark opposition in Singapore The Straits Times"
     },
     {
-     "title": "Anthropic Stock Is Up 46% From Its IPO and Near an All-Time High. Is It Still Worth Buying?",
-     "source": "The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdEhkS2lLdUg1bTJXVldVRDc2bWxrWWljNjJJek9nQVNUYTE1Ukl3MGd1aVh0Ylpfb3pWTXl4QlBkQ3lObDdaWkIwMHNHdVB3bDlFczJHSW12cW5HczV6MWs2RDZ3VGlVTXZnZHhrWnp2RllPdjFiRDlYVUc5ZFpkX0dEM3FmRlRTekEtcmwzUl9uWjc4Y1hLamxjVm9yMzAxQndBLWVtS3B2WEdxYnJJMjRwT0JSck5QUkFFSUF0TU5vYlZIVm92Ylp3dw?oc=5",
-     "published": "2026-12-10T18:44+00:00",
-     "summary": "Anthropic Stock Is Up 46% From Its IPO and Near an All-Time High. Is It Still Worth Buying? The Motley Fool"
+     "title": "Gemini Transcribe Live 1 לעומת GPT Transcribe: חוסר התאמה",
+     "source": "OrcaRouter",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOem0tdUplSnpDNTBjbDVjSW9abHJzWk92NDNwVVFicUlKWnFEclZuWnh2dDZaYXU3ZlJwVnBPY0dxVmxDWkVtXzZxbTFaSnpubmN1dDR1RnVlbnUwWjN5N0ZJcUV1S2JDUFhIaWJqUXQ1U2lMeG1ZQU0xX1RoMWdadk9R?oc=5",
+     "published": "2026-12-10T20:57+00:00",
+     "summary": "Gemini Transcribe Live 1 לעומת GPT Transcribe: חוסר התאמה OrcaRouter"
     },
     {
-     "title": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
-     "source": "Spectrum News",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHNnd1NQLTZfN3h5RGdDYnIwZnp5Um0zS3hfcXlQZkpQRlN0R3dUZ2ZWRlRVa1N4TDBHdEI0V29hVFVDSm9NcXpSWFRHdlhnR3JDSjg5emNWYWIwNGd2WGtvZ1hmNmdJUWZDMHRZQmRrc0FjODlGZVN2aTQ5bWh4d1NhblRvRTQ5Tm1ic2phZ2tYZlowMmszaWlQa3dmWm9mMnpMQVIxeWc2a2hJdGJQcXdtRkFCUQ?oc=5",
-     "published": "2026-12-10T18:35+00:00",
-     "summary": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year Spectrum News"
+     "title": "OpenAI Benchmarks GPT-6.2 Astra on Molecular Reconstruction",
+     "source": "Unite.AI",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2V1LVVHbmpXNDFselJNeDBOWld5X3BFa0FYS0sxYWFGd2ZGLVNRRnllZXp2VS1oTHUxUHFoNTExVW1rY25aOWMyWkx3Mmw2WTBhTHQ2cXpVNzRJNXBDUzJsOXpSZy1DSXNvUkhPa2lDeGpiUzBMVl9DV0MtelVqRksyejE3bXR3?oc=5",
+     "published": "2026-12-10T20:57+00:00",
+     "summary": "OpenAI Benchmarks GPT-6.2 Astra on Molecular Reconstruction Unite.AI"
     },
     {
-     "title": "Meta's Muse Ember 1.1 Matches OpenAI's GPT-6.1 Sol on the DualEntry Accounting AI Benchmark for 64 Cents a Run",
-     "source": "Business Wire",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcmh0SjNmRVh5UWhnOXBpc3gwaGRFcGhlaXg0djdmRmxWcVlnS0UydDRNOFZEd0ttM1JlZTBVR3B2RTVBNHk0N1R3SkE2bDg5LXRtaWtLN3VaX2ZfbGdVOXl3V0xJYW1nbnNReDU0em5OQW5UVmk2c0VOa3ZhUHVXdmltdUZaS0VLbERrNXpWc2VQbmZqaE1XVTY5T3oxR3htV3Z2TXpUZkI4V3pKMVJoR3FTUmNWNHNvS1A5RGQ0aVpFY2Y2clVoTWJUaWxEaGxjb1ZiRkRwUld3RU11NW5KNjJycGZmSTB5aDFYNjJJaTgwYXhETkVDbA?oc=5",
-     "published": "2026-12-10T18:35+00:00",
-     "summary": "Meta's Muse Ember 1.1 Matches OpenAI's GPT-6.1 Sol on the DualEntry Accounting AI Benchmark for 64 Cents a Run Business Wire"
+     "title": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy)",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNYzBaNHZlM0NDTmlGUVVTR09vQnVkWUwwcFpRUzVMbm5jZnRMZnJWVGFhcEZsYlJxRUV1SmFKbDgySmpBYU9VZHdOaV9oeXVPUldvcVVrRnRUQU9EeGc1bmZXd3g0T09PbXNnU3g0anZtNXdiUUNZcGg1NTBOZktmVGswYlZRZGtIanV6TzRYX2xKMnlzMExFbkhIa0tEc0huZVFtSWFNZzB2SC1tVWxLNDMyM3RmeVJZNWo5Z2ZnZ3NHOGpiUnhLRC1VQjR2dWtQVDByM3loQmpycWhaZ205WXJvZFhVT0NwYjFYbmZLbEFuWTdIQWl1MFEyczVqTGVlRFREOTF5OVlzaE15azNoeUR4aE9qcVVBN2s0?oc=5",
+     "published": "2026-12-10T20:37+00:00",
+     "summary": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy) The Globe and Mail"
     },
     {
-     "title": "OpenAI Study: ChatGPT Water and Energy Use",
-     "source": "Briefs Finance",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFZoaGR4RUY3MWEzdnZSeUExaFdFYkFubnBPczNURTRzdkUtOExRN01HMGNjRXdvUG1ocHVnaVZtbG9vYlZSdWxOVmhsS0twWGpLNmk2aUpLa1dkTnMwWlJkRGFMTTFYUFN1dGRxSTFKZWZaMGgteV9UeFRnWmJkSmNMOHd0aC1zZmpYRkVaRVo?oc=5",
-     "published": "2026-12-10T18:09+00:00",
-     "summary": "OpenAI Study: ChatGPT Water and Energy Use Briefs Finance"
+     "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+     "source": "The Decoder",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFM4NXp2MEMzQUZ3c3NZSGVsYTIzN2NjODJaZkhrV19TVlRFejZhaWNENWFYWmgtTUlFcHpWTUNjXy04dU9PNmJQU25yTnVzR2h3Q2Jqa2FnZkxRRWVnOVB0eUx2UVBHcGhpZzZWeVdpdS1qZmRkdzNOSXZOX1Y0TUxHLVJ4VGtTWm1XVzBOdnhWWHBiOG9kMXZLUV84TlFyX1Z4dXIzVmdfLXNFYW9tTnpR?oc=5",
+     "published": "2026-12-10T20:20+00:00",
+     "summary": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist The Decoder"
     },
     {
-     "title": "OpenAI says typical ChatGPT query consumes less than 1 milliliter of water",
-     "source": "A News",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTnBwOHNqZFhfNXM3UjhyRWVIOXBaTFM2MXV4VkhLdEZDWURMSmlzUUpjdkJEZzVjdUFmaER0eFB6M3NSdnRRcmREcWpKS2MtQmdhN19kZXJQVU8tRXFJMVFYcS0zVzFrQU1qaTVRZjFWd215YTFCZnNMMHFxVHdpalM4aW9VRktWdlZnUzBndnNEaDE3cURsOFVGdkh0ZDR4dGVsREtGdVJRa0F3NFhHV3oxUWFwZw?oc=5",
-     "published": "2026-12-10T18:06+00:00",
-     "summary": "OpenAI says typical ChatGPT query consumes less than 1 milliliter of water A News"
+     "title": "Anthropic CEO Dario Amodei named Time’s 2026 Person of the Year",
+     "source": "WBAL News Radio",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWmxoWnJYZTlNSU4zX1FKMnV4WlFMaGc4bnNmV2RpSjdFM182ZlA0bTdILW9LLWtMZWVDeXlUNDBRSVBiRUpKOURab2JtZ2lFc2tCMXNHcG9LcU9KUWVDUDNSdHdFRnJJTzhSY0wzM3F6cFpCLWw3bDVBQU9IWVJJaWJFQ1B3WXNNRktr?oc=5",
+     "published": "2026-12-10T20:18+00:00",
+     "summary": "Anthropic CEO Dario Amodei named Time’s 2026 Person of the Year WBAL News Radio"
     }
    ],
    "failed_feeds": []
