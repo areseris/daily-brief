@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-14",
  "weekday": "Monday",
- "generated_at_lisbon": "2026-12-14T19:58:46+00:00",
+ "generated_at_lisbon": "2026-12-14T22:59:30+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,195 +13,15 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,066.17</td><td class=\"n\"><span class=\"up\">+0.28%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">23,587.96</td><td class=\"n\"><span class=\"up\">+1.09%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">48,993.88</td><td class=\"n\"><span class=\"down\">-0.31%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,095.75</td><td class=\"n\"><span class=\"up\">+0.38%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">26,475.25</td><td class=\"n\"><span class=\"up\">+0.58%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">49,139.00</td><td class=\"n\"><span class=\"up\">+0.22%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0746</td><td class=\"n\"><span class=\"down\">-0.15%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-11 session; futures and FX vs previous close.</div>",
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n muted\" colspan=\"2\">unavailable</td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">23,308.75</td><td class=\"n\"><span class=\"down\">-1.18%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">48,499.55</td><td class=\"n\"><span class=\"down\">-1.01%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,076.50</td><td class=\"n\"><span class=\"up\">+0.11%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">26,367.25</td><td class=\"n\"><span class=\"up\">+0.17%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">49,068.00</td><td class=\"n\"><span class=\"up\">+0.07%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0746</td><td class=\"n\"><span class=\"down\">-0.15%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-14 session; futures and FX vs previous close.</div>",
   "weather": "<div class=\"mv\"><b>Today</b>: Mostly clear, 6–16°C, rain 0%, wind 8 km/h E (gusts 13). Sun 07:47–17:15.</div><div class=\"mv\"><b>Tomorrow</b>: Partly cloudy, 7–16°C, rain 0%, wind 12 km/h SE (gusts 22). Sun 07:48–17:15.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": "<div class=\"mv\"><b>SHOP</b> <span class=\"up\">+10.31%</span> $161.28 — <!--CAUSE:SHOP--> <a href=\"https://finance.yahoo.com/technology/ai/articles/cathie-wood-just-bought-18-155306017.html\">GuruFocus.com</a></div><div class=\"mv\"><b>AVGO</b> <span class=\"up\">+8.72%</span> $350.80 — <!--CAUSE:AVGO--> <a href=\"https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html\">Yahoo Finance</a></div><div class=\"mv\"><b>EQNR</b> <span class=\"down\">-6.90%</span> $36.69 — <!--CAUSE:EQNR--> <a href=\"https://finance.yahoo.com/energy/articles/market-chatter-equinor-extends-target-132051362.html\">MT Newswires</a></div><div class=\"mv\"><b>MU</b> <span class=\"up\">+6.62%</span> $756.75 — <!--CAUSE:MU--> <a href=\"https://finance.yahoo.com/video/futures-rise-after-the-worst-december-start-since-the-1980s-135558297.html\">Yahoo Finance Video</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"down\">-6.49%</span> $8.64 — <!--CAUSE:QBTS--> <a href=\"https://www.tikr.com/blog/us-quantum-export-curbs-rigetti-has-a-big-problem-its-8-4-million-order-from-india?ref=yahoofinance&amp;tlnk=yf-261212-46x4jjg4\">TIKR</a></div><div class=\"mv\"><b>NET</b> <span class=\"down\">-6.48%</span> $309.43 — <!--CAUSE:NET--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/cloudflare-stocks-surge-6-42-174630504.html\">GuruFocus.com</a></div><div class=\"mv\"><b>META</b> <span class=\"up\">+5.85%</span> $687.34 — <!--CAUSE:META--> <a href=\"https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html\">Yahoo Finance</a></div><div class=\"mv\"><b>FANG</b> <span class=\"down\">-5.80%</span> $170.04 — <!--CAUSE:FANG--> <a href=\"https://www.trefis.com/stock/oxy/articles/634462/should-you-pick-occidental-petroleum-stock-over-its-rivals/2026-12-14\">Trefis</a></div><div class=\"mv\"><b>SHEL</b> <span class=\"down\">-5.44%</span> $92.55 — <!--CAUSE:SHEL--> <a href=\"https://www.credaily.com/briefs/food-sales-fuel-a-convenience-store-acquisition-spree/\">CRE Daily</a></div><div class=\"mv\"><b>GEMI</b> <span class=\"down\">-5.34%</span> $1.24 — <!--CAUSE:GEMI--> <a href=\"https://www.cryptoprowl.com/releases/crypto-acquisitions-set-to-rise-in-2027-as-ipos-struggle-8381\">CryptoProwl</a></div><div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-5.31%</span> $16.23 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnczY0JfbTBXYWM1SWlSYjJ1eXlxRVV6UGszcVN3QV9RSFA2dE1vZHd4SlFDWEltZEtmc2wzRmV3V2FuZVhkNGZOTXgwQU5xc2I3eXBleGZ6NklMMktsTHV6c0M1NDhwVzRKV1MwV25icVpybFM5cjhWUEMwOGVBMFFPUDg3VlhaaURyWG41QnVLR05QOWRWRzBiakpSVmlrMkdzd1hfVzdUZWha?oc=5\">MarketBeat</a></div><div class=\"mv\"><b>ASML</b> <span class=\"up\">+5.30%</span> $1,313.11 — <!--CAUSE:ASML--> <a href=\"https://www.tikr.com/blog/asia-16-trillion-capex-boom-tsmc-caterpillar-stock?ref=yahoofinance&amp;tlnk=yf-261214-w4rjh3wh\">TIKR</a></div><div class=\"mv\"><b>XOM</b> <span class=\"down\">-5.26%</span> $152.54 — <!--CAUSE:XOM--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/3-etfs-hold-exxonmobil-very-181251274.html\">Simply Wall St.</a></div><div class=\"mv\"><b>DDOG</b> <span class=\"down\">-5.19%</span> $165.35 — <!--CAUSE:DDOG--> <a href=\"https://www.tikr.com/blog/datadog-soars-8-snowflake-up-5-as-software-stocks-rebound-without-company-news?ref=yahoofinance&amp;tlnk=yf-261214-gvvgpmvw\">TIKR</a></div><div class=\"mv\"><b>CNQ</b> <span class=\"down\">-5.10%</span> $44.26 — <!--CAUSE:CNQ--> <a href=\"https://finance.yahoo.com/energy/articles/baker-hughes-advances-portfolio-shift-164000497.html\">Zacks</a></div><div class=\"mv\"><b>COP</b> <span class=\"down\">-5.05%</span> $128.37 — <!--CAUSE:COP--> <a href=\"https://www.trefis.com/stock/oxy/articles/634462/should-you-pick-occidental-petroleum-stock-over-its-rivals/2026-12-14\">Trefis</a></div><div class=\"mv\"><b>VDE</b> <span class=\"down\">-4.92%</span> $162.67 — <!--CAUSE:VDE--> <a href=\"https://finance.yahoo.com/energy/articles/3-funds-oil-gas-exposure-150950513.html\">Simply Wall St.</a></div><div class=\"mv\"><b>TTE</b> <span class=\"down\">-4.64%</span> $81.84 — <!--CAUSE:TTE--> <a href=\"http://www.intellinews.com/totalenergies-to-sell-65-stake-in-congos-yanga-sendji-offshore-fields-to-perenco/\">IntelliNews</a></div><div class=\"mv\"><b>E</b> <span class=\"down\">-4.60%</span> $50.55 — <!--CAUSE:E--> <a href=\"https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-160752996.html\">MT Newswires</a></div><div class=\"mv\"><b>KLAC</b> <span class=\"up\">+4.29%</span> $142.10 — <!--CAUSE:KLAC--> <a href=\"https://www.marketbeat.com/instant-alerts/event-kla-sees-chip-equipment-spending-topping-200-billion-in-2027-but-supply-constraints-loom-2026-12-13/?utm_source=yahoofinance&amp;utm_medium=yahoofinance\">MarketBeat</a></div>"
+  "movers": "<div class=\"mv\"><b>GEMI</b> <span class=\"down\">-10.48%</span> $1.11 — <!--CAUSE:GEMI--> <a href=\"https://www.cryptoprowl.com/releases/crypto-acquisitions-set-to-rise-in-2027-as-ipos-struggle-8381\">CryptoProwl</a></div><div class=\"mv\"><b>DDOG</b> <span class=\"up\">+6.44%</span> $176.00 — <!--CAUSE:DDOG--> <a href=\"https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/\">Motley Fool</a></div><div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-5.67%</span> $15.31 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnczY0JfbTBXYWM1SWlSYjJ1eXlxRVV6UGszcVN3QV9RSFA2dE1vZHd4SlFDWEltZEtmc2wzRmV3V2FuZVhkNGZOTXgwQU5xc2I3eXBleGZ6NklMMktsTHV6c0M1NDhwVzRKV1MwV25icVpybFM5cjhWUEMwOGVBMFFPUDg3VlhaaURyWG41QnVLR05QOWRWRzBiakpSVmlrMkdzd1hfVzdUZWha?oc=5\">MarketBeat</a></div><div class=\"mv\"><b>SCCO</b> <span class=\"down\">-5.19%</span> $136.29 — <!--CAUSE:SCCO--> <a href=\"https://finance.yahoo.com/markets/commodities/articles/wells-fargo-pokes-holes-copper-160209094.html\">Investing.com</a></div><div class=\"mv\"><b>CAVA</b> <span class=\"down\">-4.97%</span> $58.18 — <!--CAUSE:CAVA--> <a href=\"https://www.tikr.com/blog/chipotle-sinks-5-on-nonstick-grill-backlash-our-guests-trust-matters-most?ref=yahoofinance&amp;tlnk=yf-261214-wm52f3p5\">TIKR</a></div><div class=\"mv\"><b>KLAC</b> <span class=\"down\">-4.79%</span> $135.30 — <!--CAUSE:KLAC--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/citi-top-semiconductor-stock-picks-195838169.html\">Investing.com</a></div><div class=\"mv\"><b>CEG</b> <span class=\"up\">+4.32%</span> $235.70 — <!--CAUSE:CEG--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/cegs-capital-allocation-strategy-support-163800559.html\">Zacks</a></div><div class=\"mv\"><b>AFL</b> <span class=\"down\">-4.14%</span> $112.19 — <!--CAUSE:AFL--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/acadian-asset-management-inc-aami-134004163.html\">Zacks</a></div><div class=\"mv\"><b>META</b> <span class=\"down\">-4.10%</span> $659.14 — <!--CAUSE:META--> <a href=\"https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html\">Yahoo Finance</a></div><div class=\"mv\"><b>NFLX</b> <span class=\"down\">-4.01%</span> $59.41 — <!--CAUSE:NFLX--> <a href=\"https://www.fool.com/investing/2026/12/14/why-netflix-stock-got-rocked-today/\">Motley Fool</a></div><div class=\"mv\"><b>BTC</b> <span class=\"down\">-5.56%</span> $45,162.00 — <!--CAUSE:BTC--> <a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTRuOG1fZUw3cFgtUEw3b3RlOU1taThnWTlGcnVoMDdQcWN3T19LTktuc1NOeUtkbDMyZVNMR2gzdkI4NDVLUEc5Y19NMVhtYnJpa25qQkxVRzFBQkUtay1xLUk3cDFUSnRrYXVVMFFmUUVWVU5tY0tLSDhaWkFFM0xaU1lYWWYwUko0NzRWTFFIbDlkbWxR?oc=5\">Bitcoin News</a></div><div class=\"mv\"><b>ETH</b> <span class=\"down\">-6.95%</span> $1,371.53 — <!--CAUSE:ETH--> <a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbGhjYVktOXpVTHh5U1BKN3EyS1E5ZFVYOXJZM0JtTWpWMmxuRTZJdE1EX3NsbWxRM09EaHhQWDVEbDE4WlYzRGp4M0M5RXd6MzluLQ?oc=5\">bloomingbit</a></div><div class=\"mv\"><b>SOL</b> <span class=\"down\">-4.81%</span> $54.90 — <!--CAUSE:SOL--> <a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5WSFUyd3VRRjFXT2JvRlB5TlJmNHBzRnhEY1M5UmcydUc5VUljYTBtQXJSN09HdXN1d25ZWjlSY2FVOHRzYkE0R1hWa19sYkpGYkwxdExSdTR6Z1lEN21LWFFfNVp0RkRYMElZYW9ZU20?oc=5\">Bleap</a></div>"
  },
  "watchlist": {
-  "session_date": "2026-12-11",
+  "session_date": "2026-12-14",
   "threshold_pct": 4.0,
   "no_movers": false,
   "mover_headlines": {
-   "SHOP": [
-    {
-     "title": "Cathie Wood Just Bought $18.5 Million of Nvidia's Biggest Rival",
-     "source": "GuruFocus.com",
-     "link": "https://finance.yahoo.com/technology/ai/articles/cathie-wood-just-bought-18-155306017.html",
-     "published": "2026-12-14T15:53+00:00"
-    },
-    {
-     "title": "Musk: Asking Grok Bot First “Will Save You Thousands of Dollars.” Meta’s Muse Got There First",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/musk-asking-grok-bot-first-will-save-you-thousands-of-dollars-metas-muse-got-there-first?ref=yahoofinance&tlnk=yf-261214-xjgr5h22",
-     "published": "2026-12-14T14:47+00:00"
-    },
-    {
-     "title": "Beat the Market the Zacks Way: WTRG, BIP, ACN in Focus",
-     "source": "Zacks",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-wtrg-142500411.html",
-     "published": "2026-12-14T14:25+00:00"
-    }
-   ],
-   "AVGO": [
-    {
-     "title": "Nvidia investors may be walking into a dangerous trap",
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
-     "published": "2026-12-13T17:00+00:00"
-    },
-    {
-     "title": "AI Chip Loans Hit $232 Billion",
-     "source": "CoinDesk",
-     "link": "http://videos.coindesk.com/previews/aiNfgwXq",
-     "published": "2026-12-14T19:27+00:00"
-    },
-    {
-     "title": "Nvidia Is Vulnerable. The Case for Another 25% Downside.",
-     "source": "Barrons.com",
-     "link": "https://www.barrons.com/articles/nvidia-stock-ai-technology-chips-593e536e?siteid=yhoof2&yptr=yahoo",
-     "published": "2026-12-14T18:25+00:00"
-    }
-   ],
-   "EQNR": [
-    {
-     "title": "Market Chatter: Equinor Extends Target Date to Restore Visund Platform Operations",
-     "source": "MT Newswires",
-     "link": "https://finance.yahoo.com/energy/articles/market-chatter-equinor-extends-target-132051362.html",
-     "published": "2026-12-14T13:20+00:00"
-    },
-    {
-     "title": "Equinor (OB:EQNR) Hit With Climate Lawsuit Over Norwegian Oil And Gas Plans",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/energy/articles/equinor-ob-eqnr-hit-climate-071218655.html",
-     "published": "2026-12-12T07:12+00:00"
-    },
-    {
-     "title": "Delta Soars 7% as Oil Falls to Four-Month Lows on Easing Middle East Tensions",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/delta-soars-7-as-oil-falls-to-four-month-lows-on-easing-middle-east-tensions?ref=yahoofinance&tlnk=yf-261211-m32hmp6m",
-     "published": "2026-12-11T19:53+00:00"
-    }
-   ],
-   "MU": [
-    {
-     "title": "Futures rise after the worst December start since the 1980s",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/futures-rise-after-the-worst-december-start-since-the-1980s-135558297.html",
-     "published": "2026-12-14T13:55+00:00"
-    },
-    {
-     "title": "AI trade set for 2 key rebuttals, Lutnick heads for Congress, G20 kicks off: What to watch this week",
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/article/ai-trade-set-for-2-key-rebuttals-lutnick-heads-for-congress-g20-kicks-off-what-to-watch-this-week-101735555.html",
-     "published": "2026-12-13T11:00+00:00"
-    },
-    {
-     "title": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html",
-     "published": "2026-12-14T02:57+00:00"
-    }
-   ],
-   "QBTS": [
-    {
-     "title": "US Quantum Export Curbs. Rigetti Has a Big Problem: Its $8.4 Million Order From India",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/us-quantum-export-curbs-rigetti-has-a-big-problem-its-8-4-million-order-from-india?ref=yahoofinance&tlnk=yf-261212-46x4jjg4",
-     "published": "2026-12-12T15:27+00:00"
-    },
-    {
-     "title": "IonQ Is Down 35% in 2026 but Expects Nearly 4x the Revenue: Dead Money, or Due for a Bounce?",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/ionq-is-down-35-in-2026-but-expects-nearly-4x-the-revenue-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261212-8wc8cgwx",
-     "published": "2026-12-12T09:37+00:00"
-    },
-    {
-     "title": "D Wave Quantum (QBTS) Enters Quantum Genomics With A New Biotech Integration",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/technology/ai/articles/d-wave-quantum-qbts-enters-001928490.html",
-     "published": "2026-12-12T00:19+00:00"
-    }
-   ],
-   "NET": [
-    {
-     "title": "Cloudflare Stocks Surge 6.42% After Jefferies Upgrade Lifts Target to $500",
-     "source": "GuruFocus.com",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-stocks-surge-6-42-174630504.html",
-     "published": "2026-12-14T17:46+00:00"
-    },
-    {
-     "title": "2 Cybersecurity Stocks to Buy and 1 AI Software Stock to Avoid as Chip Stocks Slide",
-     "source": "MarketBeat",
-     "link": "https://www.marketbeat.com/articles/2-cybersecurity-stocks-to-buy-and-1-ai-software-stock-to-avoid-as-chip-stocks-slide/?utm_source=yahoofinance&utm_medium=yahoofinance",
-     "published": "2026-12-14T16:50+00:00"
-    },
-    {
-     "title": "Meta and Microsoft Outages Put Cybersecurity Back in the Spotlight",
-     "source": "Barrons.com",
-     "link": "https://www.barrons.com/articles/meta-microsoft-outages-cybersecurity-stocks-c4ba7e66?siteid=yhoof2&yptr=yahoo",
-     "published": "2026-12-14T15:53+00:00"
-    }
-   ],
-   "META": [
-    {
-     "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html",
-     "published": "2026-12-14T19:31+00:00"
-    },
-    {
-     "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html",
-     "published": "2026-12-14T15:14+00:00"
-    },
-    {
-     "title": "Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html",
-     "published": "2026-12-14T14:30+00:00"
-    }
-   ],
-   "FANG": [
-    {
-     "title": "Should You Pick Occidental Petroleum Stock Over Its Rivals?",
-     "source": "Trefis",
-     "link": "https://www.trefis.com/stock/oxy/articles/634462/should-you-pick-occidental-petroleum-stock-over-its-rivals/2026-12-14",
-     "published": "2026-12-14T15:41+00:00"
-    },
-    {
-     "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
-     "source": "Barrons.com",
-     "link": "https://www.barrons.com/articles/stock-movers-861279ef?siteid=yhoof2&yptr=yahoo",
-     "published": "2026-12-11T22:26+00:00"
-    },
-    {
-     "title": "Diamondback Energy Stock: Is FANG Underperforming the Energy Sector?",
-     "source": "Barchart",
-     "link": "https://www.barchart.com/story/news/9240802/diamondback-energy-stock-is-fang-underperforming-the-energy-sector",
-     "published": "2026-12-11T11:31+00:00"
-    }
-   ],
-   "SHEL": [
-    {
-     "title": "Food Sales Fuel a Convenience Store Acquisition Spree",
-     "source": "CRE Daily",
-     "link": "https://www.credaily.com/briefs/food-sales-fuel-a-convenience-store-acquisition-spree/",
-     "published": "2026-12-14T17:29+00:00"
-    },
-    {
-     "title": "UK Stock Market Today: FTSE 100 Futures Slip As Traders Brace For BOE Call",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/world-indices/articles/uk-stock-market-today-ftse-070623070.html",
-     "published": "2026-12-14T07:06+00:00"
-    },
-    {
-     "title": "Chevron Stock And 2 Oil Giants With Cash Flow Leverage To Crude Prices",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/energy/articles/chevron-stock-2-oil-giants-042439259.html",
-     "published": "2026-12-14T04:24+00:00"
-    }
-   ],
    "GEMI": [
     {
      "title": "Crypto Acquisitions Set to Rise in 2027 as IPOs Struggle",
@@ -210,16 +30,36 @@
      "published": "2026-12-14T16:04+00:00"
     },
     {
+     "title": "Gemini Space Station Plans up to $50M Demand Note Offering",
+     "source": "StockTitan",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZFV4dDJuTjUyeVk4cm0xOHgzaTBOLVdoMVdBNVRvRnc3WEIxRHVsaklpZUMwSVI0NElYTmY2dmxGZ09HWE1LaWdickRuQ3ltbkEzQ2ZwaTBFRy1NQmJDc1lOV3RWOXlwUnRCSndNdU1xb2lMLWNVYzEzeFFwT0xpa1ppMUFNSUVraHlwcmJ1NHctZ3FrNFVYaHBwQ1hyRVhQSEtfYjBNNmwwenR5NlJSX2Y5aUpvS1BQa1lJTGI3VzNadlZOXy1NeA?oc=5",
+     "published": "2026-12-14T21:46+00:00"
+    },
+    {
      "title": "GEMI Jan 2027 2.000 put (GEMI270115P00002000) interactive stock chart",
      "source": "Yahoo Finance UK",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VLVF2MVRQVnFOU0plN1JERmFWVzh4TnFidjJFcEphQVNEdDZjdWUzeW1manFRMEpMM2dZWEo3Um9ISUJUOUlEUlluY19ITVdUY1V5MW9tc3UwMmdidDFjSlp4YlMzV0lxNzYyOXZ3?oc=5",
      "published": "2026-12-13T21:18+00:00"
+    }
+   ],
+   "DDOG": [
+    {
+     "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/",
+     "published": "2026-12-14T22:14+00:00"
     },
     {
-     "title": "GEMI261218P00001000 Interactive Stock Chart | GEMI Dec 2026 1.000 put Stock",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yN3ZKZ25GOFJoaVdMMnptVnFoLXdBNUdjTUQ0VURDYkowRWN2RUFuOEZZRXhiWVlQSVhFYnZ3Q2pGNzBRNUJNVFJaMXdGaHVTQ2tVV2E2VXRJbGF6WlhOQw?oc=5",
-     "published": "2026-12-13T16:44+00:00"
+     "title": "Snowflake (SNOW) Is One of AI’s Clearest Software Winners",
+     "source": "TipRanks",
+     "link": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-one-ai-clearest-211900319.html",
+     "published": "2026-12-14T21:19+00:00"
+    },
+    {
+     "title": "Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/datadog-soars-8-snowflake-up-5-as-software-stocks-rebound-without-company-news?ref=yahoofinance&tlnk=yf-261214-gvvgpmvw",
+     "published": "2026-12-14T18:24+00:00"
     }
    ],
    "ARQQ": [
@@ -242,167 +82,47 @@
      "published": "2026-12-13T05:35+00:00"
     }
    ],
-   "ASML": [
+   "SCCO": [
     {
-     "title": "Morgan Stanley Sees Asia’s Capital Spending Hitting “$16 Trillion by 2030.” Good News for TSMC and Caterpillar",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/asia-16-trillion-capex-boom-tsmc-caterpillar-stock?ref=yahoofinance&tlnk=yf-261214-w4rjh3wh",
-     "published": "2026-12-14T15:54+00:00"
+     "title": "Wells Fargo pokes holes in copper bull case, cuts ratings on major miners",
+     "source": "Investing.com",
+     "link": "https://finance.yahoo.com/markets/commodities/articles/wells-fargo-pokes-holes-copper-160209094.html",
+     "published": "2026-12-14T16:02+00:00"
     },
     {
-     "title": "The Dutch Are Mad at the U.S. for Policing Their China Chip Interests",
-     "source": "The Wall Street Journal",
-     "link": "https://www.wsj.com/tech/the-dutch-are-mad-at-the-u-s-for-policing-their-china-chip-interests-b420e4e3?siteid=yhoof2&yptr=yahoo",
-     "published": "2026-12-14T15:25+00:00"
-    },
-    {
-     "title": "EQT And 2 Top Growth Stocks To Watch",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/eqt-2-top-growth-stocks-131048314.html",
-     "published": "2026-12-14T13:10+00:00"
-    }
-   ],
-   "XOM": [
-    {
-     "title": "3 ETFs That Hold ExxonMobil In Very Different Ways",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-hold-exxonmobil-very-181251274.html",
-     "published": "2026-12-14T18:12+00:00"
-    },
-    {
-     "title": "What Just Happened To Chevron Stock On Friday?",
+     "title": "Can Southern Copper's CEO Defend 59% Margins?",
      "source": "Trefis",
-     "link": "https://www.trefis.com/stock/cvx/articles/634619/what-just-happened-to-chevron-stock-on-friday/2026-12-14",
-     "published": "2026-12-14T12:13+00:00"
-    },
-    {
-     "title": "Is ExxonMobil Stock's Dividend Safe After Oil's Drop?",
-     "source": "Trefis",
-     "link": "https://www.trefis.com/stock/xom/articles/634557/is-exxonmobil-stock-s-dividend-safe-after-oil-s-drop/2026-12-14",
-     "published": "2026-12-14T11:05+00:00"
+     "link": "https://www.trefis.com/stock/scco/articles/634543/can-southern-copper-s-ceo-defend-59-margins/2026-12-14",
+     "published": "2026-12-14T11:58+00:00"
     }
    ],
-   "DDOG": [
+   "CAVA": [
     {
-     "title": "Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News",
+     "title": "Chipotle Sinks 5% on Nonstick Grill Backlash: “Our Guests’ Trust Matters Most”",
      "source": "TIKR",
-     "link": "https://www.tikr.com/blog/datadog-soars-8-snowflake-up-5-as-software-stocks-rebound-without-company-news?ref=yahoofinance&tlnk=yf-261214-gvvgpmvw",
-     "published": "2026-12-14T18:24+00:00"
+     "link": "https://www.tikr.com/blog/chipotle-sinks-5-on-nonstick-grill-backlash-our-guests-trust-matters-most?ref=yahoofinance&tlnk=yf-261214-wm52f3p5",
+     "published": "2026-12-14T20:44+00:00"
     },
     {
-     "title": "Cloudflare Soars 7%, Datadog Up 10% as Software Rebounds From a Sell-Off “Divorced From Economics”",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/cloudflare-soars-7-datadog-up-10-as-software-rebounds-from-a-sell-off-divorced-from-economics?ref=yahoofinance&tlnk=yf-261214-673w543q",
-     "published": "2026-12-14T15:31+00:00"
+     "title": "Chipotle Sinks 5% on Nonstick Grill Backlash: “Our Guests’ Trust Matters Most”",
+     "source": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcm9mUXJuQjcxQ3lCc1BVQkJlUEtReFhjX3hYczZMelBnWHBLU0hIaW9xOW1VYjBDYUVLLTVDM0ZpT1ZRTC04SzVkM3ZTa3FzTURRbC02S2dMR2hJV1NtT0hHN2N6dEw1SVJaZVkwaW1mcHJNQlVNRzg5R3IyWDJqalYwRE5GNS15Mmw1OS1pck9jaElmOTVMTUlsRmhiNGJyeml4NHpBeHFOQWJ4NFBRVDZlVjJiNDlqMTdYaFpkUmlfeFp3SUJwbXdhdnBtUVNZc0Z5WldUaktsT3FITEhSOFlyYTY?oc=5",
+     "published": "2026-12-14T21:17+00:00"
     },
     {
-     "title": "What Just Happened To NOW Stock?",
-     "source": "Trefis",
-     "link": "https://www.trefis.com/stock/now/articles/634666/what-just-happened-to-now-stock/2026-12-14",
-     "published": "2026-12-14T14:09+00:00"
-    }
-   ],
-   "CNQ": [
-    {
-     "title": "Baker Hughes Advances Portfolio Shift With $3.5 Billion Sale to Expro",
-     "source": "Zacks",
-     "link": "https://finance.yahoo.com/energy/articles/baker-hughes-advances-portfolio-shift-164000497.html",
-     "published": "2026-12-14T16:40+00:00"
-    },
-    {
-     "title": "Petrobras' P-80 Sets the Stage for Sustained Pre-Salt Oil Growth",
-     "source": "Zacks",
-     "link": "https://finance.yahoo.com/energy/articles/petrobras-p-80-sets-stage-150200433.html",
-     "published": "2026-12-14T15:02+00:00"
-    },
-    {
-     "title": "SLB & Petrobras Bring Electric Well Control to Brazil's Buzios Field",
-     "source": "Zacks",
-     "link": "https://finance.yahoo.com/energy/articles/slb-petrobras-bring-electric-well-111100391.html",
-     "published": "2026-12-14T11:11+00:00"
-    }
-   ],
-   "COP": [
-    {
-     "title": "Should You Pick Occidental Petroleum Stock Over Its Rivals?",
-     "source": "Trefis",
-     "link": "https://www.trefis.com/stock/oxy/articles/634462/should-you-pick-occidental-petroleum-stock-over-its-rivals/2026-12-14",
-     "published": "2026-12-14T15:41+00:00"
-    },
-    {
-     "title": "XOM, CVX, COP Stocks Recover Overnight After Crude’s Sharp Weekly Drop: This Analyst Trims Targets But Keeps Buy Ratings",
-     "source": "Stocktwits",
-     "link": "https://stocktwits.com/news-articles/markets/equity/xom-cvx-cop-stocks-recover-overnight-after-crude-s-sharp-weekly-drop-this-analyst-trims-targets-but-keeps-buy-ratings/cN5vgwjR9CR",
-     "published": "2026-12-14T01:46+00:00"
-    },
-    {
-     "title": "“Today’s Price Has Very Little to Do With Our Capital Plans”, Says Chevron’s CEO. Oil Just Hit Its Lowest Since August",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/todays-price-has-very-little-to-do-with-our-capital-plans-says-chevrons-ceo-oil-just-hit-its-lowest-since-august?ref=yahoofinance&tlnk=yf-261212-fhvv3jw9",
-     "published": "2026-12-12T03:33+00:00"
-    }
-   ],
-   "VDE": [
-    {
-     "title": "3 Funds With Oil And Gas Exposure As Saudi Attack Reports Lift Crude",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/energy/articles/3-funds-oil-gas-exposure-150950513.html",
-     "published": "2026-12-14T15:09+00:00"
-    },
-    {
-     "title": "Bayer (BAYN.DE) Stock Surges Nearly 5% as Vanderbilt Health Alliance Targets Clinical Innovation",
-     "source": "Blockonomi",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHBlY29FaUl0Yk95M051NFl0dWU0Wmx1dHMxTnNWX1lIalBjZWRDRi1Qc0hQUkwwcDM2Z1FXbWtscjljOWVHVktqWEJGNlB5RVpWb0FnRmNqaXNMVzhYUU04Z2N5dkh3a2JzTmN3WEhqN3JBSFNPQ1B1dHRvR2pSNnZVZndaVDFaNkVac2ZPMV96TWlLcGFodjU0NDZEenV6MFYtbE85T1RpOXVVcGpRWFhnNndhUS0z?oc=5",
-     "published": "2026-12-14T18:07+00:00"
-    },
-    {
-     "title": "Wall Street wobbles as bank stocks fall and tech stocks swing",
-     "source": "BNN Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMUgtT0ZPYXhRZ09yUHFicWh6UlFsTG04MG8zd3JacU9CVE9laEc4a3lid2x5VUFlMGpiQkF4QzJVdHVOWEI0VV9oX3A4dktpSWJlb09HTm9XZUZXZ1lJZEw2VHVVOUVWNERWY1dSMzNMMTlhOFZtZmJDWW5qUm9MMHNNM0VTcEFJSDJEcUlFSmRkNEFhZjBKaXh4Tk11cUtaSlhEV0dJTXk0dVNpVXU3cnV3?oc=5",
-     "published": "2026-12-14T17:39+00:00"
-    }
-   ],
-   "TTE": [
-    {
-     "title": "TotalEnergies to sell 65% stake in Congo’s Yanga-Sendji offshore fields to Perenco",
-     "source": "IntelliNews",
-     "link": "http://www.intellinews.com/totalenergies-to-sell-65-stake-in-congos-yanga-sendji-offshore-fields-to-perenco/",
-     "published": "2026-12-14T18:36+00:00"
-    },
-    {
-     "title": "TotalEnergies or EOG Resources: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/totalenergies-or-eog-resources-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261214-qg78h2c6",
-     "published": "2026-12-14T18:06+00:00"
-    },
-    {
-     "title": "TotalEnergies (ENXTPA:TTE) Lifts Casa Dos Ventos Stake To 49% And Exits Congo Field",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/energy/articles/totalenergies-enxtpa-tte-lifts-casa-140758406.html",
-     "published": "2026-12-14T14:07+00:00"
-    }
-   ],
-   "E": [
-    {
-     "title": "European Equities Traded in the US as American Depositary Receipts Marginally Higher in Monday Trading",
-     "source": "MT Newswires",
-     "link": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-160752996.html",
-     "published": "2026-12-14T16:07+00:00"
-    },
-    {
-     "title": "Ithaca Energy Taps Eni Veteran Antonio Baldassarre as New CEO",
-     "source": "Oilprice.com",
-     "link": "https://finance.yahoo.com/energy/articles/ithaca-energy-taps-eni-veteran-084000851.html",
-     "published": "2026-12-14T08:40+00:00"
-    },
-    {
-     "title": "Eni (BIT:ENI) Could Be 13% Undervalued Following EU Backing For CCS Projects",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/energy/articles/eni-bit-eni-could-13-191811821.html",
-     "published": "2026-12-12T19:18+00:00"
+     "title": "How Will Noodles Address Potential Conflicts of Interest If Its...",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPekdpNXdaWnB3aUkxZ29LYmo0WEp2elk5a21oRm5yRUZ5MnVhQy1EOU5jTEtPRUdSNXpyTkV4cXBKaU9Zc0czNEhmRHNPdUZ5UWtiZXBOd3doZk14bm1ENFYzSzlabkNhb0FRZ0JTWjNlMTFVMll6OWo3eXNKX2VxNW5ZbG0tLWJOMVlSU2t1cmsxdXZ2ajhpQzdzLXo4cDBwTnFlQW9ZV09pdw?oc=5",
+     "published": "2026-12-14T19:38+00:00"
     }
    ],
    "KLAC": [
+    {
+     "title": "Citi’s top semiconductor stock picks for 2027",
+     "source": "Investing.com",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/citi-top-semiconductor-stock-picks-195838169.html",
+     "published": "2026-12-14T19:58+00:00"
+    },
     {
      "title": "KLA Sees Chip Equipment Spending Topping $200 Billion in 2027, but Supply Constraints Loom",
      "source": "MarketBeat",
@@ -414,12 +134,146 @@
      "source": "MarketBeat",
      "link": "https://www.marketbeat.com/instant-alerts/event-kla-sees-chip-equipment-market-topping-200-billion-in-2027-expects-to-outgrow-it-2026-12-13/?utm_source=yahoofinance&utm_medium=yahoofinance",
      "published": "2026-12-13T06:12+00:00"
+    }
+   ],
+   "CEG": [
+    {
+     "title": "How Will CEG's Capital Allocation Strategy Support Long-Term Growth?",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/cegs-capital-allocation-strategy-support-163800559.html",
+     "published": "2026-12-14T16:38+00:00"
     },
     {
-     "title": "3 AI Chip Stocks Retail Investors May Watch as Funding Risks Hit Infrastructure",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-retail-141041730.html",
-     "published": "2026-12-12T14:10+00:00"
+     "title": "Constellation Energy vs. NextEra Energy: Which Stock Has the Stronger Investment Case?",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/14/constellation-energy-vs-nextera-energy-which-stock-is-a-better-buy-for-2027/",
+     "published": "2026-12-14T13:34+00:00"
+    },
+    {
+     "title": "Is Constellation Energy Riskier Than It Looks?",
+     "source": "Trefis",
+     "link": "https://www.trefis.com/stock/ceg/articles/634474/is-constellation-energy-riskier-than-it-looks/2026-12-14",
+     "published": "2026-12-14T11:30+00:00"
+    }
+   ],
+   "AFL": [
+    {
+     "title": "Has Acadian Asset Management Inc. (AAMI) Outpaced Other Finance Stocks This Year?",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/acadian-asset-management-inc-aami-134004163.html",
+     "published": "2026-12-11T13:40+00:00"
+    },
+    {
+     "title": "Corteva's Preferred Stock Shares Cross 8.5% Yield Mark",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeXc4eEdWdUhWbEYwZGMwSXdCREljVjJ0Zno1aTM5d1VEWDY0Nnp6bkYtZWVFaHdpek15cjBaYXRadEkxX0pfQzFlTkZUdktSQkxzSklUQkx0b3FJNjNCbFk2a2JwamZhcDIxRm9UVE1KWHJva3pEWjYxTXd0Wl9iTG9wV2lqWUNWWnpJ?oc=5",
+     "published": "2026-12-14T20:09+00:00"
+    },
+    {
+     "title": "CMS Energy's Preferred Stock, Series C Yield Pushes Past 7%",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHdJbUs2V3FfODk5N1ZoWFA2WGV1TGV1YTdYUW93STM0MzNrTk5YUFBTbXJqRF95QkZaVF9oanZHdHlIZ3I3bXdTNERsZW1SVm1rSmlYZjhvdXV3UE5FTl94RjQ5Z21xeWtJTnlIX1FXNGt4WkczaTBuUUV0TDl3dzFSWkhRcm1WOGRKbWNoN1FyUQ?oc=5",
+     "published": "2026-12-14T20:09+00:00"
+    }
+   ],
+   "META": [
+    {
+     "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html",
+     "published": "2026-12-14T19:31+00:00"
+    },
+    {
+     "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html",
+     "published": "2026-12-14T15:14+00:00"
+    },
+    {
+     "title": "Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html",
+     "published": "2026-12-14T14:30+00:00"
+    }
+   ],
+   "NFLX": [
+    {
+     "title": "Why Netflix Stock Got Rocked Today",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/14/why-netflix-stock-got-rocked-today/",
+     "published": "2026-12-14T22:44+00:00"
+    },
+    {
+     "title": "Stock Market Today, Dec. 14: Netflix Falls on Analyst Price Target Cut and Heavy Sports Rights Spending",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-netflix-falls-on-analyst-price-target-cut-and-heavy-sports-rights-spending/",
+     "published": "2026-12-14T22:15+00:00"
+    },
+    {
+     "title": "Netflix set for biggest live sports push with World Cup rights deal",
+     "source": "Proactive",
+     "link": "https://www.proactiveinvestors.com/companies/news/1103513/netflix-set-for-biggest-live-sports-push-with-world-cup-rights-deal-1103513.html",
+     "published": "2026-12-14T18:30+00:00"
+    }
+   ],
+   "BTC": [
+    {
+     "title": "Bitcoin Price Rises 2.5% to End 9-Week Losing Streak",
+     "source": "Bitcoin News",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTRuOG1fZUw3cFgtUEw3b3RlOU1taThnWTlGcnVoMDdQcWN3T19LTktuc1NOeUtkbDMyZVNMR2gzdkI4NDVLUEc5Y19NMVhtYnJpa25qQkxVRzFBQkUtay1xLUk3cDFUSnRrYXVVMFFmUUVWVU5tY0tLSDhaWkFFM0xaU1lYWWYwUko0NzRWTFFIbDlkbWxR?oc=5",
+     "published": "2026-12-14T22:44+00:00"
+    },
+    {
+     "title": "Bitcoin Price Drops Below Rainbow Chart Fire Sale Band as Tether CEO Backs Post-Quantum BTC Network Security Upgrade",
+     "source": "Crowdfund Insider",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcUtVbDhKZEl2a2syaVQ5b0RyNXR6dkFYWWt0Vl93TllVRjNvMi1QQUVCcHBoRTlWRDAzLThOVUxKNjJkdEJwWXRkS09IYmNILVl6blFvbFhaTGlnemMtbUJMbXJMZ3ZmTi1uS2puMzBobHpGUFN5UzRPR0VvdnVxTXVzYTR3UGNSTXN6d2VVZWhTTTVLOW9PanFiMjhZQ1lTOFM0enBuYnROaFFzay1OaGxfdVJSLUlDd0VUazdUYWpISmhrRzZ4aU9sQ0RwTFdyX19yRVViVmVPTGprLUtxcWxjMkdYUTFpMU81c2ZFdDAyRlBLaGdjOA?oc=5",
+     "published": "2026-12-14T22:13+00:00"
+    },
+    {
+     "title": "BTC price at 6 PM EST on Dec 14, 2026",
+     "source": "Robinhood",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVVJPN3oxUDFuVVUyaFV4ekxjVHljUC0yY2lvNjQ4clJBTUJNZ2hkUmpCTkdOekRJWGExYkE3ejFsV0hnSG5DUGtnUEdIbVowaEFsWDVFUF9fc0dHdloxNFBPM1plQzNSdGZ1aVhqdEZJdzB5RW9ac0l0enM0azdDOGliWTg3dHlaMnI2RU5DSk43Z2MyaDhkT1A4d0hJcm9HNTJuRDVqRlNMUi1QOVNN?oc=5",
+     "published": "2026-12-14T22:04+00:00"
+    }
+   ],
+   "ETH": [
+    {
+     "title": "Ethereum Drops 1.54% in One Minute on Binance",
+     "source": "bloomingbit",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbGhjYVktOXpVTHh5U1BKN3EyS1E5ZFVYOXJZM0JtTWpWMmxuRTZJdE1EX3NsbWxRM09EaHhQWDVEbDE4WlYzRGp4M0M5RXd6MzluLQ?oc=5",
+     "published": "2026-12-14T22:34+00:00"
+    },
+    {
+     "title": "Why Ethereum price could plunge another 15% as selling risks mount",
+     "source": "Cryptonews.net",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yYmN0T1lIcWpyM2ZCYmJGSHc4Z0wtbHRRZ0hJWC0xUHFSMGU4QlZLVjZKWXNkcEVGSjBoNE4wVmdRVnVvQ3Y5bDJhYVExdjRPMkxGRUlCZjQxQQ?oc=5",
+     "published": "2026-12-14T22:03+00:00"
+    },
+    {
+     "title": "1 BLACK to ETH - Blackcoin to Ethereum Live Exchange Rate",
+     "source": "Bleap",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ia1dDYl83TlZJQnBDZS1rNEZ1bENRY0JUanFscmNDQTZNS3V1bUd0ZEg4dF9sOGRMbFZudzBVYU9SMVBscGx5bFg2UUZaSDdlaHJJRTBzenlhdF9fWGt0Z3FXbFZrbXpOdEE?oc=5",
+     "published": "2026-12-14T21:38+00:00"
+    }
+   ],
+   "SOL": [
+    {
+     "title": "1 USOV to SOL - United States Oil Ventures to Solana Live Exchange Rate",
+     "source": "Bleap",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WSFUyd3VRRjFXT2JvRlB5TlJmNHBzRnhEY1M5UmcydUc5VUljYTBtQXJSN09HdXN1d25ZWjlSY2FVOHRzYkE0R1hWa19sYkpGYkwxdExSdTR6Z1lEN21LWFFfNVp0RkRYMElZYW9ZU20?oc=5",
+     "published": "2026-12-14T21:28+00:00"
+    },
+    {
+     "title": "1 FIGHT to SOL - FIGHT to Solana Live Exchange Rate",
+     "source": "Bleap",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPczVVQk5ybmhfanp6VzFtRXI3enA2UTZuMUV5Z0lmbVVqVHQ4S3BZNE9lQ1J0aDVYa1NkY29MblRpUklmV1VrUmVIZGVxdnJKVlFBOWsyY1pDVlVwSExxMmlDLTIyZ0xtaFFQVzlPMHo5QQ?oc=5",
+     "published": "2026-12-14T21:20+00:00"
+    },
+    {
+     "title": "Solana’s daily MACD histogram turns positive, but the downtrend still holds",
+     "source": "Cryptonews.net",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6TURmYmRmanExQTJlcVFyQXYxSkp6WnJEUDRhNTlETlF5cVVQdlJuSkhiOHRVOWNpaEVGNFQxUnd2YlVXNzRPM2RnbEFVWUw1al9hQ0tSOTZZU1E?oc=5",
+     "published": "2026-12-14T20:38+00:00"
     }
    ]
   }
@@ -446,46 +300,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "G20. Trump exclui membro da cimeira e quer Polónia no grupo",
+     "title": "Benfica x Braga. “O Braga entrou mal, mais uma vez”",
      "source": "Observador",
-     "link": "https://observador.pt/especiais/trump-exclui-membro-fundador-da-cimeira-do-g20-pela-primeira-vez-e-quer-a-polonia-no-grupo-mas-putin-opoe-se/",
-     "published": "2026-12-14T19:51+00:00",
-     "summary": "Pela primeira vez na História do G20, membro fundador do fórum económico não recebe convite para a cimeira. África do Sul repudia decisão. Polónia sonha juntar-se ao grupo, mas Putin e Lula discordam."
+     "link": "https://observador.pt/programas/relat-rio-de-jogo/benfica-x-braga-o-braga-entrou-mal-mais-uma-vez/",
+     "published": "2026-12-14T22:53+00:00",
+     "summary": "Para o bracarense João Miguel Fernandes, “ninguém se destacou, nem pela positiva nem pela negativa” na derrota por 3-2 na Luz. Franclim Carvalho “esteve bem, mas recuou muito” e perdeu por isso."
     },
     {
-     "title": "Retirada do mar aeronave que caiu na Galiza com três ocupantes",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/pais/retirada-do-mar-aeronave-que-caiu-na-galiza-com-tres-ocupantes_n1785465",
-     "published": "2026-12-14T19:43+00:00",
-     "summary": "Dois corpos já foram recuperados. Esforços concentram-se agora na recuperação do corpo da terceira vítima."
-    },
-    {
-     "title": "Governo brasileiro lamenta morte do cacique Raoni e promete seguir o seu legado",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/governo-brasileiro-lamenta-morte-do-cacique-raoni-e-promete-seguir-o-seu-legado_n1785457",
-     "published": "2026-12-14T19:35+00:00",
-     "summary": "O Governo brasileiro manifestou hoje \"profundo pesar\" pela morte do cacique Raoni Metuktire, aos 94 anos, e afirmou que o seu legado continuará a orientar as políticas públicas e a defesa dos territórios indígenas."
-    },
-    {
-     "title": "Proibição de manifestar na Praça do Município é \"excêntrica\"",
+     "title": "Putin justifica conflito com direito à autodeterminação",
      "source": "Observador",
-     "link": "https://observador.pt/2026/12/14/habitacao-justificacao-para-impedir-acampada-junto-a-relacao-de-lisboa-e-excentrica-diz-constitucionalista/",
-     "published": "2026-12-14T19:31+00:00",
-     "summary": "Pereira Coutinho, da Nova School of Law, diz que a proximidade do Tribunal da Relação não é razão plausível para vedar a Acampada de Lisboa e alerta para o risco de retrocesso nas liberdades."
+     "link": "https://observador.pt/programas/a-guerra-traduzida/putin-justifica-conflito-com-direito-a-autodeterminacao/",
+     "published": "2026-12-14T22:41+00:00",
+     "summary": "Na cimeira do G20, em Miami, o Presidente russo afirma que o direito de um país à autodeterminação está inscrito na lei internacional e no artigo 1 da carta das Nações Unidas."
     },
     {
-     "title": "Bruno Nunes mudou ou foi o Chega que virou socialista?",
+     "title": "Putin exige eleições na Ucrânia antes de acordo de paz",
      "source": "Observador",
-     "link": "https://observador.pt/programas/e-o-vencedor-e/bruno-nunes-mudou-ou-foi-o-chega-que-virou-socialista/",
-     "published": "2026-12-14T19:24+00:00",
-     "summary": "Justiça rápida no Chega com a saída de Bruno Nunes e uma \"NASA\" na Educação para contar quem fica sem aulas."
+     "link": "https://observador.pt/programas/a-guerra-traduzida/putin-exige-eleicoes-na-ucrania-antes-de-acordo-de-paz/",
+     "published": "2026-12-14T22:40+00:00",
+     "summary": "Na cimeira do G20, Vladimir Putin afirmou que um acordo de paz com a Ucrânia exige que as autoridades atuais e o Tribunal Constitucional confirmem previamente a legitimidade."
     },
     {
-     "title": "Morreu o Cacique Roani. O líder do povo Kayapó era uma referência da defesa da Amazónia",
+     "title": "Propaganda pró-Rússia tenta culpar apoio financeiro à Ucrânia por falta de casas na UE",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/14/mundo/noticia/propaganda-prorussia-tenta-culpar-apoio-financeiro-ucrania-falta-casas-ue-2198313",
+     "published": "2026-12-14T22:32+00:00",
+     "summary": "Contas no Telegram pró-Kremlin tentam capitalizar protestos na Europa e passar ideia falsa de que falta investimento em habitação porque se desviou dinheiro para apoiar Kiev e investir em rearmamento."
+    },
+    {
+     "title": "Mariana Vieira da Silva: “É importante que o Presidente não deixe que permaneça dúvida” no OE",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/14/politica/entrevista/mariana-vieira-silva-importante-presidente-nao-deixe-permaneca-duvida-oe-2198272",
+     "published": "2026-12-14T22:30+00:00",
+     "summary": "Ex-ministra e actual vice-presidente da bancada do PS defende que Seguro não deve deixar “que permaneça uma dúvida” sobre o que o Governo está ou não obrigado a fazer no orçamento."
+    },
+    {
+     "title": "Fernando Alexandre assinala reavaliação da necessidade de professores com nova reforma",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/morreu-o-cacique-roani-o-lider-do-povo-kayapo-era-uma-referencia-da-defesa-da-amazonia_n1785450",
-     "published": "2026-12-14T19:21+00:00",
-     "summary": "Raoni Metuktire, líder do povo Kayapó, é mundialmente conhecido em particular pela defesa da Amazónia."
+     "link": "https://www.rtp.pt/noticias/economia/fernando-alexandre-assinala-reavaliacao-da-necessidade-de-professores-com-nova-reforma_n1785487",
+     "published": "2026-12-14T22:27+00:00",
+     "summary": ""
     }
    ],
    "failed_feeds": []
@@ -493,25 +347,25 @@
   "housing": {
    "items": [
     {
-     "title": "Iniciado no Porto a 10 de outubro, um movimento pelo direito à habitação, marcado pela montagem de tendas, chegou a Lisboa e prolonga-se há mais de dois meses, inspirado em protestos europeus.",
-     "source": "Face…",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUnVHaktuamtTZm5qZS1QOEZidGhuSkw2eUVVNGo0bm84LWw3UFd3Vl9ldFk0MHFhU212VEkwQlpPVFRHb2VRRDEzRmVfSGJSN3pmcDExd3o3elQtRm1kMHQwRVpkRE9EV3E0dUkzYmt3UEw4OEZqRm51VjIxa1ZJb2N2eElQWUp0WVROcGM2WnNPTWh5aHZXbjNhTEN6SWRUS210STNCM1hiLWJYcEhBcVI3d0FGSm43WGxubkdVNWNDNEdUQjVnSHZOc3VoNFBoVW9rSzRkcWJnbXJET3c2WmdzcUR0OElDRVVFcWRvVjNoQQ?oc=5",
-     "published": "2026-12-14T19:45+00:00",
-     "summary": "Iniciado no Porto a 10 de outubro, um movimento pelo direito à habitação, marcado pela montagem de tendas, chegou a Lisboa e prolonga-se há mais de dois meses, inspirado em protestos europeus. Facebook"
+     "title": "Protestos pela habitação. \"Não devemos confundir a legitimidade de uma reivindicação com a legalidade dos meios utilizados para a alcançar\"",
+     "source": "TVI",
+     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQZHRiUEl6S1BNWHFTSExJNkdUUEh3R2Utd3k2OEJhcFNqTjYwTmV2VHE2aE9QVnRIMk8tMmpJU0owUlJQZUNQcHoyTFgtc1dZemtKVXA3cjU0OUx4VGFjbjU3OEE4VWlLWWlUZWJibmlHNmY0VmlGd0xpVkdqODNuSWdRWWpCOVppTXMxWnRmWnFERnpPSW5vVHZfOElTR1ZmR1VkTzVraDN4QTE2Tlo1QVpZQmNWS3UtUDJUamxyQlpFN0RNTFNRRHM3WDJFdkNJXzl2OHliVXRHek1MZEIwVUVRZWR2eEQ5cFNsVWhBVDVlbDFMTzg0akVlOWN1QzZpRmZOZkNlVHNHZmZoODJrTmN1V3dSSk1RTHZybFRJX3Q1Zw?oc=5",
+     "published": "2026-12-14T22:43+00:00",
+     "summary": "Protestos pela habitação. \"Não devemos confundir a legitimidade de uma reivindicação com a legalidade dos meios utilizados para a alcançar\" TVI"
     },
     {
-     "title": "PS/Açores defende reforço de habitação pública com rendas comportáveis",
-     "source": "Notícias ao Minuto",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaXhKS1l6MlozajVQWjZheXJCUllQN3dtUUNIT0NZUm1fbzR3am9YNTBUejRPb19zR191aGpueWE5ZGpHelFOUXJJMUV1UHRKS3kyc0l4ZGxhNmJDYndsbks2M3c0VjhVakpqczJfci1XVVRzM1JoLUtDOVFLRDNBN0s5WFRERy1oYllXeTFpM2RNZTZzeWZJT1M2cnJhT0xQMnM4LU5Tc0JMWF9rZlEzbTQ0VjdQaU1uTmRUUXd3?oc=5",
-     "published": "2026-12-14T19:43+00:00",
-     "summary": "PS/Açores defende reforço de habitação pública com rendas comportáveis Notícias ao Minuto"
+     "title": "Habitação: «Câmara de Lisboa está a dar gás a estes protestos»",
+     "source": "Now Canal",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY3JNc2JWRHV5WjYxWVRobE90ODNvY0EwSWk0OUswTDJrdlJLQklQb0R5em1Vc01LWXN1V1hxc0ZXMHltZDFNWjlFZFgtSU5HR2hUdDQwVkVlWVQxTF9UVjUyNExfRi14M0QyQWFIRWFjZEluNllvUFNycmVuaW9QLU56eFdPaEkzU0pLdWZ3ZVNGdGt3MzlmUl9BVUp4YzRsRGc?oc=5",
+     "published": "2026-12-14T20:52+00:00",
+     "summary": "Habitação: «Câmara de Lisboa está a dar gás a estes protestos» Now Canal"
     },
     {
-     "title": "Albuquerque acusa PS e JPP de “falta de vergonha política” na habitação",
-     "source": "dnoticias.pt",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZXVjbWNKS0V5M0dwYlpiWmh2QVVGV0N4eEdUTXJya3Z2QWV2YXhXZFlNWVpfcXV1NkpkWUlHTVZTY0Z1bWtWaU8xNEtCOGN3d09EcHhhTVZ4NkNwZGp4ZFVZSzd0RjZEcWF2VU5nZ19feEFsY0picVZicWJKUWtMUHJxOG9rSEJxRXJHdE5kaHZyN0RzZS1TZllNY3dDZ2ZMbEFxTEtSMV9Ia1hPRTZYOFl2SQ?oc=5",
-     "published": "2026-12-14T19:29+00:00",
-     "summary": "Albuquerque acusa PS e JPP de “falta de vergonha política” na habitação dnoticias.pt"
+     "title": "Venda de casas cai 10% e subida dos preços abranda no mercado da habitação",
+     "source": "Expresso",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONjZXTVZJUmlLSGo0MnVnbHMwcHdCQmhwVFVSS1lRal9XeXpYNzcwdUZEZmpqWWhvSElnb2F5ZTQweVR6aU1uMmNmOFJCN1BIRHgtTHpsLUVVbmFVbExYMUJRenNhSEEwTzlOWWhYcDFJWkRLay1oRVVwMHZ6ZElkZV9aTFFSeGhadGd2TVl6VG1qczBLVzVWVlI0bXBNa184aGhIUm5hTk9nSkYyalZ5MUJhb0xfTEhOZm00dWtoR2xRXzBVOUtULXJpSHpWR2diYk1GSzVPdElnNG8?oc=5",
+     "published": "2026-12-14T20:36+00:00",
+     "summary": "Venda de casas cai 10% e subida dos preços abranda no mercado da habitação Expresso"
     },
     {
      "title": "Portugal: Real Estate – Country Comparative Guides",
@@ -540,32 +394,39 @@
   "immigration_tax": {
    "items": [
     {
-     "title": "Jornal do Piemonte confronta discurso anti-imigração: “Sem imigrantes, fechamos as portas”",
-     "source": "Italianismo",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCcWEwdkFIQk1xTmtuYkdVbkFJRVF3WHV4TkV6SkVmdGdlci0waEthR3pRZ1hHTGpCVFE5eENFWVJtYTFTM2hNZldwMG5ySUZ0M1I0dHNHakUySkFOX3ZEbjVzenN4VkctYUFveXA1OVhySmtFSzBCelNB?oc=5",
-     "published": "2026-12-14T18:30+00:00",
-     "summary": "Jornal do Piemonte confronta discurso anti-imigração: “Sem imigrantes, fechamos as portas” Italianismo"
+     "title": "Plano Nacional de Imigração: «Não vale a pena continuar a demonizar os estrangeiros»",
+     "source": "Now Canal",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVlOejJ2VXhMTEZfSFA0THhXV3JXa3dUeDhPb25BcUM1NjJPcnEtNlFLWW9CeWduQmI5Tlc0ZlpIcW91aWpGLThhZi05Q3NzZlpPUlNLQy1JbUtiSTJXLVhJSUdCVmlZUENjY1QxQnBCVzZ2M0F0SWNDM2IxdkFSMDRFU2VlYjhPX0FFeHVDdk9lQkdFa1Rnc0duRGlaVFRXVG1adEtjblg3LVUwY09sOWFEVGZwWkQzVWFyaTlNQQ?oc=5",
+     "published": "2026-12-14T21:24+00:00",
+     "summary": "Plano Nacional de Imigração: «Não vale a pena continuar a demonizar os estrangeiros» Now Canal"
     },
     {
-     "title": "Faculdade de Ciências fecha acordo com AIMA para facilitar documentos a estudantes",
-     "source": "Portal BE News",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjV4ZEJGc0ktNFhXQlFSZEwxTGl5REVhRGVPSXN2WXp5bERyZ0RpNHkwRU1NalZObjZDdUlYZE1va2s0NmxLY0hCYXZ4QjhTZm82NV9EcEgzWFpFaUw0bG9pdDlXNkhVN2ZSdWZUX2FEYWZ5VnhhazZnUzNPaFEyVzJlSFR1dUJfbDFQSFQzLWM4dTFUQzVpNG1Zd2xwWEp0bHRVa2FCeHFNblBKbXc5dQ?oc=5",
-     "published": "2026-12-14T17:50+00:00",
-     "summary": "Faculdade de Ciências fecha acordo com AIMA para facilitar documentos a estudantes Portal BE News"
+     "title": "ICE veste Papai Noel de agente de imigração para pressionar imigrantes a deixar os EUA",
+     "source": "AcheiUSA",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSTQwWjhZYmpOS1hnaldvVHJLUHlSTGlQRzBTMUM5ekZXZ2p6dkNlVEV4S0toNG96dE5ZQnNjd3RNWmdYVHF2UTB2ejhDa2FhVmlsbmxjNGhkUG90VXBqQ2lSMGlpeG02LVJPdUJ6VHpHcFJ6Q1hCZnVOV3htcm5FRk9zSGVWYUtHeGZPQUNRV0p4aDUtOE0tenRGbDVOYjF1a0h2RmRUeUpJN3BIc2VudmVLZVBHY09kUGF4Y2VlUVB6TURvd2c?oc=5",
+     "published": "2026-12-14T20:33+00:00",
+     "summary": "ICE veste Papai Noel de agente de imigração para pressionar imigrantes a deixar os EUA AcheiUSA"
     },
     {
-     "title": "IL desafia Governo a igualar IRS dos Açores",
-     "source": "dnoticias.pt",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZzE1UHNOcnhJR3RKUmRNYTVlMzVYSkFPTkFRai1xTUE5MjladmNueUV6bzJ4ZHlZbnlJS2dYZGdnaUxobEJfbHBNQ2djVnZIVGo3Nk5UMmJHdWY0ZjVhWnhmcTdyRVEzOXBsSm9hc3U2NXh2dU5IWTJFdzNIeHQ0RTJsMmpWLXZ6WnltTU9lVzg?oc=5",
-     "published": "2026-12-14T16:38+00:00",
-     "summary": "IL desafia Governo a igualar IRS dos Açores dnoticias.pt"
+     "title": "Protesto na sede do COI exige afastamento da agência de imigração em Los Angeles 2028",
+     "source": "A Bola",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMlVCTFRlRGFwS0ZpdkhKZmtWd1M4VFc5Vmp1QjFkcGhwRV8xdGxya1ZpeUxUMlNEOEZFbnN6ZVhwUEZaYW94MUpFb282bklTRW4yN05LTG01bGJmazEzWDVPLWVMXzhhYlh0MmtlVGZ4bGV6LWZyU2gwWWhyMFlLR3B5NTMySlo0RXVxS0pmNkQydnA1UjZMZ1NQOWxPclJuYUZ2YS0yc3ZIcTNzcU1nOXBDekVPdlo5Z0F1d1EwU3hCbnNtMlNHV1VFeUc4SHll?oc=5",
+     "published": "2026-12-14T20:24+00:00",
+     "summary": "Protesto na sede do COI exige afastamento da agência de imigração em Los Angeles 2028 A Bola"
     },
     {
      "title": "Portugal PM delivers new message amid Bangladeshi repatriation drive",
      "source": "The Country Today",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcEtqbFdYSkVsRzRkXzVMczIwWGpVTjZ5bElmQmxBbEJtOTQ3RTJnTjBjZ2VxWHZMNGVEN3lFX3JnX3M0d0hXaGFpREZ0X0Nud1Q3WTJQMUxxY3poSjBsQW9KMkpucFhCNFJGR3VIY251ZU1JX29lUV9Rc2d1S1B5LXA5Ql80TXdCZHpfQ1R6bWQtcEp5UWZKY0NIek1qbEZNTWZ6dUM4ODdEQQ?oc=5",
-     "published": "2026-12-14T15:15+00:00",
+     "published": "2026-12-14T15:19+00:00",
      "summary": "Portugal PM delivers new message amid Bangladeshi repatriation drive The Country Today"
+    },
+    {
+     "title": "American schools in Portugal: fees, curriculum, admissions",
+     "source": "Expatica",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLTFUWDU3d3RudnFIaWxkdThLbFVoNHJaLUdSM3hGN3BXRXBlNms5OVNiVmdIbUtuMi04b2hIOFpYb3E3T1JKc0p3aUtlN2RRUER0Q2NBNEVzeGVuZnJlVGUzRXpPNFFfT1Bqb2hzcW54RDVkQmlmZmptN1hVc1B2c1BTUi1UNU9JX3lhRGQxclhPajR2akdoc0NB?oc=5",
+     "published": "2026-12-14T12:32+00:00",
+     "summary": "American schools in Portugal: fees, curriculum, admissions Expatica"
     },
     {
      "title": "Moving to France from the US: practical 2026 guide",
@@ -573,19 +434,19 @@
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTkZ6bkpUVGQ2Yy1iS3VoLWFidlE0LTFZZUY2b0tMVXAyOTBUSlBJMVgydE11NTZScmlZQWtTRDN2bm95aEtOSnFaMF9tRjNwaXRNSWJ1cmhsSFRkTDNXN1hhMEdmYU5nOERQcDNISWRqM0pHRDg2MGZtZjBzMkptU29JUlZSSWpfdXdn?oc=5",
      "published": "2026-12-14T12:22+00:00",
      "summary": "Moving to France from the US: practical 2026 guide Expatica"
-    },
-    {
-     "title": "Golden visa Portugal tax benefits for foreign residents in 2026",
-     "source": "Expatica",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbU1EU0JMdVZaRFRFejFVSFltSGxCTHNzWEhENTRTbFFYRlRNTWs0cXZuMmQtX3NFRVQwRmZXSmlnRmp3N045TEdFZmtGVEcyaUh0Mms5TERVMUQtZ19EbTh5WjkzWlcwSnI1UXhVRjZSeXgyVWl2blNLTmpST2tnckxoaVo0SllLOWxsbw?oc=5",
-     "published": "2026-12-14T05:26+00:00",
-     "summary": "Golden visa Portugal tax benefits for foreign residents in 2026 Expatica"
     }
    ],
    "failed_feeds": []
   },
   "ai": {
    "items": [
+    {
+     "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+     "source": "Hugging Face",
+     "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+     "published": "2026-12-14T21:49+00:00",
+     "summary": ""
+    },
     {
      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
      "source": "The Verge AI",
@@ -620,13 +481,6 @@
      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
      "published": "2026-12-14T17:00+00:00",
      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
-    },
-    {
-     "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-     "source": "Ars Technica AI",
-     "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-     "published": "2026-12-14T12:00+00:00",
-     "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
     }
    ],
    "failed_feeds": []
@@ -634,46 +488,46 @@
   "labs": {
    "items": [
     {
-     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/norad-tracks-santa-2026",
-     "published": "2026-12-14T20:00+00:00",
-     "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+     "title": "Artificial Analysis Optima adds custom benchmarking for OpenAI’s GPT-6.3 Astra",
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHRTFId2VBYmRDRTJKSzBiTk52azZDSkhQM2tCenRvZURyeVNlZTZFZG5xRGhBNWtzTHQ4Vmo4SW9ZbnpxZW5RaFdaNmlmcGFsc19qb0M0dDFodEFRWERWOHZ5NkxmUUZ4MjE3c1hRT20zb1B1Z2Mw?oc=5",
+     "published": "2026-12-14T22:50+00:00",
+     "summary": "Artificial Analysis Optima adds custom benchmarking for OpenAI’s GPT-6.3 Astra Crypto Briefing"
     },
     {
-     "title": "v0.40.23-rc0",
-     "source": "Ollama releases",
-     "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
-     "published": "2026-12-14T19:57+00:00",
-     "summary": "llama.cpp: version bump b13269 ( #20489 )"
+     "title": "OpenAI Launches Skydive to Let Users Direct ChatGPT by Voice in Real Time",
+     "source": "PYMNTS.com",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcVJCX0E1WGFkbEJzZ2pXbV9mSEJQN2ZLbHNHNmZfWmVlNWM5QnptSjV0aG1aa0ZsbEZrUjVpcDB2eFpnaGFqV1pybGNrUnZpbzhXUEpEYUpaRkMzNjBHNEVpdW1INm15WVlwYUhJamNrc2hvRTUxamN0MHdaQ0lkSk40TUh2UDdGVHZoMkNsRnBOcXFHRVhSTGJtdks4cXBqdmVFQmRaZTE0R3Ezdm5BTUJ0cmpncnNRd29GT2FPYw?oc=5",
+     "published": "2026-12-14T22:32+00:00",
+     "summary": "OpenAI Launches Skydive to Let Users Direct ChatGPT by Voice in Real Time PYMNTS.com"
     },
     {
-     "title": "v2.1.347",
-     "source": "Claude Code releases",
-     "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-     "published": "2026-12-14T19:55+00:00",
-     "summary": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Cla…"
+     "title": "OpenAI launches Skydive, ChatGPT now controls your Mac in real time",
+     "source": "Pasquale Pillitteri",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFRyRjl1cmdnTUJlajlDYzg5dDRicVp6Sk8zbXNoZm56RXQybURDR1hWX1B4VHVnR0tzM3FzbjZwOXRxQ0lCRU5vTW5JLWxBdm1fVWxQV1J2V2tZWjZlem5OdTlwMmZlUE05OU00Yjg4TWllWTBPX18taHlndERVQ1hlUDdkMlZqSW9zaVZBNW9tS00?oc=5",
+     "published": "2026-12-14T22:32+00:00",
+     "summary": "OpenAI launches Skydive, ChatGPT now controls your Mac in real time Pasquale Pillitteri"
     },
     {
-     "title": "OpenAI’s Skydive lets ChatGPT run your Mac by voice at human speed",
-     "source": "The Next Web",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2LXlyQ01Pd1h6d3UxQ0ZnaWtrWncwRVlGc0NJN19fa1EzSkZlaGJ4dWNnbWh2T1hkS0xOeF92Q0s2dEk4eHV3UHZCVXdyRjlCR1NkRjIyLV9FekJSTS1BSVJVVVVFMEZ0N05nbTJkcXhYYkNGQ3d4VkU1a2NBZw?oc=5",
-     "published": "2026-12-14T19:51+00:00",
-     "summary": "OpenAI’s Skydive lets ChatGPT run your Mac by voice at human speed The Next Web"
+     "title": "Wall Street banks bullish on Anthropic",
+     "source": "Semafor",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHFCeUtjV3dhTnZRLTNrbW44UEprd1ZlMHdJZkNiSm96dUc4RUF2dVpJQXJUWTh3OFRURi13U3JKZlZ3LUFQbl9icUpLUVNhRk9XeWhKNG1LY253VmNIby1IQzRhaUpRM290SXdGUndsTGRqeEp1UWhFSEkxeTM0MER5cnZwaVNx?oc=5",
+     "published": "2026-12-14T22:27+00:00",
+     "summary": "Wall Street banks bullish on Anthropic Semafor"
     },
     {
-     "title": "ChatGPT can now control PCs independently at the speed of thought",
-     "source": "Interesting Engineering",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaS1jSFN6RVBQQ2tYUFRvUHlNd256S2JmZ002d0xJeW5remNfWDZrSHNBRUpJdkRTQlEydDhsa05VXy0zNGhQZWZGU3VVcmNPMXB3YXpzSE5GV1cyWEdXRXBrYjdmT0FDRE1SdDBteDlMb3FyVWk4MjRfYWlIUnlVeGp2Qld0YmgzSjlrUnJ3?oc=5",
-     "published": "2026-12-14T19:51+00:00",
-     "summary": "ChatGPT can now control PCs independently at the speed of thought Interesting Engineering"
+     "title": "Trump Accounts Get Boost from Anthropic Co-Founder—How It Impacts Kids",
+     "source": "Newsweek",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWUNSbGlqVVgzWk1HcThsZjl0eUZHeWRjbXRBNUFUVG5ZV0s3N1A2ckV0TlVZb2NRYVBsQ2lHd1ZNUC1raU5EQzZRZUhlMFA1b3JqTUduUnZFUDFjQnZxQ3lfWVNZZ1lSRlJ3UTFJaGd5UHhMMzkwZHdxWmZhbFhsamFrSHpxQ1NNaFQxdnRIdE5taklZdWt0SnVNSV9jNVRRbDNOSzVoUEtlTkNYelM0czNiVWx1V1Jvb2pWSUp2Nmt4NzdLbXVaaGkxTUdkS0NPRDQybXVrVDZoQUs1UUlV?oc=5",
+     "published": "2026-12-14T22:24+00:00",
+     "summary": "Trump Accounts Get Boost from Anthropic Co-Founder—How It Impacts Kids Newsweek"
     },
     {
-     "title": "OpenAI launches Skydive AI computer control for macOS ChatGPT users",
-     "source": "StreetInsider",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1NhMEJXZTZaUC1YeHV6VllCTThUb3ktUUJnMmFXYkt3X2JsWkF0a0VFMVhmelNmZFctRXlPR3Q1WVFSSkQyc18wNUo4YzVOS253SkJQT3lDbFlvcGxCUG9tMGRseENwZG9nTUFLdGJHWEZUZXdBLTVTV2t1a1ZmNkQwbVNWRGNMQ1p1QzQ0WVU2b0hVemgwQVNDQkZfTnBzSm9uSjh1T0s2ZUJ4M3UyNnZuV0pELW1GQ29sdG42OHVmc0p4?oc=5",
-     "published": "2026-12-14T19:50+00:00",
-     "summary": "OpenAI launches Skydive AI computer control for macOS ChatGPT users StreetInsider"
+     "title": "Anthropic’s Claude can now build custom home screen widgets from text prompts",
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jYXdKTkJpMVFFTW1XcmJVT3pwWDhlX0FOTW5IYmg0Y2IyczlGQmdfYzVkYkc0MFdweGhJR09CWFVfUUFNRkR5aXRBTE0zY3p0Y29QeDIwVklOMnRYbXdMMWlsWlh0eER1OTVhRUVQcVJxTzJnZWVUSzdvQQ?oc=5",
+     "published": "2026-12-14T22:18+00:00",
+     "summary": "Anthropic’s Claude can now build custom home screen widgets from text prompts Crypto Briefing"
     }
    ],
    "failed_feeds": []
