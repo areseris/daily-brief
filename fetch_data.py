@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import sys
+import time
 import traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -99,29 +100,69 @@ def completed_closes(closes):
     return closes
 
 
-def last_two_closes(symbols: list[str]) -> dict[str, dict]:
-    """Close-to-close change for the most recent completed daily bar."""
+def expected_session(now: datetime | None = None) -> str:
+    """Most recent US weekday session whose close (plus 15 min) has passed, in New York.
+    Ignores exchange holidays, so on a holiday it expects one session too many."""
+    now = (now or datetime.now(timezone.utc)).astimezone(NEW_YORK)
+    day = now.date()
+    if now.hour * 60 + now.minute < 16 * 60 + 15:
+        day -= timedelta(days=1)
+    while day.weekday() >= 5:
+        day -= timedelta(days=1)
+    return day.isoformat()
+
+
+def _close_row(closes) -> dict:
+    closes = completed_closes(closes.dropna())
+    if len(closes) < 2:
+        return {"error": "not enough data"}
+    prev, last = float(closes.iloc[-2]), float(closes.iloc[-1])
+    return {
+        "close": round(last, 4),
+        "prev_close": round(prev, 4),
+        "change_pct": pct(last, prev),
+        "session_date": closes.index[-1].date().isoformat(),
+        "prev_session_date": closes.index[-2].date().isoformat(),
+    }
+
+
+def _single_history(sym: str) -> dict:
+    try:
+        return _close_row(yf.Ticker(sym).history(period="10d", interval="1d", auto_adjust=False)["Close"])
+    except Exception as exc:  # noqa: BLE001
+        return {"error": f"{type(exc).__name__}: {exc}"}
+
+
+def last_two_closes(symbols: list[str], want: str | None = None, retries: int = 2) -> dict[str, dict]:
+    """Close-to-close change for the most recent completed daily bar.
+
+    Yahoo's bulk download sometimes leaves the newest bar off some or all symbols
+    (on 16 Dec 2026 every index came back a session behind). Symbols that fail or
+    end before `want` are fetched again one at a time, keeping the newer answer."""
+    want = want or expected_session()
     frame = yf.download(
         symbols, period="10d", interval="1d", auto_adjust=False,
-        group_by="ticker", progress=False, threads=True,
+        group_by="ticker", progress=False, threads=False,
     )
     out: dict[str, dict] = {}
     for sym in symbols:
         try:
-            closes = completed_closes(frame[sym]["Close"].dropna() if len(symbols) > 1 else frame["Close"].dropna())
-            if len(closes) < 2:
-                out[sym] = {"error": "not enough data"}
-                continue
-            prev, last = float(closes.iloc[-2]), float(closes.iloc[-1])
-            out[sym] = {
-                "close": round(last, 4),
-                "prev_close": round(prev, 4),
-                "change_pct": pct(last, prev),
-                "session_date": closes.index[-1].date().isoformat(),
-                "prev_session_date": closes.index[-2].date().isoformat(),
-            }
+            out[sym] = _close_row(frame[sym]["Close"] if len(symbols) > 1 else frame["Close"])
         except Exception as exc:  # noqa: BLE001
             out[sym] = {"error": f"{type(exc).__name__}: {exc}"}
+
+    def behind(row: dict) -> bool:
+        return "error" in row or row["session_date"] < want
+
+    for attempt in range(retries):
+        lagging = [s for s in symbols if behind(out[s])]
+        if not lagging:
+            break
+        time.sleep(2 * (attempt + 1))
+        for sym in lagging:
+            row = _single_history(sym)
+            if "error" not in row and ("error" in out[sym] or row["session_date"] > out[sym]["session_date"]):
+                out[sym] = row
     return out
 
 
@@ -141,8 +182,10 @@ def latest_quote(symbol: str, digits: int = 2) -> dict:
 
 
 def fetch_markets() -> dict:
-    closes = last_two_closes(list(INDICES.values()))
+    want = expected_session()
+    closes = last_two_closes(list(INDICES.values()), want)
     indices = {name: closes[sym] | {"symbol": sym} for name, sym in INDICES.items()}
+    sessions = [d["session_date"] for d in indices.values() if "error" not in d]
 
     def quotes(table: dict, digits: int) -> dict:
         out = {}
@@ -153,12 +196,17 @@ def fetch_markets() -> dict:
                 out[name] = {"symbol": sym, "error": f"{type(exc).__name__}: {exc}"}
         return out
 
-    return {"indices": indices, "futures": quotes(FUTURES, 2), "fx": quotes(FX, 4)}
+    return {
+        "indices": indices, "futures": quotes(FUTURES, 2), "fx": quotes(FX, 4),
+        "expected_session": want,
+        "stale": not sessions or max(sessions) < want,
+    }
 
 
 def fetch_watchlist() -> dict:
     symbols = [yahoo_symbol(t) for t in WATCHLIST]
-    closes = last_two_closes(symbols)
+    want = expected_session()
+    closes = last_two_closes(symbols, want)
     rows, failed = [], []
     for ticker, sym in zip(WATCHLIST, symbols):
         row = closes.get(sym, {"error": "missing"})
@@ -175,6 +223,8 @@ def fetch_watchlist() -> dict:
     return {
         "threshold_pct": MOVE_THRESHOLD,
         "session_date": latest,
+        "expected_session": want,
+        "session_stale": latest is None or latest < want,
         "stale": stale,
         "movers": movers,
         "all": rows,
@@ -328,6 +378,12 @@ def build_brief(payload: dict, now_utc: datetime) -> dict:
     earnings = run("earnings", lambda: {"next_7_days": upcoming_earnings(WATCHLIST, yahoo_symbol)})
 
     failed = [k for k in ("markets", "watchlist", "crypto", "weather", "ipma_warnings") if "error" in payload[k]]
+    # A block that came back a session behind is as good as failed for the brief:
+    # listing it sends the brief to its web-search fallback instead of printing old closes.
+    if "markets" not in failed and payload["markets"].get("stale"):
+        failed.append("markets")
+    if "watchlist" not in failed and payload["watchlist"].get("session_stale"):
+        failed.append("watchlist")
     return {
         "brief_date": payload["brief_date"],
         "weekday": now_lisbon.strftime("%A"),
@@ -338,7 +394,7 @@ def build_brief(payload: dict, now_utc: datetime) -> dict:
         "html": {
             "markets": "" if "markets" in failed else markets_html(payload["markets"]),
             "weather": "" if "weather" in failed else weather_html(payload["weather"], payload["ipma_warnings"] if "ipma_warnings" not in failed else {"error": "x"}),
-            "movers": movers_html(stock_movers, crypto_movers, mover_headlines),
+            "movers": movers_html([] if "watchlist" in failed else stock_movers, crypto_movers, mover_headlines),
         },
         "watchlist": {
             "session_date": None if "watchlist" in failed else wl["session_date"],
