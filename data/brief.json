@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-16",
  "weekday": "Wednesday",
- "generated_at_lisbon": "2026-12-16T06:22:56+00:00",
+ "generated_at_lisbon": "2026-12-16T12:23:41+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,216 +13,15 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">6,984.58</td><td class=\"n\"><span class=\"down\">-1.15%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">23,308.75</td><td class=\"n\"><span class=\"down\">-1.18%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">48,499.55</td><td class=\"n\"><span class=\"down\">-1.01%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">6,996.75</td><td class=\"n\"><span class=\"up\">+1.42%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">26,278.75</td><td class=\"n\"><span class=\"up\">+2.06%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">48,223.00</td><td class=\"n\"><span class=\"up\">+0.98%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0743</td><td class=\"n\"><span class=\"muted\">+0.00%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-14 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Light showers, 11–16°C, rain 100% (13.1 mm), wind 20 km/h S (gusts 36). Sun 07:49–17:15.</div><div class=\"mv\"><b>Tomorrow</b>: Rain, 9–14°C, rain 75% (4.4 mm), wind 17 km/h SW (gusts 30). Sun 07:49–17:15.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-18T12:00:00 to 2026-12-19T00:00:00) Ondas de noroeste com 4 a 5 metros.</div>",
-  "movers": "<div class=\"mv\"><b>GEMI</b> <span class=\"down\">-10.48%</span> $1.11 — <!--CAUSE:GEMI--> <a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE84RVpwdWpXbjk3TzBNczFsMFFDWXgzVVVQRWNITFpQLTI1OHV2WFZZQklUSGVGdk94b3NfUjJTdHE1Z3RWX3R2emgwYXFhWF9CTU9WMEU0Rm0?oc=5\">www.tokenpost.com</a></div><div class=\"mv\"><b>DDOG</b> <span class=\"up\">+6.44%</span> $176.00 — <!--CAUSE:DDOG--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-gets-unexpected-ally-052057777.html\">Insider Monkey</a></div><div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-5.67%</span> $15.31 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOYkIycnJUNllYNmJ2bHlfV2plUHctT1N3bUYtbFdXdWpDSGd0c2NxLXQtRU5tdWFxazhhVThHcDQwOUd6QmNpS3ItTXVtUjJvT1d2U1ludk94QkhCa3kxUEhhZHhfN3l0Wk16X0tBb3NpQjVRdGlTUGdLVldKSkpYajJXUWw2VjZxd3JqZk1UREJYSTNJcThCZ010X0JsM1lpUU1vZUhsTFZWOXp0Yk1QczJsTDNFZER4S1MybXpUMA?oc=5\">Stock Traders Daily</a></div><div class=\"mv\"><b>SCCO</b> <span class=\"down\">-5.19%</span> $136.29 — <!--CAUSE:SCCO--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/southern-copper-scco-declines-more-215005536.html\">Zacks</a></div><div class=\"mv\"><b>CAVA</b> <span class=\"down\">-4.97%</span> $58.18 — <!--CAUSE:CAVA--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/cava-group-cava-expands-refreshes-031233263.html\">Simply Wall St.</a></div><div class=\"mv\"><b>KLAC</b> <span class=\"down\">-4.79%</span> $135.30 — <!--CAUSE:KLAC--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/kla-stock-rises-16-why-173300534.html\">Zacks</a></div><div class=\"mv\"><b>CEG</b> <span class=\"up\">+4.32%</span> $235.70 — <!--CAUSE:CEG--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/constellation-energy-ceg-stock-may-220937728.html\">Simply Wall St.</a></div><div class=\"mv\"><b>AFL</b> <span class=\"down\">-4.14%</span> $112.19 — <!--CAUSE:AFL--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/company-news-dec-15-2026-133400011.html\">Zacks</a></div><div class=\"mv\"><b>META</b> <span class=\"down\">-4.10%</span> $659.14 — <!--CAUSE:META--> <a href=\"https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html\">Yahoo Finance</a></div><div class=\"mv\"><b>NFLX</b> <span class=\"down\">-4.01%</span> $59.41 — <!--CAUSE:NFLX--> <a href=\"https://www.thestreet.com/investing/netflix-live-sports-bet-subscribers-pay\">TheStreet</a></div>"
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">6,984.58</td><td class=\"n\"><span class=\"down\">-1.15%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">23,308.75</td><td class=\"n\"><span class=\"down\">-1.18%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">48,499.55</td><td class=\"n\"><span class=\"down\">-1.01%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">6,999.75</td><td class=\"n\"><span class=\"up\">+1.46%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">26,312.50</td><td class=\"n\"><span class=\"up\">+2.19%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">48,183.00</td><td class=\"n\"><span class=\"up\">+0.89%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0700</td><td class=\"n\"><span class=\"down\">-0.40%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-14 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Light showers, 11–16°C, rain 100% (11.7 mm), wind 19 km/h S (gusts 33). Sun 07:49–17:15.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 9–14°C, rain 28% (0.1 mm), wind 14 km/h SW (gusts 25). Sun 07:49–17:15.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-18T12:00:00 to 2026-12-19T07:00:00) Ondas de noroeste com 4 a 5 metros.</div>",
+  "movers": ""
  },
  "watchlist": {
-  "session_date": "2026-12-14",
+  "session_date": "2026-12-15",
   "threshold_pct": 4.0,
-  "no_movers": false,
-  "mover_headlines": {
-   "GEMI": [
-    {
-     "title": "Gemini Shares Fall 97% Since IPO as Stock Hits $0.99 Low",
-     "source": "www.tokenpost.com",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84RVpwdWpXbjk3TzBNczFsMFFDWXgzVVVQRWNITFpQLTI1OHV2WFZZQklUSGVGdk94b3NfUjJTdHE1Z3RWX3R2emgwYXFhWF9CTU9WMEU0Rm0?oc=5",
-     "published": "2026-12-15T19:15+00:00"
-    },
-    {
-     "title": "Gemini trades below $1, down 97%",
-     "source": "Protos | Informed crypto news",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90QWlqd2dVQ09TXzFxYzlBWk41aXZOTGtuVnJwaUl0MlNOZkk3TlZiUmhOSkQzaDA0dF9ubV96RVprZUtvczlxUm9ZNnQzYVE5NW9Rd2U1aUFfeE8xc1E?oc=5",
-     "published": "2026-12-15T19:14+00:00"
-    },
-    {
-     "title": "Crypto Exchange With Shares Down 98% Weighs Bitcoin Sales: When Could It Sell?",
-     "source": "Koin Bülteni",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYjhGMDNsOXFoYVN4S1ZnZWM3S0ROb2tlV3k0T0gtdkxod0o2OW85RU91blhWOHRWdG1VQjNIUFlqWi01cnJRR2NGTnlBcC10QjlaMGlPZklncm5INUQtTEdoRkFwR0RJM2JCclVQQms2TnNCTUJVYXhvRUM0aTkwekRSNHVVS0VBUnJSSERwSDVhWjZMVVJMS0ZYYUFlVmFEU0ZjaGt6R0tyRXAyaGFDV0VJVXM?oc=5",
-     "published": "2026-12-15T17:32+00:00"
-    }
-   ],
-   "DDOG": [
-    {
-     "title": "Datadog (DDOG) Gets an Unexpected Ally. What Just Happened?",
-     "source": "Insider Monkey",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-gets-unexpected-ally-052057777.html",
-     "published": "2026-12-16T05:20+00:00"
-    },
-    {
-     "title": "Datadog Stocks Jump 5.95% as Software Rebound Extends Into a Second Day",
-     "source": "GuruFocus.com",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/datadog-stocks-jump-5-95-195045651.html",
-     "published": "2026-12-15T19:50+00:00"
-    },
-    {
-     "title": "Datadog vs. UiPath: Which Stock Is a Better Buy for 2027?",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/coverage/better-buy/2026/12/15/datadog-vs-uipath-which-stock-is-a-better-buy-for-2027/",
-     "published": "2026-12-15T16:35+00:00"
-    }
-   ],
-   "ARQQ": [
-    {
-     "title": "ARQQ Rejected at $17.57 Resistance, $10.84 Support Next",
-     "source": "Stock Traders Daily",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYkIycnJUNllYNmJ2bHlfV2plUHctT1N3bUYtbFdXdWpDSGd0c2NxLXQtRU5tdWFxazhhVThHcDQwOUd6QmNpS3ItTXVtUjJvT1d2U1ludk94QkhCa3kxUEhhZHhfN3l0Wk16X0tBb3NpQjVRdGlTUGdLVldKSkpYajJXUWw2VjZxd3JqZk1UREJYSTNJcThCZ010X0JsM1lpUU1vZUhsTFZWOXp0Yk1QczJsTDNFZER4S1MybXpUMA?oc=5",
-     "published": "2026-12-16T01:02+00:00"
-    },
-    {
-     "title": "Which of Huckleberry.ai (NASDAQ:HUCK), Arqit Quantum (NASDAQ:ARQQ) or FuelCell Energy (NASDAQ:FCEL) Is Most Exposed to Results Risk?",
-     "source": "Kalkine",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNGFtZUNteEduZjU2ZmZ1T1Z3alJBX0ZhZ3R1Wm1qZ29FbUZ2Zi0wSEFRZ2JLWUlyZUxGMHpUamdkYzhBNHlLUU9CSlU2ZlRrV3R1dTY2OV9zcGkxTFN6RmJRWG96NVFMVWZVdjZYVVR3cXRrdlZ2YmFMbS1JV3o4RE1FZE12UUxTRGM1ejFMdmwwWGxlS29sT2tpeWhqSEREZmdLdkRuSFc0LXFudmdUenVQcE96RGJxWS1XZ2RseHZmdm05NF9ScmZzXzNSUnB3MGZ2WnJ2RXJRbVF2Q1lhZ25iTDlVS2pWSkVldGdMTVY?oc=5",
-     "published": "2026-12-15T13:57+00:00"
-    },
-    {
-     "title": "Can Arqit Quantum (NASDAQ:ARQQ) Overcome a 5.67% Share Slide Before Its December 17 Results?",
-     "source": "Kalkine",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa0Y5Y1A4OWlDU3BqSzFNR2l3aDZtbWNzcEd5Rjd1MFdTcDdJRFd4UzU0aFlSSGQwRXFnb3JzcWlNVkdmSllFY2NjQnFDNUYwX1MyRElFV0liQWp3RFpya0FCOWVLNExpaGphallRY29fUWswTERpMkRKYzVvVDJma2x1dnVFekRfLWpUVmtfVUxwdVZPU0xFQWx6SE5NclprOXlnOXF3LXFHOHc2YXdYdnB2X0hKSF9YQVdXWDlrUmVrMHM?oc=5",
-     "published": "2026-12-15T13:56+00:00"
-    }
-   ],
-   "SCCO": [
-    {
-     "title": "Southern Copper (SCCO) Declines More Than Market: Some Information for Investors",
-     "source": "Zacks",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/southern-copper-scco-declines-more-215005536.html",
-     "published": "2026-12-15T21:50+00:00"
-    },
-    {
-     "title": "Can Freeport-McMoRan's Growth Projects Power Its Next Production Boom?",
-     "source": "Zacks",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmorans-growth-projects-power-131600078.html",
-     "published": "2026-12-15T13:16+00:00"
-    },
-    {
-     "title": "Why Is Southern Copper Stock Falling?",
-     "source": "Trefis",
-     "link": "https://www.trefis.com/stock/scco/articles/635018/why-is-southern-copper-stock-falling/2026-12-15",
-     "published": "2026-12-15T11:37+00:00"
-    }
-   ],
-   "CAVA": [
-    {
-     "title": "CAVA Group (CAVA) Expands And Refreshes Its Menu, Is The Valuation Already Rich?",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/cava-group-cava-expands-refreshes-031233263.html",
-     "published": "2026-12-16T03:12+00:00"
-    },
-    {
-     "title": "Will Faster Store Expansion Change CAVA Stock's Narrative",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/faster-store-expansion-change-cava-021456364.html",
-     "published": "2026-12-16T02:14+00:00"
-    },
-    {
-     "title": "CAVA Group (CAVA) Brings Back Seasonal Favorites And Opens Its First Nevada Restaurant",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/cava-group-cava-brings-back-231650811.html",
-     "published": "2026-12-15T23:16+00:00"
-    }
-   ],
-   "KLAC": [
-    {
-     "title": "KLA Stock Rises 16% in a Year: Here is Why You Should Buy the Stock",
-     "source": "Zacks",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/kla-stock-rises-16-why-173300534.html",
-     "published": "2026-12-15T17:33+00:00"
-    },
-    {
-     "title": "3 Top-Ranked Electronics Miscellaneous Products Stocks to Buy for 2027",
-     "source": "Zacks",
-     "link": "https://finance.yahoo.com/technology/articles/3-top-ranked-electronics-miscellaneous-132200042.html",
-     "published": "2026-12-15T13:22+00:00"
-    },
-    {
-     "title": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
-     "source": "24/7 Wall St.",
-     "link": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/",
-     "published": "2026-12-15T13:07+00:00"
-    }
-   ],
-   "CEG": [
-    {
-     "title": "Constellation Energy (CEG) Stock May Look Reasonable After Fresh Nuclear Growth News",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-ceg-stock-may-220937728.html",
-     "published": "2026-12-15T22:09+00:00"
-    },
-    {
-     "title": "Constellation Energy Is Down 36% in 2026 Despite a 66% Earnings Jump: Sell, or Load Up?",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/constellation-energy-is-down-36-in-2026-despite-a-66-earnings-jump-sell-or-load-up?ref=yahoofinance&tlnk=yf-261215-4m63xr2c",
-     "published": "2026-12-15T20:36+00:00"
-    },
-    {
-     "title": "Trump Media Stock Closes at an All-Time Low as Shareholders Approve a Fusion Merger",
-     "source": "24/7 Wall St.",
-     "link": "https://247wallst.com/investing/2026/12/15/trump-media-stock-closes-at-an-all-time-low-as-shareholders-approve-a-fusion-merger/",
-     "published": "2026-12-15T17:43+00:00"
-    }
-   ],
-   "AFL": [
-    {
-     "title": "Company News for Dec 15, 2026",
-     "source": "Zacks",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-15-2026-133400011.html",
-     "published": "2026-12-15T13:34+00:00"
-    },
-    {
-     "title": "SuperCoach AFL 2027 Team Picker is here! Day ONE team reveal | The Phantom’s Lair",
-     "source": "Adelaide Now",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMGlpWlc4M3BBWFhKdEtLRlVBTzdveUJKU2c4cVU0RFkyaENTWmFDUVBTS0lXSVJMU3FoT2dWZnNESExmWHRaVTFtb2dsNzdMc3VFLTRON1dkbVJndTdhb0JHRlN0Q1dMVlVWdEI4RjJCYnRHUTJ3MklSM3NKNm9UV1dWLXBwNDJ3UGJ1UHdZcTk0dXpCZ0xjY3pfdm02RHc4dWRhXzI5MHFxV3N0Q1E4bnFIQnVRMjlscFFkR1M5eENJMGxDWUhkd1g2Q244QU5rblAyZ3NSdkUyNWpqNFlkcjBVbnlaVk9pUkkyWXJR?oc=5",
-     "published": "2026-12-16T01:19+00:00"
-    },
-    {
-     "title": "Columbus-based Aflac announces change in executive leadership",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOck9jSFcyam5NSzl4Z1VscGVmc09yVmM3OXpYNldrbmtlZGVxZWZJQjRuNXdlYWIwUElwa1hMNjh6Y3hoMGJ5ZmctWDBwRDVsQURvd2x2VFd5alR6dFMzVHpldGQ4ajJtRzBTQlpaNFVWcjJwTHVLTGt5V1NXVGdxQlJrTlczQmhjZ2F4X3hNUnNoWENWWEMxdTdYeHQ5c09NTDNWMg?oc=5",
-     "published": "2026-12-15T19:56+00:00"
-    }
-   ],
-   "META": [
-    {
-     "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html",
-     "published": "2026-12-14T19:31+00:00"
-    },
-    {
-     "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
-     "source": "Reuters",
-     "link": "https://ca.finance.yahoo.com/news/meta-launches-muse-ai-agent-053501151.html",
-     "published": "2026-12-16T05:40+00:00"
-    },
-    {
-     "title": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
-     "source": "TheStreet",
-     "link": "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg",
-     "published": "2026-12-16T03:03+00:00"
-    }
-   ],
-   "NFLX": [
-    {
-     "title": "Netflix is betting big on something subscribers barely watch",
-     "source": "TheStreet",
-     "link": "https://www.thestreet.com/investing/netflix-live-sports-bet-subscribers-pay",
-     "published": "2026-12-16T03:47+00:00"
-    },
-    {
-     "title": "Why Netflix's Massive World Cup Deal Could Be a Game-Changer for Shareholders",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/investing/2026/12/15/why-netflix-s-massive-world-cup-deal-could-be-a-game-changer-for-shareholders/",
-     "published": "2026-12-16T03:20+00:00"
-    },
-    {
-     "title": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9",
-     "published": "2026-12-15T22:50+00:00"
-    }
-   ]
-  }
+  "no_movers": true,
+  "mover_headlines": {}
  },
  "earnings_next_7_days": [
   {
@@ -242,46 +41,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "AM do Porto aprova orçamento de 510 milhões de euros para 2027",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/economia/am-do-porto-aprova-orcamento-de-510-milhoes-de-euros-para-2027_n1785751",
-     "published": "2026-12-16T06:17+00:00",
-     "summary": "A Assembleia Municipal do Porto aprovou hoje, por maioria, o orçamento de 510 milhões de euros para 2027, que prevê 53,1 milhões de euros para habitação."
-    },
-    {
-     "title": "Carris abre processo prévio de inquérito laboral e informa MP",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/pais/carris-abre-processo-previo-de-inquerito-laboral-e-informa-mp_n1785749",
-     "published": "2026-12-16T06:15+00:00",
-     "summary": "A Carris abriu um processo prévio de inquérito laboral para apurar responsabilidades disciplinares, na sequência do relatório preliminar da Comissão de Inquérito de Acidente Grave (CIAG) do elevador da Glória, em Lisboa…"
-    },
-    {
-     "title": "As notícias das 6h",
+     "title": "Homem detido por disparo mortal na Nazaré",
      "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2583/",
-     "published": "2026-12-16T06:13+00:00",
-     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
+     "link": "https://observador.pt/2026/12/16/autor-de-disparo-mortal-na-nazare-detido-para-cumprir-mais-de-quatro-anos-de-prisao/",
+     "published": "2026-12-16T12:21+00:00",
+     "summary": "Homem de 45 anos foi detido para cumprir uma pena de quatro anos e nove meses de prisão por homicídio por negligência grosseira, após disparar mortalmente sobre outro homem num bar da Nazaré."
     },
     {
-     "title": "Winter, reimagined",
+     "title": "Carneiro acusa Montenegro de \"brincar com vida das pessoas\"",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/16/carneiro-critica-tom-de-montenegro-e-acusa-o-de-brincar-com-a-vida-das-pessoas/",
+     "published": "2026-12-16T12:20+00:00",
+     "summary": "Líder do PS criticou \"tom, estilo e substância\" do discurso do primeiro-ministro no jantar de Natal do PSD e usou o exemplo de creche que visitou: está parada por falta de 75 mil euros do PRR."
+    },
+    {
+     "title": "ONU alerta para crise alimentar que afeta 900 mil cubanos",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/16/onu-alerta-que-900-mil-pessoas-enfrentam-emergencia-alimentar-em-cuba/",
+     "published": "2026-12-16T12:16+00:00",
+     "summary": "Cerca de 900 mil pessoas em Cuba em situação de emergência alimentar, sob contexto de crise económica e sanções dos EUA, alerta ONU, que denuncia problemas no abastecimento de água a habitantes."
+    },
+    {
+     "title": "Deco files complaint regarding Via Verde price hikes",
      "source": "Portugal Resident",
-     "link": "https://www.portugalresident.com/winter-reimagined/",
-     "published": "2026-12-16T06:13+00:00",
-     "summary": "Winter in the Algarve has a character of its own. The light is softer, the landscape takes on different tones and the pace of the season invites a new appreciation The post Winter, reimagined appeared first on Portugal…"
+     "link": "https://www.portugalresident.com/deco-files-complaint-regarding-via-verde-price-hikes/",
+     "published": "2026-12-16T12:08+00:00",
+     "summary": "Consumer watchdog Deco has filed a complaint with ASAE (the Food and Economic Safety Authority) regarding a potential misleading omission by Via Verde following the announcement of a new price The post Deco files compla…"
     },
     {
-     "title": "Perfumes: de Cleópatra ao Chanel n.º5",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/do-avesso/perfumes-de-cleopatra-ao-chanel-n-o5/",
-     "published": "2026-12-16T06:02+00:00",
-     "summary": "Serviram para borrifar navios, afastar a Peste Negra, temperar torrões de açúcar, amaciar a pele das luvas e, claro, camuflar a falta de higiene das cortes Europeias."
+     "title": "Arquiteto Ricardo Bravo assume direção do Parque Serralves em janeiro",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/cultura/arquiteto-ricardo-bravo-assume-direcao-do-parque-serralves-em-janeiro_n1785840",
+     "published": "2026-12-16T11:49+00:00",
+     "summary": "O arquiteto paisagista Ricardo Bravo assumirá a direção do Parque de Serralves, no Porto, a 01 de janeiro, indicou hoje à Lusa fonte da Fundação de Serralves."
     },
     {
-     "title": "Castelo de Vilar Maior e Vila de Touro (Sabugal)",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/a-historia-das-historias/castelo-de-vilar-maior-e-vila-de-touro-sabugal/",
-     "published": "2026-12-16T06:02+00:00",
-     "summary": "Um Castelo e uma Vila da zona raiana, documentados há mil anos, que também foram “couto de homiziados”, ou seja, povoadas por condenados com pena leve"
+     "title": "President ‘surprises’ rail network by taking train from Lisbon to Alentejo",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/president-surprises-rail-network-by-taking-train-from-lisbon-to-alentejo/",
+     "published": "2026-12-16T11:42+00:00",
+     "summary": "“This is no way to live…” President Seguro discovered first hand today what it is REALLY like to travel by train on the Alentejo line. The exercise, as part of The post President ‘surprises’ rail network by taking train…"
     }
    ],
    "failed_feeds": []
@@ -294,6 +93,20 @@
   },
   "ai": {
    "items": [
+    {
+     "title": "His lawyer is ChatGPT. When can he show it confidential evidence?",
+     "source": "Ars Technica AI",
+     "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+     "published": "2026-12-16T12:15+00:00",
+     "summary": "Kansas man fighting Airbnb faces sanctions over his AI use."
+    },
+    {
+     "title": "AI shopping is glitchy, messy, and maybe great for business",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+     "published": "2026-12-16T07:00-05:00",
+     "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisl…"
+    },
     {
      "title": "Gemini’s computer use is now free on Mac",
      "source": "The Verge AI",
@@ -309,13 +122,6 @@
      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summari…"
     },
     {
-     "title": "AI is getting smarter — and better at hiding what it’s up to",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-     "published": "2026-12-15T14:00-05:00",
-     "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 202…"
-    },
-    {
      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
      "source": "Ars Technica AI",
      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
@@ -328,13 +134,6 @@
      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
      "published": "2026-12-15T18:00+00:00",
      "summary": ""
-    },
-    {
-     "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-     "source": "Ars Technica AI",
-     "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-     "published": "2026-12-15T18:00+00:00",
-     "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression."
     }
    ],
    "failed_feeds": []
@@ -342,46 +141,46 @@
   "labs": {
    "items": [
     {
-     "title": "Anthropic says AI agents now outnumber its employees by 8:1",
-     "source": "Open Magazine",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObmdnWll4bjYxZWRhZXRtRzgwNk1SOWJ3QWd4SDhaRW1sT0pPaE9fUkVkLWpHb1lQUXFLMU5lZ2JUb2Z0Q0ZTQklXRm01ZjlFRWM5OXRGRDFFUGZPVzFOdHZPZFFKdEpxd1dTSDF0VDhhSmJ0VTFSOHJOU0J1QmszN2FUZGZfTHJERjNhVW5uUUlzenlzVjdPUjlvMA?oc=5",
-     "published": "2026-12-16T06:11+00:00",
-     "summary": "Anthropic says AI agents now outnumber its employees by 8:1 Open Magazine"
+     "title": "Four US states sue OpenAI, Anthropic, Google, and others to halt AI training: report (ANT)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHhqaVNVeUFyNzBIVmo0YVB4NzlxZ000VFJRQkZQNFdNTlFyMHNKQzh6RVZZdVR1UWUxUEFhR0tKMjBHRkdfQ1NpYV9tZnZEaGRCeDJTeThVeEdpMUJ6Zm9rM0FPbHM4eHZpcy1Fc0puNS1DWVBibEZNTURjT1NJVTUwOWNZdzBBNHdtUkZDWmNLTGdld1JKcWhCeEVkbXloSExTdURESWhubWJCT1BOeFZYQW1hVVV2NlE?oc=5",
+     "published": "2026-12-16T12:19+00:00",
+     "summary": "Four US states sue OpenAI, Anthropic, Google, and others to halt AI training: report (ANT) Seeking Alpha"
     },
     {
-     "title": "v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565)",
-     "source": "Ollama releases",
-     "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
-     "published": "2026-12-16T06:11+00:00",
-     "summary": "ci: install Windows dependencies from the runner temp dir Windows refuses to delete a file that a lingering installer child still has open, which flaked the Windows build on its cleanup step. Download to $env:RUNNER_TEM…"
+     "title": "Anthropic can outpace tech sell-off: Citi Research's Heath Terry",
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaWMtVVZON3Z2dmJ5eDRDeFpsSHkzek5WV3FtUlVxZFFyVGxOc3FuRDdGeU1jNTNJN0w0ZVREUmdhUXFRVWQ0Mm5QcTljRER2bmZjdmt5TUhMRWFHZjd4MDlLYm0yNF9TOGMtRGkydUNtMzM4bWY2MnVuVWNpZFRKZ09BWmw2VG4zYUdBM0psT2ZKamFnS0lXbWZ2SnctZkxINTdBdE9VSEM?oc=5",
+     "published": "2026-12-16T12:16+00:00",
+     "summary": "Anthropic can outpace tech sell-off: Citi Research's Heath Terry CNBC"
     },
     {
-     "title": "OpenCode vs Claude Code: Which to Use Now That Your Claude Plan Works in Both",
-     "source": "Fello AI",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ZkpFN3VUZ1BpeUo4WG56S2VSZkZzVWl5cTh0YmU0cVZPQ21MLVB5Nm9zeTBUUTNIb2I1bTlCWWpPX0doNk1SODZ6cFlkS3hjQmFXVEk1NA?oc=5",
-     "published": "2026-12-16T06:07+00:00",
-     "summary": "OpenCode vs Claude Code: Which to Use Now That Your Claude Plan Works in Both Fello AI"
+     "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+     "source": "Axios",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
+     "published": "2026-12-16T12:01+00:00",
+     "summary": "States sue OpenAI, Anthropic, other labs to halt frontier AI development Axios"
     },
     {
-     "title": "AI Agent Teams: Anthropic Report Finds 32 Agents on One Microscope Saw Only 20% More Than Eight",
-     "source": "Tech Times",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaGxwRUk0NWIxbThqVVBBeDQ3WEtXc0pRZWszak1rMS1SQjdYbnRlTjQzbXg2WE1ETzVvRkdvSENmVzZnY2dKT3lHTkJlckJkWklzV3J5eVpuQm5CVl9lMmRUb0F4V05xaVc3dkpxZldzVC1KdUJSTmpwbVl1QkhJVno5SjJ6WmN4Z0NHOUdBdkZ6bFlZZGI2SDNlRl95YVY1UUdzaTNsRURWbU9JenBwU2FldE5iZHYyNnVUU2FMWGI2aTZwQWtzVVJOT3V2NXZJcnhfMDRZSQ?oc=5",
-     "published": "2026-12-16T06:05+00:00",
-     "summary": "AI Agent Teams: Anthropic Report Finds 32 Agents on One Microscope Saw Only 20% More Than Eight Tech Times"
+     "title": "OpenAI's Skydive cuts Mac task times from 11 minutes to 2, and Gemini isn't free",
+     "source": "Startup Fortune",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX25sTERORF9KaWFwdWMxZTV3VzNvQUw1X0x5clRDcEZKSElQSGc0dkZ6WkZmSFpRNkJBWHdhLTUteGU3dlMwLXM0VV9acjhmbWZuSVl5cWl1a05uTkpMb2NwS052WEtHWGJSSV9VempNdHFzRWFKQ095N1BETW0tdXpjSTJCS282M3Mtd3FZbHc0aGUzMXQ5cXl5REFsVUxWZGExOFBvN1c?oc=5",
+     "published": "2026-12-16T11:49+00:00",
+     "summary": "OpenAI's Skydive cuts Mac task times from 11 minutes to 2, and Gemini isn't free Startup Fortune"
     },
     {
-     "title": "OpenAI unveils voice tool hoping for its iPhone moment",
-     "source": "Morning Brew",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzNYYkk2OXRlc2hTVUtrb1VjTDVxWUNvYXN1X2xCM1AxQ3RTeHlGN3g2RzN5SDN6YUVOQVV2M0Izb2JGRkJ6WFh2XzQ4bVdYaXg1cUVILU1PS1ExNjU3QWNGZDU5NGNpQk4tOTFWNWYxMGZnWHFfRWpWVzJ4dmhVa0Z2RDRxamNJMjJGc2ExTlZjWi1Q?oc=5",
-     "published": "2026-12-16T06:01+00:00",
-     "summary": "OpenAI unveils voice tool hoping for its iPhone moment Morning Brew"
+     "title": "Your Casual ChatGPT Questions Could Be Eating Into Your Codex Budget",
+     "source": "Vocal",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOVJHeFZYazRoM2RWMG9lNHZHZ0xkTmVSLWVKbjZkdm1TX09uNHM4ZktXb1dDbm5xUjFHYklPazdmbHFma0NQem5WNlNiSHZqMEJsUzlLQUVxNDZHSTVtLVZyUWdWMDVzWkFobGJGNTZtUjBhNDMtQnhZdW5jdExxcXI2U3hMa0hTZGx2NmQwMGl6a24xYUE?oc=5",
+     "published": "2026-12-16T11:30+00:00",
+     "summary": "Your Casual ChatGPT Questions Could Be Eating Into Your Codex Budget Vocal"
     },
     {
-     "title": "Nitin Nair moves from Meta to OpenAI to lead ChatGPT Ads partnerships",
-     "source": "afaqs!",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHJ2SEZJSFZrM2FMa1pnRzA2ZzhmWFhZTlYzbG1ZYWh3eHFnM2lMR0dBdEd2OE9PcEJLMVFId0F3Y2V5WG5BOHlQVGJLRGM4UWlnMmFlLVo3bUVlNnd1R0s3eHVfQ3pCV2hjNUxzV2d0eHNpZi1rTEFsSGR0SXh5bDNzRmpSZkd2YXlQdktUN1R2aDFaamNEUmpTWWkwX0xLYnl1TUQ5SlJmWmZsd0REZldILWhtZkE?oc=5",
-     "published": "2026-12-16T05:33+00:00",
-     "summary": "Nitin Nair moves from Meta to OpenAI to lead ChatGPT Ads partnerships afaqs!"
+     "title": "Rivian integrates OpenAI, Anthropic tech into software platform",
+     "source": "Retail Customer Experience",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0NISC1HRnQyNGNuX2xFcmc4cFE1MWlWTEl6Y3FRdVJtVmdJTTZaT0c1MVRRbUk2ekFydzRZazZHX2F4SkNhT1dJNG5oTHM2cjdKXzVzRng3dXBEd2pMUUZZMW91Z294UUIyY0VOVG90M0JvMGVxX21qb2tGMWRZY3kwSGZpdW5XbFZjSUxFTDhqZ0NfempCclVNUE5KdXlCWEY2Z2dISHg4TUJ3cFE?oc=5",
+     "published": "2026-12-16T11:00+00:00",
+     "summary": "Rivian integrates OpenAI, Anthropic tech into software platform Retail Customer Experience"
     }
    ],
    "failed_feeds": []
