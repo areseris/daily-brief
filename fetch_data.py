@@ -25,7 +25,7 @@ import yfinance as yf
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-from news import collect_section, mover_news, upcoming_earnings
+from news import collect_section, mover_news, upcoming_dividends, upcoming_earnings
 from render import CSS, markets_html, movers_html, weather_html
 
 LISBON = ZoneInfo("Europe/Lisbon")
@@ -376,6 +376,7 @@ def build_brief(payload: dict, now_utc: datetime) -> dict:
         mover_headlines[r["ticker"]] = mover_news(HTTP, r["ticker"], "", since, crypto_name=CRYPTO_NAMES[r["ticker"]])
 
     earnings = run("earnings", lambda: {"next_7_days": upcoming_earnings(WATCHLIST, yahoo_symbol)})
+    dividends = run("dividends", lambda: {"next_14_days": upcoming_dividends(WATCHLIST, yahoo_symbol)})
 
     failed = [k for k in ("markets", "watchlist", "crypto", "weather", "ipma_warnings") if "error" in payload[k]]
     # A block that came back a session behind is as good as failed for the brief:
@@ -403,6 +404,7 @@ def build_brief(payload: dict, now_utc: datetime) -> dict:
             "mover_headlines": mover_headlines,
         },
         "earnings_next_7_days": earnings.get("next_7_days", []),
+        "dividends_next_14_days": dividends.get("next_14_days", []),
         "news": news,
     }
 

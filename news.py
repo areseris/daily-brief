@@ -253,3 +253,42 @@ def upcoming_earnings(tickers: list[str], symbol_fn, days: int = 7) -> list[dict
     with ThreadPoolExecutor(max_workers=6) as pool:
         rows = [r for r in pool.map(one, tickers) if r]
     return sorted(rows, key=lambda r: (r["date"], r["ticker"]))
+
+
+def upcoming_dividends(tickers: list[str], symbol_fn, days: int = 14) -> list[dict]:
+    """Watchlist dividends whose ex-date or pay date falls in the next `days` days.
+
+    yfinance's calendar gives the next ex-date and pay date but no amount, so the
+    amount is the last paid per-share dividend: right for steady payers, a guess
+    for special or variable ones (flagged by `amount_is_last`).
+    """
+    today = date.today()
+    end = today + timedelta(days=days)
+
+    def as_date(v) -> date | None:
+        if not v:
+            return None
+        return v if isinstance(v, date) else date.fromisoformat(str(v)[:10])
+
+    def one(ticker: str) -> dict | None:
+        try:
+            t = yf.Ticker(symbol_fn(ticker))
+            cal = t.calendar or {}
+            ex, pay = as_date(cal.get("Ex-Dividend Date")), as_date(cal.get("Dividend Date"))
+            if not any(d and today <= d <= end for d in (ex, pay)):
+                return None
+            divs = t.dividends
+            amount = round(float(divs.iloc[-1]), 4) if len(divs) else None
+            return {
+                "ticker": ticker,
+                "ex_date": ex.isoformat() if ex else None,
+                "pay_date": pay.isoformat() if pay else None,
+                "amount": amount,
+                "amount_is_last": True,
+            }
+        except Exception:  # noqa: BLE001
+            return None
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        rows = [r for r in pool.map(one, tickers) if r]
+    return sorted(rows, key=lambda r: (min(d for d in (r["ex_date"], r["pay_date"]) if d), r["ticker"]))
