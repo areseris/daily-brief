@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T07:18:06+00:00",
-  "generated_at_lisbon": "2026-12-17T07:18:06+00:00",
+  "generated_at_utc": "2026-12-17T10:28:55+00:00",
+  "generated_at_lisbon": "2026-12-17T10:28:55+00:00",
   "brief_date": "2026-12-17",
   "markets": {
     "indices": {
@@ -21,42 +21,38 @@
         "symbol": "^IXIC"
       },
       "Dow Jones": {
-        "close": 47916.4219,
-        "prev_close": 47713.5117,
-        "change_pct": 0.43,
-        "session_date": "2026-12-16",
-        "prev_session_date": "2026-12-15",
+        "error": "not enough data",
         "symbol": "^DJI"
       }
     },
     "futures": {
       "S&P 500 futures": {
-        "last": 7076.75,
+        "last": 7115.5,
         "prev_close": 6972.25,
-        "change_pct": 1.5,
+        "change_pct": 2.05,
         "prev_close_date": "2026-12-16",
         "symbol": "ES=F"
       },
       "Nasdaq 100 futures": {
-        "last": 26828.5,
+        "last": 26991.5,
         "prev_close": 26249.0,
-        "change_pct": 2.21,
+        "change_pct": 2.83,
         "prev_close_date": "2026-12-16",
         "symbol": "NQ=F"
       },
       "Dow futures": {
-        "last": 48416.0,
+        "last": 48568.0,
         "prev_close": 47936.0,
-        "change_pct": 1.0,
+        "change_pct": 1.32,
         "prev_close_date": "2026-12-16",
         "symbol": "YM=F"
       }
     },
     "fx": {
       "EUR/USD": {
-        "last": 1.0679,
+        "last": 1.0704,
         "prev_close": 1.076,
-        "change_pct": -0.75,
+        "change_pct": -0.51,
         "prev_close_date": "2026-12-16",
         "symbol": "EURUSD=X"
       }
@@ -878,21 +874,21 @@
     "all": [
       {
         "ticker": "BTC",
-        "price_usd": 45096,
-        "change_24h_pct": 2.59,
-        "as_of_utc": "2026-12-17T07:17:44+00:00"
+        "price_usd": 45190,
+        "change_24h_pct": 3.28,
+        "as_of_utc": "2026-12-17T10:28:47+00:00"
       },
       {
         "ticker": "ETH",
-        "price_usd": 1405.24,
-        "change_24h_pct": 1.41,
-        "as_of_utc": "2026-12-17T07:17:44+00:00"
+        "price_usd": 1411.97,
+        "change_24h_pct": 3.28,
+        "as_of_utc": "2026-12-17T10:28:47+00:00"
       },
       {
         "ticker": "SOL",
-        "price_usd": 55.91,
-        "change_24h_pct": 1.69,
-        "as_of_utc": "2026-12-17T07:17:44+00:00"
+        "price_usd": 56.53,
+        "change_24h_pct": 2.38,
+        "as_of_utc": "2026-12-17T10:28:38+00:00"
       }
     ],
     "source": "CoinGecko"
@@ -903,26 +899,26 @@
     "today": {
       "date": "2026-12-17",
       "summary": "Fog",
-      "temp_max_c": 14.1,
-      "temp_min_c": 9.5,
-      "rain_chance_pct": 15,
+      "temp_max_c": 13.9,
+      "temp_min_c": 9.2,
+      "rain_chance_pct": 28,
       "rain_mm": 0.1,
-      "wind_max_kmh": 16.3,
-      "gusts_max_kmh": 29.2,
-      "wind_from_deg": 241,
+      "wind_max_kmh": 16.2,
+      "gusts_max_kmh": 28.4,
+      "wind_from_deg": 240,
       "sunrise": "07:49",
       "sunset": "17:15"
     },
     "tomorrow": {
       "date": "2026-12-18",
       "summary": "Light showers",
-      "temp_max_c": 16.3,
-      "temp_min_c": 14.1,
-      "rain_chance_pct": 73,
-      "rain_mm": 2.4,
-      "wind_max_kmh": 19.5,
-      "gusts_max_kmh": 34.6,
-      "wind_from_deg": 247,
+      "temp_max_c": 16.5,
+      "temp_min_c": 13.9,
+      "rain_chance_pct": 83,
+      "rain_mm": 2.7,
+      "wind_max_kmh": 18.9,
+      "gusts_max_kmh": 36.0,
+      "wind_from_deg": 253,
       "sunrise": "07:50",
       "sunset": "17:16"
     }
@@ -933,18 +929,25 @@
     "url": "https://www.ipma.pt/pt/otempo/prev-sam/",
     "active": [
       {
+        "level": "red",
+        "type": "Agitação Marítima",
+        "start": "2026-12-19T15:00:00",
+        "end": "2026-12-20T07:00:00",
+        "text": "Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima."
+      },
+      {
         "level": "orange",
         "type": "Agitação Marítima",
         "start": "2026-12-19T12:00:00",
-        "end": "2026-12-20T02:00:00",
-        "text": "Ondas de noroeste com 5 a 7 metros, que poderão atingir uma altura máxima de 11 metros."
+        "end": "2026-12-19T15:00:00",
+        "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima."
       },
       {
         "level": "yellow",
         "type": "Agitação Marítima",
         "start": "2026-12-18T12:00:00",
         "end": "2026-12-19T12:00:00",
-        "text": "Ondas de noroeste com 4 a 5 metros."
+        "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
       }
     ]
   },
