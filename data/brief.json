@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-17",
  "weekday": "Thursday",
- "generated_at_lisbon": "2026-12-17T10:28:55+00:00",
+ "generated_at_lisbon": "2026-12-17T11:48:17+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,9 +13,9 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">6,974.08</td><td class=\"n\"><span class=\"up\">+1.17%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">23,448.50</td><td class=\"n\"><span class=\"up\">+1.48%</span></td></tr><tr><td>Dow Jones</td><td class=\"n muted\" colspan=\"2\">unavailable</td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,115.50</td><td class=\"n\"><span class=\"up\">+2.05%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">26,991.50</td><td class=\"n\"><span class=\"up\">+2.83%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">48,568.00</td><td class=\"n\"><span class=\"up\">+1.32%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0704</td><td class=\"n\"><span class=\"down\">-0.51%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-16 session; futures and FX vs previous close.</div>",
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">6,974.08</td><td class=\"n\"><span class=\"up\">+1.17%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">23,448.50</td><td class=\"n\"><span class=\"up\">+1.48%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">47,916.42</td><td class=\"n\"><span class=\"up\">+0.43%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,111.75</td><td class=\"n\"><span class=\"up\">+2.00%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">26,981.75</td><td class=\"n\"><span class=\"up\">+2.79%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">48,527.00</td><td class=\"n\"><span class=\"up\">+1.23%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0707</td><td class=\"n\"><span class=\"down\">-0.49%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-16 session; futures and FX vs previous close.</div>",
   "weather": "<div class=\"mv\"><b>Today</b>: Fog, 9–14°C, rain 28% (0.1 mm), wind 16 km/h SW (gusts 28). Sun 07:49–17:15.</div><div class=\"mv\"><b>Tomorrow</b>: Light showers, 14–16°C, rain 83% (2.7 mm), wind 19 km/h W (gusts 36). Sun 07:50–17:16.</div><div class=\"mv\"><b>IPMA Red: Agitação Marítima</b> (2026-12-19T15:00:00 to 2026-12-20T07:00:00) Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima.</div><div class=\"mv\"><b>IPMA Orange: Agitação Marítima</b> (2026-12-19T12:00:00 to 2026-12-19T15:00:00) Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-18T12:00:00 to 2026-12-19T12:00:00) Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.</div>",
-  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-11.30%</span> $13.97 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iak9DUmtOUkxsTnVPUHVuZm5jUFZMSTJ3M0laWUtpYUpFTzd1Sk1vQlExeEpYRVlwalFaMkU2b1pKZVZWRk9Sc2diZ29Ra3pUWnFhMHpySzE5QQ?oc=5\">www.tokenpost.com</a></div><div class=\"mv\"><b>GEV</b> <span class=\"up\">+8.63%</span> $767.07 — <!--CAUSE:GEV--> <a href=\"https://www.fool.com/investing/2026/12/16/why-ge-vernova-powered-higher-today-and-why-the-ai-infrastructure-market-remains-in-growth-mode/\">Motley Fool</a></div><div class=\"mv\"><b>FICO</b> <span class=\"up\">+7.88%</span> $658.01 — <!--CAUSE:FICO--> <a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oRHF5VXd4NWZuQ000eEthMmxZb2gzVGhjTDZWOFlPUkRmOFRwcDFKYVFGc2dncnBvT05YTURlRG5ZYmxtVXhMZHJpRzhJUkxRMWhLWUJqRktMd0lRZnNRMUxGU2Fudw?oc=5\">Yahoo Finance UK</a></div><div class=\"mv\"><b>MU</b> <span class=\"up\">+7.87%</span> $801.79 — <!--CAUSE:MU--> <a href=\"https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html\">Yahoo Finance</a></div><div class=\"mv\"><b>BE</b> <span class=\"up\">+7.78%</span> $192.02 — <!--CAUSE:BE--> <a href=\"https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&amp;yptr=yahoo\">Investor&#x27;s Business Daily</a></div><div class=\"mv\"><b>VRT</b> <span class=\"up\">+7.67%</span> $181.13 — <!--CAUSE:VRT--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-december-060100430.html\">Zacks</a></div><div class=\"mv\"><b>ANET</b> <span class=\"up\">+7.16%</span> $204.11 — <!--CAUSE:ANET--> <a href=\"https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&amp;yptr=yahoo\">Investor&#x27;s Business Daily</a></div><div class=\"mv\"><b>GEMI</b> <span class=\"down\">-6.54%</span> $1.00 — <!--CAUSE:GEMI--> <a href=\"https://www.cryptoprowl.com/releases/gemini-warns-it-may-sell-bitcoin-to-meet-redemption-request-8410\">CryptoProwl</a></div><div class=\"mv\"><b>KLAC</b> <span class=\"up\">+6.18%</span> $140.91 — <!--CAUSE:KLAC--> <a href=\"https://www.tikr.com/blog/applied-materials-stock-bank-of-america-370-price-target?ref=yahoofinance&amp;tlnk=yf-261216-ccg5q5h3\">TIKR</a></div><div class=\"mv\"><b>RKLB</b> <span class=\"down\">-5.66%</span> $53.79 — <!--CAUSE:RKLB--> <a href=\"https://www.fool.com/investing/2026/12/17/should-you-buy-rocket-lab-stock-now-that-its-iridium-deal-has-cleared-its-last-regulatory-hurdle/\">Motley Fool</a></div><div class=\"mv\"><b>DOCN</b> <span class=\"up\">+5.30%</span> $78.06 — <!--CAUSE:DOCN--> <a href=\"https://www.barchart.com/story/news/9314552/2-neocloud-stocks-baird-likes-better-than-nebius\">Barchart</a></div><div class=\"mv\"><b>ASML</b> <span class=\"up\">+4.52%</span> $1,329.46 — <!--CAUSE:ASML--> <a href=\"https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?siteid=yhoof2&amp;yptr=yahoo\">The Wall Street Journal</a></div><div class=\"mv\"><b>PWR</b> <span class=\"up\">+4.25%</span> $606.01 — <!--CAUSE:PWR--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/quanta-services-pwr-outperforming-other-194047480.html\">Zacks</a></div><div class=\"mv\"><b>CEG</b> <span class=\"up\">+4.01%</span> $252.00 — <!--CAUSE:CEG--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/corning-stock-bull-case-changed-220846165.html\">Simply Wall St.</a></div>"
+  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-11.30%</span> $13.97 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iak9DUmtOUkxsTnVPUHVuZm5jUFZMSTJ3M0laWUtpYUpFTzd1Sk1vQlExeEpYRVlwalFaMkU2b1pKZVZWRk9Sc2diZ29Ra3pUWnFhMHpySzE5QQ?oc=5\">www.tokenpost.com</a></div><div class=\"mv\"><b>GEV</b> <span class=\"up\">+8.63%</span> $767.07 — <!--CAUSE:GEV--> <a href=\"https://www.fool.com/investing/2026/12/16/why-ge-vernova-powered-higher-today-and-why-the-ai-infrastructure-market-remains-in-growth-mode/\">Motley Fool</a></div><div class=\"mv\"><b>FICO</b> <span class=\"up\">+7.88%</span> $658.01 — <!--CAUSE:FICO--> <a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9HNy11aUVYbDBrcWg5U1lXWTJ0S0xVMlI1YmJCTlltN2d4SEJtTUZST2trTVRSampNMHptaWpsc29zellSLVJJODNidkhfbmFMaTdFQ2VRZ1pZRTBrQmlWbUlkamlvQmxnSV9KbEtR?oc=5\">Yahoo Finance UK</a></div><div class=\"mv\"><b>MU</b> <span class=\"up\">+7.87%</span> $801.79 — <!--CAUSE:MU--> <a href=\"https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html\">Yahoo Finance</a></div><div class=\"mv\"><b>BE</b> <span class=\"up\">+7.78%</span> $192.02 — <!--CAUSE:BE--> <a href=\"https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&amp;yptr=yahoo\">Investor&#x27;s Business Daily</a></div><div class=\"mv\"><b>VRT</b> <span class=\"up\">+7.67%</span> $181.13 — <!--CAUSE:VRT--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-december-060100430.html\">Zacks</a></div><div class=\"mv\"><b>ANET</b> <span class=\"up\">+7.16%</span> $204.11 — <!--CAUSE:ANET--> <a href=\"https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&amp;yptr=yahoo\">Investor&#x27;s Business Daily</a></div><div class=\"mv\"><b>GEMI</b> <span class=\"down\">-6.54%</span> $1.00 — <!--CAUSE:GEMI--> <a href=\"https://www.cryptoprowl.com/releases/gemini-warns-it-may-sell-bitcoin-to-meet-redemption-request-8410\">CryptoProwl</a></div><div class=\"mv\"><b>KLAC</b> <span class=\"up\">+6.18%</span> $140.91 — <!--CAUSE:KLAC--> <a href=\"https://www.tikr.com/blog/applied-materials-stock-bank-of-america-370-price-target?ref=yahoofinance&amp;tlnk=yf-261216-ccg5q5h3\">TIKR</a></div><div class=\"mv\"><b>RKLB</b> <span class=\"down\">-5.66%</span> $53.79 — <!--CAUSE:RKLB--> <a href=\"https://stocktwits.com/news-articles/markets/equity/wall-street-extends-tech-rally-as-all-three-index-futures-advance-mu-bb-rklb-wulf-stocks-in-focus/cNdcQNGRa22\">Stocktwits</a></div><div class=\"mv\"><b>DOCN</b> <span class=\"up\">+5.30%</span> $78.06 — <!--CAUSE:DOCN--> <a href=\"https://www.barchart.com/story/news/9314552/2-neocloud-stocks-baird-likes-better-than-nebius\">Barchart</a></div><div class=\"mv\"><b>ASML</b> <span class=\"up\">+4.52%</span> $1,329.46 — <!--CAUSE:ASML--> <a href=\"https://www.barrons.com/articles/asml-stock-price-chip-chip-equipment-monopoly-d7a20de0?siteid=yhoof2&amp;yptr=yahoo\">Barrons.com</a></div><div class=\"mv\"><b>PWR</b> <span class=\"up\">+4.25%</span> $606.01 — <!--CAUSE:PWR--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/quanta-services-pwr-outperforming-other-194047480.html\">Zacks</a></div><div class=\"mv\"><b>CEG</b> <span class=\"up\">+4.01%</span> $252.00 — <!--CAUSE:CEG--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/corning-stock-bull-case-changed-220846165.html\">Simply Wall St.</a></div><div class=\"mv\"><b>BTC</b> <span class=\"up\">+4.11%</span> $45,688.00 — <!--CAUSE:BTC--> <a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQazVxQTBPODRaMmhsUXFjREV6VC1TZ3ludFpZUFpBT1NJXzBZd0pEUC1aVGdCZC1BaUFlUU85T05jUHdEQXl3dWpENDdjU1Q5ZTFzV1BPNmtfZDl4cFI3WUU5c0drMW5NblU1UUNBWGx1T2Z6Rl9LNW4zLVliU2FzRThCbWFYTnVXU2JZU1RKdHNpM25seEREVk0yUEJNaW1jU181VlBoOUNvMkpCRllpcDJIdDIwbTVmeFNFU25R?oc=5\">Bitcoin Foundation</a></div><div class=\"mv\"><b>ETH</b> <span class=\"up\">+4.10%</span> $1,429.95 — <!--CAUSE:ETH--> <a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQemZnc0s2MGthOUc3Q004alRPcUxSaTRjQVZCSkUxNERLcDBtNXg4NWdwVjRVS3QyOE9Nemo4UnVZNnZITlU2TkNPQW9sZUdSalFHbGM5RHNPU2NENFZsNmpqb2FDZ3RVWE9ZZUJXN3prTXhGMkh2bGRWT0tLY1FIa3JydmtfSk1kRkg1ay1GMlAyd3ZSZVMtag?oc=5\">IG</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-16",
@@ -64,22 +64,22 @@
    ],
    "FICO": [
     {
-     "title": "FICO Apr 2027 880.000 call (FICO270416C00880000) stock price, news, quote and history",
+     "title": "FICO Dec 2026 630.000 put (FICO261218P00630000) interactive stock chart",
      "source": "Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oRHF5VXd4NWZuQ000eEthMmxZb2gzVGhjTDZWOFlPUkRmOFRwcDFKYVFGc2dncnBvT05YTURlRG5ZYmxtVXhMZHJpRzhJUkxRMWhLWUJqRktMd0lRZnNRMUxGU2Fudw?oc=5",
-     "published": "2026-12-17T08:52+00:00"
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HNy11aUVYbDBrcWg5U1lXWTJ0S0xVMlI1YmJCTlltN2d4SEJtTUZST2trTVRSampNMHptaWpsc29zellSLVJJODNidkhfbmFMaTdFQ2VRZ1pZRTBrQmlWbUlkamlvQmxnSV9KbEtR?oc=5",
+     "published": "2026-12-17T08:12+00:00"
     },
     {
-     "title": "FICO Dec 2026 970.000 call (FICO261231C00970000) interactive stock chart",
+     "title": "FICO Jan 2028 1020.000 call (FICO280121C01020000) stock price, news, quote and history",
      "source": "Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lNWI0MmRTMWdjTWdWV29Zd182eWVfa2M2Z096MjRaU0xFUmN4YWJqSGw0eFZnVk9ERFAtbVAzMm5TR2tWeGwxd3lZVFF2YXBTelFPVHZyQXdRMHdiV2NJa3ZnazFTcUtpYWdPMWJR?oc=5",
-     "published": "2026-12-17T04:21+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4RlpCNlY0cV9SbEU0ODFzaE9HYXRZUjhyX1kyU21qOHdKRkl5b0NmeFFaSzhNRGtoNXVLRHc2VWJSRE10ZDZPY3dESzJ0OFFDWmdPR3RodGY2TWZ3RHY1VXc3TGFNUQ?oc=5",
+     "published": "2026-12-17T05:05+00:00"
     },
     {
-     "title": "FICO Jan 2027 460.000 put (FICO270108P00460000) stock price, news, quote and history",
-     "source": "Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NeXFjdmVZY0oxVGxqZ1o4ZVlHWWRoaXlVUlYySldIUHZaU3ZkZnk1NW03QUFuOHhENVpxT3A3TVRCRE9PN3VCVmNaTFg0NkI3djlJcmx6N0JNb20waTlJVzM2Q004dw?oc=5",
-     "published": "2026-12-17T02:33+00:00"
+     "title": "A Look at Fair Isaac Corp (FICO) After 7.9% Gain -- GF Value $2343.82 vs Price $658.01",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOURudDFNNC0xYVFnV1JaYWt5WmxESVVraG01T1pRQWFYOTJ4Z0Jxak5md2xmd2xFbnhxeHJMcHJMbjVvcWc2ZUtnbGFMaVI4V2RodDA0OU9nLVo2MHZRYnQ3VzJrb3F1aWJJY1VGNGUtT1l2NHhWVjc0azlJMW9Hd0FNWk5OMDlMOHdTWTlRdHNCMGhkRmlaVmoycVNLUFZnYWNIM01UbVQ4TGZ1RTlQTWpCNUY?oc=5",
+     "published": "2026-12-16T23:18+00:00"
     }
    ],
    "MU": [
@@ -90,16 +90,16 @@
      "published": "2026-12-17T09:15+00:00"
     },
     {
-     "title": "Retirees Have a 1,400% Micron Problem to Solve Before They’re Safe",
-     "source": "24/7 Wall St.",
-     "link": "https://247wallst.com/investing/2026/12/17/retirees-have-a-1400-micron-problem-to-solve-before-theyre-safe/",
-     "published": "2026-12-17T09:58+00:00"
+     "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+     "source": "Investor's Business Daily",
+     "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+     "published": "2026-12-17T11:39+00:00"
     },
     {
-     "title": "Micron Just Opened Its Buyback Window. Should You Buy the Stock Before 2027?",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/investing/2026/12/17/micron-just-opened-its-buyback-window-should-you-buy-the-stock-before-2027/",
-     "published": "2026-12-17T09:42+00:00"
+     "title": "Scott Wapner Says the AI Bubble May Have Already Burst With Some Chip Stocks Down 50% to 60%",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/17/scott-wapner-says-the-ai-bubble-may-have-already-burst-with-some-chip-stocks-down-50-to-60/",
+     "published": "2026-12-17T11:17+00:00"
     }
    ],
    "BE": [
@@ -107,7 +107,7 @@
      "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
      "source": "Investor's Business Daily",
      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-     "published": "2026-12-17T04:07+00:00"
+     "published": "2026-12-17T11:39+00:00"
     },
     {
      "title": "AI Infrastructure Stocks Power Up; GE Vernova, Bloom Energy Jump",
@@ -147,7 +147,7 @@
      "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
      "source": "Investor's Business Daily",
      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-     "published": "2026-12-17T04:07+00:00"
+     "published": "2026-12-17T11:39+00:00"
     },
     {
      "title": "Cathie Wood Just Sold $8 Million of Meta. I’d Hold, but Its Spending Plan Is the Risk",
@@ -190,19 +190,25 @@
      "published": "2026-12-16T14:07+00:00"
     },
     {
+     "title": "KLAC Dec 2026 214.000 put (KLAC261218P00214000) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kc0VWVWY0OGxpSXd4UHRhbE5vWnV5cUJObWlLUWNYZTAwX0k1RGNOUHFGNGV6ZC15TTFQRE5Td3puc1gtc0Q3b2JiZXJ1ZjlfZW5xMjl3ZE1SM3Q4THpyd21Tc1BPdw?oc=5",
+     "published": "2026-12-17T05:28+00:00"
+    },
+    {
      "title": "KLAC Dec 2026 180.000 put (KLAC261224P00180000) stock price, news, quote and history",
      "source": "Yahoo Finance UK",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhYTRrOU9KU0hHTGVEWllUdW1sX1lfU2puTmgtRWFFYnQwLWNhQk84cV90Yl96VENTdzJXeENYZ3FodDdlUkFJN3ZWWjZVNlN2TU90aUpRS3JLTkUzcl80c1l2LXlVUQ?oc=5",
      "published": "2026-12-17T04:20+00:00"
-    },
-    {
-     "title": "KLAC Sep 2027 115.000 call (KLAC270917C00115000) interactive stock chart",
-     "source": "Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Gc0xLWTVNWld4bGhRcE9MbWVhOE5DeDZHSFR1ZXdaWHUwQWd0VHdOYVplUmRiSlBXUEgxTkZWQWNELXZ0empOV09zR2dFVVBtaUdCWHFvV2xOMEhFZ25VNmNlSU8tWk9xVUFFWHhR?oc=5",
-     "published": "2026-12-17T04:16+00:00"
     }
    ],
    "RKLB": [
+    {
+     "title": "Wall Street Extends Tech Rally As All Three Index Futures Advance — MU, BB, RKLB, WULF Stocks In Focus",
+     "source": "Stocktwits",
+     "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-extends-tech-rally-as-all-three-index-futures-advance-mu-bb-rklb-wulf-stocks-in-focus/cNdcQNGRa22",
+     "published": "2026-12-17T10:41+00:00"
+    },
     {
      "title": "Should You Buy Rocket Lab Stock Now That Its Iridium Deal Has Cleared Its Last Regulatory Hurdle?",
      "source": "Motley Fool",
@@ -214,12 +220,6 @@
      "source": "Stocktwits",
      "link": "https://stocktwits.com/news-articles/markets/equity/all-good-retail-investors-shrug-off-rklb-drop-see-recurring-revenue-upside-as-rocket-lab-iridium-deal-nears-close/cNdTU4SRacP",
      "published": "2026-12-17T00:26+00:00"
-    },
-    {
-     "title": "Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-rocket-lab-falls-after-fcc-clears-iridium-acquisition-amid-financing-questions/",
-     "published": "2026-12-16T22:52+00:00"
     }
    ],
    "DOCN": [
@@ -238,22 +238,22 @@
    ],
    "ASML": [
     {
+     "title": "The Chip-Equipment Monopoly That Could Become Europe’s First $1 Trillion Company",
+     "source": "Barrons.com",
+     "link": "https://www.barrons.com/articles/asml-stock-price-chip-chip-equipment-monopoly-d7a20de0?siteid=yhoof2&yptr=yahoo",
+     "published": "2026-12-17T10:15+00:00"
+    },
+    {
+     "title": "U.S. Stock Futures Rise, Putting Major Indexes Back on Course for 2026 Gains",
+     "source": "The Wall Street Journal",
+     "link": "https://www.wsj.com/finance/stocks/u-s-stock-futures-rise-putting-major-indexes-back-on-course-for-2026-gains-3ec3025c?siteid=yhoof2&yptr=yahoo",
+     "published": "2026-12-17T09:41+00:00"
+    },
+    {
      "title": "European Indexes Open Higher on Tech Rebound",
      "source": "The Wall Street Journal",
      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?siteid=yhoof2&yptr=yahoo",
      "published": "2026-12-17T08:45+00:00"
-    },
-    {
-     "title": "Nvidia's secret weapon, ASML, is suddenly in trouble",
-     "source": "TheStreet",
-     "link": "https://www.thestreet.com/investing/stocks/nvidias-secret-weapon-asml-is-suddenly-in-trouble",
-     "published": "2026-12-17T02:17+00:00"
-    },
-    {
-     "title": "Memory Drives Chip Equipment Growth but Is “Still Not Hitting the Historical High,” per SemiAnalysis. So Where’s the Glut?",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/memory-drives-chip-equipment-growth-but-is-still-not-hitting-the-historical-high-per-semianalysis-so-wheres-the-glut?ref=yahoofinance&tlnk=yf-261216-46f36x3r",
-     "published": "2026-12-16T20:06+00:00"
     }
    ],
    "PWR": [
@@ -295,6 +295,46 @@
      "link": "https://247wallst.com/investing/2026/12/16/rothschilds-fred-hill-rates-nuscale-a-sell-with-a-1-60-target-even-though-he-says-small-reactors-could-be-the-answer-the-stock-is-down-81-this-year/",
      "published": "2026-12-16T20:17+00:00"
     }
+   ],
+   "BTC": [
+    {
+     "title": "Bitcoin Market Forecasts 2027: Mining Costs and $185K",
+     "source": "Bitcoin Foundation",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazVxQTBPODRaMmhsUXFjREV6VC1TZ3ludFpZUFpBT1NJXzBZd0pEUC1aVGdCZC1BaUFlUU85T05jUHdEQXl3dWpENDdjU1Q5ZTFzV1BPNmtfZDl4cFI3WUU5c0drMW5NblU1UUNBWGx1T2Z6Rl9LNW4zLVliU2FzRThCbWFYTnVXU2JZU1RKdHNpM25seEREVk0yUEJNaW1jU181VlBoOUNvMkpCRllpcDJIdDIwbTVmeFNFU25R?oc=5",
+     "published": "2026-12-17T11:35+00:00"
+    },
+    {
+     "title": "Bitcoin Holders Dump 1.4 Million BTC at a Loss Worth $74.3B",
+     "source": "Coinpedia",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVXNrU2dMMXA4dVZFVExHamcwXzJ2UE5EZ2hoWG5rN2tQZnZVQ1dMOHdIT0N1dF9KNDA3TTlCbmZhcGNQeDFRMTZaY3Jwbkd1M1dXTUtDeUNYWTFSUkZzMHU2VXNPRE1HX1ZrU1FsS2IydndPMUhuQ1A4cW9SVkNVWkhiS3MzX0J2a054MEZaekVCeHNsdFp5NThud0l6cXVwUVY3ZdIBpAFBVV95cUxQVXNrU2dMMXA4dVZFVExHamcwXzJ2UE5EZ2hoWG5rN2tQZnZVQ1dMOHdIT0N1dF9KNDA3TTlCbmZhcGNQeDFRMTZaY3Jwbkd1M1dXTUtDeUNYWTFSUkZzMHU2VXNPRE1HX1ZrU1FsS2IydndPMUhuQ1A4cW9SVkNVWkhiS3MzX0J2a054MEZaekVCeHNsdFp5NThud0l6cXVwUVY3ZQ?oc=5",
+     "published": "2026-12-17T11:28+00:00"
+    },
+    {
+     "title": "Bitcoin Price Forecast: Why could BTC's recovery be short-lived?",
+     "source": "FXStreet",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOFlieC1vUExJRjB5LVpzVTBXbnluMnVmVm8yMzRiMHF4WGNGUHdLUFZaaWZJUXhBUnF6UVJfTDJBdEZMdFVrVGdVU21oZGxEcVhoU2lTQnBpYVdZX215VUN3NEpGc0g5RmhRSkY0aTB2MDZ0c1Y1NlRybmpjY1pYUnRJVjkzbFU4WUlZSS1TdDNFSG9USE5sOUVIZGVrTUk5R21vZVQ2Z1BTWkp3Q0RqcFVsaENuVy1vTk50SkF1Y3NocUg3SzlMZklLbEdpcTdQWTFVV0VrN0FaSzVS?oc=5",
+     "published": "2026-12-17T11:11+00:00"
+    }
+   ],
+   "ETH": [
+    {
+     "title": "Ethereum price forecast – double bottom raises recovery hopes",
+     "source": "IG",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemZnc0s2MGthOUc3Q004alRPcUxSaTRjQVZCSkUxNERLcDBtNXg4NWdwVjRVS3QyOE9Nemo4UnVZNnZITlU2TkNPQW9sZUdSalFHbGM5RHNPU2NENFZsNmpqb2FDZ3RVWE9ZZUJXN3prTXhGMkh2bGRWT0tLY1FIa3JydmtfSk1kRkg1ay1GMlAyd3ZSZVMtag?oc=5",
+     "published": "2026-12-17T11:33+00:00"
+    },
+    {
+     "title": "ETH price at 7 AM EST on Dec 17, 2026",
+     "source": "Robinhood",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOW5qY0RRMVNJemJ0VmEzbU44b05walRrNk9HdW9xSDJlRjViVmhCa3AwV3R1WUVNS1RidTVBWXZPa0JiSTJlMkN0MTZNdzRJU0VBSGd0dWRXYzVINVVFUkRkMk9DTzIxLWJtdE00NzRxcWFqOFk4OGtIci0xWGt5Nmgzb2Y0b1hRa1NUSlpBQ2dxQUJhSEhtRU9YbWFSNktrMXpIVlpqS3o4Qnp0WU4w?oc=5",
+     "published": "2026-12-17T11:05+00:00"
+    },
+    {
+     "title": "Ethereum Foundation finds unpublished cryptographic attack reportedly severe",
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXdWcFBROFZzS0xxUFZwRjRqZzQ5V0FyaG82cWNURHVxakhMdlptQmNqUW1CSm9QY0liYW1WRWZ1VDhvYjhMMDRneFNDWGZ1bXBoRFJlRkgwR3lLNVhlNDRFaWJjZ0pBYlV6MUV2RnJaVllNbEVjY25iazV1djR1R29idkJ2UmFEUDg4U1VZUm5TMmE0ZVZzeEFYMlBVZ2lKM0E4R1dkbw?oc=5",
+     "published": "2026-12-17T10:50+00:00"
+    }
    ]
   }
  },
@@ -316,46 +356,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "Portugal approves minimum wage increase to €970 in 2027",
+     "title": "\"Claramente\". Seguro conta tomar decisão sobre Orçamento do Estado antes do Natal",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/politica/claramente-seguro-conta-tomar-decisao-sobre-orcamento-do-estado-antes-do-natal_n1786110",
+     "published": "2026-12-17T11:46+00:00",
+     "summary": "António José Seguro pode pedir até 23 de dezembro a fiscalização preventiva do OE2027 ao Tribunal Constitucional. Já o prazo para promulgar ou vetar o documento é 4 de janeiro."
+    },
+    {
+     "title": "Poder de compra em Portugal cai para 82,2% da média europeia em 2025",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/economia/poder-de-compra-em-portugal-cai-para-82-2-da-media-europeia-em-2025_n1786109",
+     "published": "2026-12-17T11:39+00:00",
+     "summary": "O poder de compra em Portugal recuou para 82,2% da média europeia em 2025, ainda que mantendo o país na 15.ª posição entre os 20 países da zona euro e na 18.ª da União Europeia (UE)."
+    },
+    {
+     "title": "ONG denunciam corrupção estrutural e captura da justiça",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/17/ong-denunciam-corrupcao-estrutural-e-captura-da-justica-como-motores-da-repressao-na-venezuela/",
+     "published": "2026-12-17T11:38+00:00",
+     "summary": "As conclusões constam de várias investigações que concluem que na Venezuela os padrões de repressão sofisticaram-se e mostram uma correlação com os ciclos eleitorais, tendo havido um pico em 2024."
+    },
+    {
+     "title": "Squatters who hung effigies of political figures from windows finally arrested",
      "source": "Portugal Resident",
-     "link": "https://www.portugalresident.com/portugal-approves-minimum-wage-increase-970-euros-2027/",
-     "published": "2026-12-17T10:22+00:00",
-     "summary": "Portugal’s government has approved a €50 increase in the national minimum wage, which will rise from €920 to €970 per month in 2027. The decision was announced by Presidency Minister The post Portugal approves minimum w…"
+     "link": "https://www.portugalresident.com/squatters-who-hung-effigies-of-political-figures-from-windows-finally-arrested/",
+     "published": "2026-12-17T11:38+00:00",
+     "summary": "Seventeen people have been arrested in the Portuguese capital as part of an operation carried out by the Public Security Police this morning to remove squatters who had illegally occupied The post Squatters who hung eff…"
     },
     {
-     "title": "Revista modernista Presença passa a estar disponível online",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/17/presenca-a-revista-modernista-que-publicou-pessoa-e-sa-carneiro-passa-a-estar-integralmente-disponivel-online/",
-     "published": "2026-12-17T10:19+00:00",
-     "summary": "Portal reúne os 56 números da histórica revista literária, publicada entre 1927 e 1940, com índices de pesquisa, dados estatísticos e documentação sobre polémicas que moldaram o modernismo português."
-    },
-    {
-     "title": "10h 17 detidos em Lisboa por ocipação de edifício",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/10h-17-detidos-em-lisboa-por-ocipacao-de-edificio_a1_1786091",
-     "published": "2026-12-17T10:19+00:00",
-     "summary": ""
-    },
-    {
-     "title": "10h. Provedora de Justiça preocupada com falta de meios",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2558/",
-     "published": "2026-12-17T10:15+00:00",
-     "summary": "Em entrevista na Rádio Observador, Luísa Neto alerta também para os perigos da excessiva digitalização nos serviços públicos. Ainda, pelo menos 17 pessoas detidas na ação da PSP no prédio ocupado."
-    },
-    {
-     "title": "Depois, começam a falar… e lá se vai o espírito natalício",
+     "title": "Sete listas preparam candidatura ao Conselho Nacional da IL e divergem sobre direcção",
      "source": "Público",
-     "link": "https://www.publico.pt/2026/12/17/impar/cronica/comecam-falar-vai-espirito-natalicio-2198225",
-     "published": "2026-12-17T10:09+00:00",
-     "summary": "O problema é este hábito de acharmos que os nossos laços de afeto nos dão o direito de emitir opiniões “sinceras” sobre o corpo, as relações e as escolhas de vida de alguém. Crónica de Daniela Bulário"
+     "link": "https://www.publico.pt/2026/12/17/politica/noticia/sete-listas-preparam-candidatura-conselho-nacional-il-divergem-direccao-2198634",
+     "published": "2026-12-17T11:31+00:00",
+     "summary": "Nas últimas eleições para o Conselho Nacional, em 2025, concorreram seis listas. A mais votada foi a encabeçada pelo então deputado Bernardo Blanco, com 18 mandatos."
     },
     {
-     "title": "Sai Guterres e lugar de secretário-geral da ONU deve passar para nome interino",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/sai-guterres-e-lugar-de-secretario-geral-da-onu-deve-passar-para-nome-interino_n1786065",
-     "published": "2026-12-17T10:08+00:00",
-     "summary": "Pela 11ª vez a votação do Conselho de Segurança falhou o consenso quanto aos candidatos ao lugar de secretário-geral das Nações Unidas. Assim, tudo indica que a ONU vai ter que nomear um secretário-geral interino, pela…"
+     "title": "Portugal entre destinos preferidos por pessoas sem diploma",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/17/portugal-esta-entre-os-destinos-europeus-preferidos-para-emigrar-por-pessoas-sem-diploma-universitario-diz-estudo/",
+     "published": "2026-12-17T11:30+00:00",
+     "summary": "Portugal está entre os destinos europeus mais procurados por pessoas sem formação universitária que querem emigrar para a Europa, a par da Suíça, segundo estudo realizado em 94 países."
     }
    ],
    "failed_feeds": []
@@ -363,25 +403,25 @@
   "housing": {
    "items": [
     {
-     "title": "Governo afirma ter disponibilizado 11 mil milhões de euros para habitação pública",
-     "source": "Diário Imobiliário",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2Q2Mm13dGNIRWtrdU5SQkJmYWwzc0V3eThIWUpva2NLTmtZVnB6ZzVTWWNhZlVpdl9fbGFkQVAzUG5aRHlHU2tGTU9XQ1BoRmg1c3diNFRNSGlYT2Fob21zMzRSQWktWWxuMVZJRFRVc0pkZVZuM3pfOFBPeEZQbTFOX2RVNFpwTmExLXdxRjhQVGVWaHNKTXk0SndYU2xaNDNIWnN6S2FhMlh2MTdLUk9zdjE?oc=5",
-     "published": "2026-12-17T10:23+00:00",
-     "summary": "Governo afirma ter disponibilizado 11 mil milhões de euros para habitação pública Diário Imobiliário"
+     "title": "Apoio à compra de casa no Luxemburgo sobe para 45 mil euros por pessoa e tem efeitos retroativos",
+     "source": "contacto.lu",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVTdacnF4M1VoZG1uTDZCVjdKai05M1hFX1BVbUF6YnR1YjdkcGwyQXk3cXdOU28yc05weFlOX1JpZ3lnZ19qNHNqZm1pNzFHWXB5bzJ3NFppekh4MGxiMEliUV94NHdHbDh0NXhBWlRYNzVid2tuVnNxMjhaeU4yb1FRdjlQQ3hPQVh0OS1qZEcyc3ZvSW9xY3NnWGxaZVNNRmJCVWloR2FpMG5ZODNaLS1BTTg0OGJtb3Fqb3VNSlR2MDdYQU1lc1JyZkF3WG9SM1NudERPdnh2SnY3Vm1J?oc=5",
+     "published": "2026-12-17T11:40+00:00",
+     "summary": "Apoio à compra de casa no Luxemburgo sobe para 45 mil euros por pessoa e tem efeitos retroativos contacto.lu"
     },
     {
-     "title": "Eletricidade e gás mais caros em janeiro. Saiba quanto vai pagar",
-     "source": "Doutor Finanças",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlRIb29jSEl6MGhMc1VjRjF3d0dMRWtyWXcwTFdtTlpUaF91R0pkTWJMTWRkUWZZb3cySW96cUt0MUZwYzNfTFJLNWRxdUdLdkNjeUZkVlhza1hyeTZOTnVIejJNN2gyY1NNaDViaGkycG5nRWtyNkpReFdCNUVqdkVxLVl6YjVzNU9oVkRGX0M0SklKRTJ0QVZENC1oQTd3WndzeQ?oc=5",
-     "published": "2026-12-17T10:11+00:00",
-     "summary": "Eletricidade e gás mais caros em janeiro. Saiba quanto vai pagar Doutor Finanças"
+     "title": "Amarante entrega na 2.ª-feira 81 novas casas de arrendamento acessível",
+     "source": "Notícias ao Minuto",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1AzUzVORjRvNTJlSnl4S3NlU05YdHMzcDdNOEhOQUM2a2dJT2F2VUd5UGNHUlNSNmpkTnFfVnpqNm9yaVlNWm41NnVrUTl1OWhKMG9jNTdzWUhPbXpmdWU5YVpVa282Vy1IV1NabVg0TDlfRGl3Z3p3eTZFeXUxcGhiYzROVThpc1FWSHp2M0JaaF9lQmFFV1ZWelRtZGxpOTlkNWY2YlQ1YWZ1MlVRT1RSYU5FNDlNM1E?oc=5",
+     "published": "2026-12-17T11:32+00:00",
+     "summary": "Amarante entrega na 2.ª-feira 81 novas casas de arrendamento acessível Notícias ao Minuto"
     },
     {
-     "title": "PSP fez 17 detenções em operação para retirar pessoas que ocuparam prédio na rua dos Fanqueiros, em Lisboa",
-     "source": "Público",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUENiX3VORVVMNlNZdDY2VE9UWEFfdFYxYVRqaHpadHRLMl9ZazZ3a3FtclotTnpnRjVaT09Ic19DUlZSSEFyN0pUeWdfNFFzQkc0YTBVQ1NXVy01UjZLZk9ObW9iTmlQcnlpbEl5Q24tWWhOcHVZOWV2WGxaQnhwTHVRVWoxNWlhR1RPZlFqWkxXYmJCMTFaZXJVZDZhZ3FQMUJzMVViUzdENkR1V3paM3FDOGpkSTlDMDF5NXh0OWZaNERZbWM0bUNSNFNCQQ?oc=5",
-     "published": "2026-12-17T09:46+00:00",
-     "summary": "PSP fez 17 detenções em operação para retirar pessoas que ocuparam prédio na rua dos Fanqueiros, em Lisboa Público"
+     "title": "Empresa imobiliária vai oferecer um desconto de 8% aos compradores de habitação em Portugal",
+     "source": "The Portugal News",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGdBbXRDUXByZjRQSHVHWlVuSVc5VzhlNWpPNFdxWXJpal96UHVjVW1GRmVCTFJ3T3VkUlFsOU9ZRUQtOXRLbUY4N3hjRGFoaUY1NHV3SUpDdElJYzZheHgzUHEzaTRlcHZJY08tNmxoYVJzTXYzeXdVODVqUkc4b2MtN1NsX2dlWl9MR0R2VEVKSTR5TU9DYmtjVFRrXy1vd3JpbFgwNmpaRjFzRU41QUVoUGRQbm03aW1BU2JiRjJXNjhNT0ZrUE1vQ0hmbG5lQUF2OG5ybFdRWk1lQnFISjZnLVU3U3JM?oc=5",
+     "published": "2026-12-17T11:26+00:00",
+     "summary": "Empresa imobiliária vai oferecer um desconto de 8% aos compradores de habitação em Portugal The Portugal News"
     },
     {
      "title": "Mexico City extends rent cap to new tenancies",
@@ -410,18 +450,25 @@
   "immigration_tax": {
    "items": [
     {
-     "title": "Francisco Gomes associa crise da habitação à imigração e exige política de remigração",
-     "source": "dnoticias.pt",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEFCSndFUWp3VUlqS0d1dm45UmRyR2JrZXlFMVVsMUhKbVo4QlFuQUx1cTk5LVJWQ0xSSEFNUDB3cUVDVnphamVtVjhPTTBPeGs2TUkwazZFY3YxWFUxUDQ5UktlMnZtVnlUUllFTFFYdDJOYWEwUkx3WXRRR2NseFZ6RGpZRFdsajgtVUhpYU1hbzJfN3IyUGVnM1NDbk02Wm1rY1NCT1RNd2UwU29icHFpRkQxVnAxZHVTZ2Q3Vy1xOWk4ZjVBcw?oc=5",
-     "published": "2026-12-17T08:51+00:00",
-     "summary": "Francisco Gomes associa crise da habitação à imigração e exige política de remigração dnoticias.pt"
+     "title": "Ex-combatente recebeu 103 euros de suplemento na reforma e teve de descontar para o IRS: é legal?",
+     "source": "Postal do Algarve",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWXlxRXZvdnExNjhoZi1jZ3R3bURuXzVsNDdYUy1samYtZ0JGSGJvRXZ1T0FZX3RFSDRKWndkLV9OUjRKWXZnbml5b1k3Z0s1WDJyc1Rxazl3TjJ0OFAyN3YwXzlfME4tZG5ScEFLZ1VUR3kzTWE4MkRfMTVaRlBSa3BXbUtPX3BPMUhyWjdpYlRwY01WR2FkUzZJY3FiYzFNMnZYSmktM0RBOGg0cnZ2bU1aYVVCTU15bXR3VmV4d0U?oc=5",
+     "published": "2026-12-17T11:35+00:00",
+     "summary": "Ex-combatente recebeu 103 euros de suplemento na reforma e teve de descontar para o IRS: é legal? Postal do Algarve"
     },
     {
-     "title": "Menos IRS, pensões reforçadas e abono de família a dobrar: \"prendas\" de Natal do Governo valem 920 milhões de euros",
-     "source": "Executive Digest",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRDlISHFXQng1TmtPMGN4MjhjMWdqU1ZxUmVPc0c4NzM3VUJNR2N1OXRvd0R1V1lGbGtsNkxDYm0zZnVaR3ZUclBKanJSMEdNZ21iVTNteV9HVF8yYS1nT0RYakdITWR3amFDa2p1eVcwOEVrdVhpU1k4SGhvcGtjbjVxV2Q1cHd0ZVRPaENRN19MU1dfcDZmUkxrX3hvMDNkS09PRmVvS0cwaVNzaUhBY0U3QWpEcnlIc1VKTzNjWm1nYXlJWGlqdG50ZXRxVVU2RWJiUGNabThMTU1l?oc=5",
-     "published": "2026-12-17T08:47+00:00",
-     "summary": "Menos IRS, pensões reforçadas e abono de família a dobrar: \"prendas\" de Natal do Governo valem 920 milhões de euros Executive Digest"
+     "title": "7 políticos de esquerda lucram com imigração em massa",
+     "source": "Instituto Plinio Corrêa de Oliveira",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNLXRWX2FlZTNUbTFkTld3N3AyUE1OQnExTllYOUhMQUdHOVdBY1M3cy1KU0tMQjg3Q2FTcG5PaFl3WjVHM3JRQTlZZDkwb2FpNk9RWHlfM18yY0JrRHkwUU9SMThHbkJRc216QkFVOA?oc=5",
+     "published": "2026-12-17T11:12+00:00",
+     "summary": "7 políticos de esquerda lucram com imigração em massa Instituto Plinio Corrêa de Oliveira"
+    },
+    {
+     "title": "Vendeu a casa e quer comprar uma em ruínas? Fisco recua e admite isenção de mais-valias em IRS",
+     "source": "Postal do Algarve",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWERUblBvWHFzUTA4QzhER1JKWEh4dDc1cUloakdQdmc2OWpVbmk4RVQ3YzJKV2FEUmVTdG1RTEpXaUhCczNCZDhOQjJwYi1QQ0tBbGYwR1VVOFM3MXdQY0FoVHdyb0ZmUmRyd2RVQ0x0NEVsTG53ZVBuMk1sN3NKSGdXSHRZUDRNejR1VG1fODlRYTBCX1ROX1ZrVC1wcENpS0Q1djhHUzdfdEFnOUYxR2dMd1pzaTZCc0FYV09B?oc=5",
+     "published": "2026-12-17T10:35+00:00",
+     "summary": "Vendeu a casa e quer comprar uma em ruínas? Fisco recua e admite isenção de mais-valias em IRS Postal do Algarve"
     },
     {
      "title": "Turkey’s Investor Residence Permit Should Accept Dollar and Euro Deposits",
@@ -429,13 +476,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa1hOZnY2MVJKZU1VeHZObnVabWFIVFhERmtDWUwzY2JwdDJWTDNmUzl6bUx5WHBXMU1YbXdSVHo0TTlwSlhNYTY0bXhuc2UzSkl6a0Z1cEZONmN3US1xNFg1REhITjNQXzExbUlFX0hzTk1LN3pvejRwdVc1cEJScFFjbGJDMWdyTC1nN3E4QnVSMXZRdDBzUTBVYU15TjRXMm9veWhkWDZPdw?oc=5",
      "published": "2026-12-17T08:34+00:00",
      "summary": "Turkey’s Investor Residence Permit Should Accept Dollar and Euro Deposits IMI Daily"
-    },
-    {
-     "title": "Isenção de IRS nas mais-valias pode gerar riscos",
-     "source": "Casa Sapo",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnZ0bG5yYTczY3RkRi1fak9jTWM3UXVTN3hhZ2hkYk03NjI3N3dlcTdFZS0yckVXM0tVeG5jYk1GOFRVUlV2MkY2dnZQd3BCZHZLSko2RTlxdmYtVVRIdXpHMnNMZ09fbVVUX1RpbGg2akxzc1RvR29zRktfQ1RYMmJXc0l5TnpWNGtGbmZtcnBOZw?oc=5",
-     "published": "2026-12-17T08:30+00:00",
-     "summary": "Isenção de IRS nas mais-valias pode gerar riscos Casa Sapo"
     },
     {
      "title": "Retiring in Spain as an American: 2026 guide",
@@ -504,52 +544,59 @@
   "labs": {
    "items": [
     {
-     "title": "Anthropic's zany in-house math genius is really annoying other mathematicians",
-     "source": "Business Insider",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0dPcjFXaFA5MkYxRDlZVWhqblNxTW9pdVJuRjNBbXF4ZDVkcHBJQ2lIUGNjSVNRRHZrVVNicVk5UFN6emRLQTE3QXpERnUzUF80QXRKTVB2V3JKY2xUcmFsMjBydGY0aTJ5UGRHM1p1c0ptUE1KN2VfLWZNYWF2aExlb1FDdjhMalNlZlpWMmxYbU1IY3c?oc=5",
-     "published": "2026-12-17T10:16+00:00",
-     "summary": "Anthropic's zany in-house math genius is really annoying other mathematicians Business Insider"
+     "title": "Anthropic Stock: How It Kickstarted Another AI Rally as Sandisk and Marvell Rise",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYmpLNkxkdFFncjRJYzJPN0tQSkRHQ0dMRU9FU3c2Vk1QbUgwalpSbnlrTTRVRHhuM2hLRDFVVzdtS0o1S3NRaVVsVHFBeUU1RWp1bkFmUEhpanpRbmY2dDZ0TzBLRF93d0ZxekRUcFNVOUFCVUx4MEJwZXQyY0I0a3Z6c21XQno5SHc?oc=5",
+     "published": "2026-12-17T11:44+00:00",
+     "summary": "Anthropic Stock: How It Kickstarted Another AI Rally as Sandisk and Marvell Rise Barron's"
     },
     {
-     "title": "Anthropic seeks $17 billion financing to buy Nvidia AI chips",
-     "source": "AzerNews",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zTnQtUnBnREVCTmZNVXJqcU1KMXU4OFNQZkJFZ1dtLW1fa2h5WUowcHRGMWxtamM5UXV3R1ZXUG5aWWNCekc1T0lvdkEzdGxEeDRnNg?oc=5",
-     "published": "2026-12-17T10:09+00:00",
-     "summary": "Anthropic seeks $17 billion financing to buy Nvidia AI chips AzerNews"
-    },
-    {
-     "title": "OpenAI’s GPT-6.3 Astra reportedly reconstructs shredded documents, stirring privacy fears",
-     "source": "Crypto Briefing",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iNW9yaVZscVl6MUZCUEctMTBfY29vem1KYUxNeXdmaGo2SjBqSjBUZlFoazc1dmk0TG9zTUZTYnRzOFlFeHhPa21UX1NQV0NRNFAtXzI1YTdJRXpMYV85WF9TdkJGeXlUU0JkeEFmeWgtZUlhS1V2RzkzUktCU1k?oc=5",
-     "published": "2026-12-17T10:06+00:00",
-     "summary": "OpenAI’s GPT-6.3 Astra reportedly reconstructs shredded documents, stirring privacy fears Crypto Briefing"
-    },
-    {
-     "title": "Prediction: Wall Street's Largest-Ever IPO, Anthropic, Will Plunge to This Share Price in 2027",
+     "title": "Anthropic Joins the Nasdaq-100 Before the End of the Year. History Says This Is What Happens Next.",
      "source": "The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcEFRd0FNQkF0eEI3djhpb1FGYXdLQm4tNThKVXRnUkVFSVFDN01qUnRTRm5LbFhjNWhwcXlyZEpUcUdkSFhhenk1U2lCalZKaXZFOWNKVVpINXkweGk0WXR3bFllMjhydnBUVXN3VG5SdUlDWkE4MlVES0pGTExDWExuUjRjbk14MWE5VXhubE43N3U2NE5kTndMWkpvTThyNmlYUmtfbVdvRExiUGxtM3MtODB0MDdrdWpPWVlOMU43RDJxMXotRGF3MlU?oc=5",
-     "published": "2026-12-17T10:04+00:00",
-     "summary": "Prediction: Wall Street's Largest-Ever IPO, Anthropic, Will Plunge to This Share Price in 2027 The Motley Fool"
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbndJaHJ2NUhURGVKQkV0c09OSklGRGVqaEZuUk8ydjlwaDFCX2xJSVVOWUhCNm9nOTctSmtacXRHeGpkNlZWZzh4eGQ2UFJoMmZWNUdaQVFSSTVOUXZLbzM2YVdNaDZsay15c093MXltQ0p4dmQ1YjdIcVFFRUpnUHZKWkRLTmo1VkhZWF9PWXc0UjdSRk9fMFBtTGFvTXNJd0d2aXp6Skg0aTJERzBQeVkzYXh5Zzl5VW01NnhGVGNBUmxpME9LQ1lteTRwY3dPTy1vWUxB?oc=5",
+     "published": "2026-12-17T11:32+00:00",
+     "summary": "Anthropic Joins the Nasdaq-100 Before the End of the Year. History Says This Is What Happens Next. The Motley Fool"
     },
     {
-     "title": "OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents",
-     "source": "Deccan Chronicle",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSU84OXNzWVFMVmJhSjM1TE85RHhMdmFOakpieFhla0REcUl1emhXLXN2WkIwLXRORjhkelh1bUViTy1CMEdtbVhqU0hqRlpsRlQyajZrdTNiRUVNSEVkOVFHWGduR0tnSExDYkRMbjc3dmNNdS1ZUm8zeDFwd3NQc25pZUdOM2FUT01LTkQtUzZ2TGFUYUpEZE16WU1CTTI2R19KdDI1X2ZPU0Zl0gGyAUFVX3lxTFBSYVB4S0FlRUg1Sl9xNFlLZUs4eHY3MGUyWGlMdEU4bGo3bU5IdkJ5dDlvaHRCS2xoT2dvQS1RZnFlQ0FNa19nQmI4VHQzZU1zV3J3VVk1QU1mRDR5aFVqaVN3Y05iMWRObEx4X3VaUE12bzVwTkF2NVNpUkNfS1NQazlaYkVoRnZCR1FoY1FLaDNQRG13b19XdXRLZ19hZlhpTENETmdDQmw2OG1rZ01LX2c?oc=5",
-     "published": "2026-12-17T09:44+00:00",
-     "summary": "OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents Deccan Chronicle"
+     "title": "Anthropic and Arm Extend AI Agent Control of Physical Devices to Sensor Chips and Robot Fleets",
+     "source": "Tech Times",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeW1sWThEeURwbWNXNVNST0xhX0pfLVQyRmx0T1B1dWZpeThGbVJjSG1HTU15QXpTeEdQR1NLeFRhR2pyUEk5QUNsdjJEOU00UlJGemVSSE9sOFRLTGpEMVZ3UGNYS3k4OURLbGdPRTdjczhmaG5vbXJ4OUJtXzVEX3dPdFU4aFlUd3ZQUlVHdGJSX3p5LVVmSUdyMjFBZjJRNWMyYzZfTjNNN3M5V3V3dnFSUUVKVHhhSUxoVVMzRElRWWU0bXVPQWdWSXota1U4?oc=5",
+     "published": "2026-12-17T11:22+00:00",
+     "summary": "Anthropic and Arm Extend AI Agent Control of Physical Devices to Sensor Chips and Robot Fleets Tech Times"
     },
     {
-     "title": "OpenAI Appoints Nitin Nair To Lead Agency Partnerships For ChatGPT Ads In India",
-     "source": "BW Marketing World",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeWE3UlpPbjlKbHRPN1FXRFVITE5TNTBzLWpGMl9sYnlCSXVYZkxWeWNydHZneVRBTHE2TW0tRmJ4aTdJaFNnc0xxcm93S2l4MXVCWTBkWkR1Q0s4WjZxQ3lwam1rQzBZc29lbDdKWFR6QkRjdDZCRjhPenYtRHR2ckEzOFNubE0tb3lJanlJNEQwMEdEci0xRDFNYjdTX3doOHN5eEtyTzVGcWV1Z3BmeGpiY2tBT2xkT0VnTTJleEhUME43M1E?oc=5",
-     "published": "2026-12-17T09:41+00:00",
-     "summary": "OpenAI Appoints Nitin Nair To Lead Agency Partnerships For ChatGPT Ads In India BW Marketing World"
+     "title": "GPT-6.3 Astra Reconstructs Shredded Documents, Detects Hidden Dice Under A Cup: Viral Videos",
+     "source": "NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUXNmSUhxZUtfbGVSYjk1dDlTc0tJbWdGbnVMd1dIeFB0OGY2cmg5YmYwdF9EOE82aVpULW5lV0ZBbzRqNk45MXV6LW5rcU5tbnhyMGFUdjJaOHNFaXpMVkJCdW1RRmx2bVNSUlFTbXo3WE84ZHZ4UkkyWHVTbno3ZWRPWmxBYnZTSkhBU180aGJ4LV9zQ0dyRXF5OFJibnJCVjVmbU9uZWZtSU1xdlVzRzRnejh4UHVLVWpZNHFNWmppbXd6RllLcHo4RVg4LXhLb3g4?oc=5",
+     "published": "2026-12-17T10:46+00:00",
+     "summary": "GPT-6.3 Astra Reconstructs Shredded Documents, Detects Hidden Dice Under A Cup: Viral Videos NDTV Profit"
+    },
+    {
+     "title": "An AI That Thinks While It Hacks: OpenAI Shows A New Kind Of Attack",
+     "source": "NDTV",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmtNaGFwVm40QmgyLUk0R250Nko3S3JvS3p5aTNZcjYwQ0JYQVl0dEk3Yll0a2lhQzR3enVBQ2ZUNTdnRTR6emJLdWdzYlZqaTVRT0toVVZnX1haMVpOeGg5bkVkT1dvbE1xZ24wQTFjaFpMcWtrajRMb3hTUnZUTV95S1ZZeG80X1ltdjhnVmlEMnEzVkR5aHZFRFJETUM0djV4cXlkNUdpSnB0b0dqZXVsTDFDcXA1SG9aRdIBxAFBVV95cUxQeFNXU3pTdVc1bXVBX21mREpKOEJkbTdEbGZRenVicGM5WWx3TjFfN1dFcTczclVkUEdaRXBlZmI4bmZ2ZWxYM0FVa3ByNzZYUl8tR1JWb1BVb3piTXU1S3hDN2MtNExUckFZd1kyTlBOejVPNGtFVVdlTVI0dDltYnUzYWlwTW51Z25zX1Y4MThJVlRpR1luZG1ZTjJUUkJ4X1JhN25taTUyT0luRXI3eTVFckxUYk56eTBhOUFLMTUzUVJo?oc=5",
+     "published": "2026-12-17T10:44+00:00",
+     "summary": "An AI That Thinks While It Hacks: OpenAI Shows A New Kind Of Attack NDTV"
+    },
+    {
+     "title": "Dow Jones Tests ChatGPT Ads to Win New Subscribers",
+     "source": "https://www.thekeyword.co/",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93RWJHX3JGZVFxdEZLdlhvMGY0dlpXNjFwWUlOSHUzNWFFTGRROVE1VmpkdWlBWkNvNnlTaWJZeEFuN05acGphQ2tYY2ZDblBNTVd1dzVSWUR6cFpqUEtsQkN1VDJGZWF6?oc=5",
+     "published": "2026-12-17T10:35+00:00",
+     "summary": "Dow Jones Tests ChatGPT Ads to Win New Subscribers https://www.thekeyword.co/"
     }
    ],
    "failed_feeds": []
   },
   "software": {
    "items": [
+    {
+     "title": "dartpad-v0.2.2",
+     "source": "Dart",
+     "link": "https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.2",
+     "published": "2026-12-17T11:32+00:00",
+     "summary": "Publish dartpad version 0.2.2"
+    },
     {
      "title": "Chrome for Android Update",
      "source": "Chrome",
@@ -563,13 +610,6 @@
      "link": "http://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_0238121502.html",
      "published": "2026-12-16T10:51-08:00",
      "summary": "The Stable channel has been updated to 160.0.8195.44/.45 for Windows , Mac as part of our early stable release to a small percentage of users. A full list of changes in this build is available in the log . You can find…"
-    },
-    {
-     "title": "_fe_analyzer_shared-v112.0.0",
-     "source": "Dart",
-     "link": "https://github.com/dart-lang/sdk/releases/tag/_fe_analyzer_shared-v112.0.0",
-     "published": "2026-12-16T01:38+00:00",
-     "summary": "Publish _fe_analyzer_shared version 112.0.0"
     },
     {
      "title": "Extended Stable Update for Desktop",
