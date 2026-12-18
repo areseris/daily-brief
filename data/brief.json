@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-18",
  "weekday": "Friday",
- "generated_at_lisbon": "2026-12-18T10:00:14+00:00",
+ "generated_at_lisbon": "2026-12-18T11:28:59+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,9 +13,9 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,196.60</td><td class=\"n\"><span class=\"up\">+3.19%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,420.18</td><td class=\"n\"><span class=\"up\">+4.14%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">48,973.79</td><td class=\"n\"><span class=\"up\">+2.21%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,244.50</td><td class=\"n\"><span class=\"up\">+0.67%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">27,539.00</td><td class=\"n\"><span class=\"up\">+0.56%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">49,358.00</td><td class=\"n\"><span class=\"up\">+0.79%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0730</td><td class=\"n\"><span class=\"up\">+0.54%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-17 session; futures and FX vs previous close.</div>",
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,196.60</td><td class=\"n\"><span class=\"up\">+3.19%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,420.18</td><td class=\"n\"><span class=\"up\">+4.14%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">48,973.79</td><td class=\"n\"><span class=\"up\">+2.21%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,246.00</td><td class=\"n\"><span class=\"up\">+0.69%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">27,542.00</td><td class=\"n\"><span class=\"up\">+0.57%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">49,386.00</td><td class=\"n\"><span class=\"up\">+0.85%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0718</td><td class=\"n\"><span class=\"up\">+0.44%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-17 session; futures and FX vs previous close.</div>",
   "weather": "<div class=\"mv\"><b>Today</b>: Light showers, 14–16°C, rain 90% (2.5 mm), wind 22 km/h W (gusts 40). Sun 07:50–17:16.</div><div class=\"mv\"><b>Tomorrow</b>: Light showers, 11–16°C, rain 95% (6.2 mm), wind 34 km/h W (gusts 67). Sun 07:51–17:16.</div><div class=\"mv\"><b>IPMA Red: Agitação Marítima</b> (2026-12-19T15:00:00 to 2026-12-20T15:00:00) Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima.</div><div class=\"mv\"><b>IPMA Orange: Agitação Marítima</b> (2026-12-19T12:00:00 to 2026-12-19T15:00:00) Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.</div><div class=\"mv\"><b>IPMA Orange: Agitação Marítima</b> (2026-12-20T15:00:00 to 2026-12-21T00:00:00) Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-18T12:00:00 to 2026-12-19T12:00:00) Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.</div><div class=\"mv\"><b>IPMA Yellow: Vento</b> (2026-12-19T12:00:00 to 2026-12-19T21:00:00) Vento forte do quadrante oeste, com rajadas até 80 km/h no litoral.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-21T00:00:00 to 2026-12-21T06:00:00) Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.</div>",
-  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"up\">+20.76%</span> $16.87 — <!--CAUSE:ARQQ--> <a href=\"https://app.moby.co/home/research/tools/earningsCalendar/earnings-arqit-quantum-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&amp;utm_medium=rss\">Moby</a></div><div class=\"mv\"><b>GEMI</b> <span class=\"up\">+19.00%</span> $1.19 — <!--CAUSE:GEMI--> <a href=\"https://247wallst.com/investing/cryptocurrency/2026/12/17/why-is-a-senator-asking-ripple-about-its-donation-to-trumps-ballroom/\">24/7 Wall St.</a></div><div class=\"mv\"><b>BMNR</b> <span class=\"up\">+17.35%</span> $12.51 — <!--CAUSE:BMNR--> <a href=\"https://finance.yahoo.com/markets/crypto/articles/bitmine-bmnr-suddenly-making-big-024714993.html\">Insider Monkey</a></div><div class=\"mv\"><b>HOOD</b> <span class=\"up\">+12.12%</span> $72.43 — <!--CAUSE:HOOD--> <a href=\"https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-btc-reclaims-45000-mstr-hood-asst-stocks-rally-price-target/cNddIveRaP2\">Stocktwits</a></div><div class=\"mv\"><b>NVDA</b> <span class=\"up\">+11.75%</span> $137.77 — <!--CAUSE:NVDA--> <a href=\"https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html\">Yahoo Finance Video</a></div><div class=\"mv\"><b>BE</b> <span class=\"up\">+10.51%</span> $212.21 — <!--CAUSE:BE--> <a href=\"https://247wallst.com/investing/2026/12/17/bloom-energy-is-up-146-this-year-and-jumped-another-11-today-can-be-stock-hit-250-by-the-end-of-2027/\">24/7 Wall St.</a></div><div class=\"mv\"><b>ETHA</b> <span class=\"up\">+10.17%</span> $33.69 — <!--CAUSE:ETHA--> <a href=\"https://www.trefis.com/stock/ibit/articles/635609/every-big-bitcoin-fall-bottomed-by-day-406-ibit-hit-a-low-on-day-436/2026-12-17\">Trefis</a></div><div class=\"mv\"><b>DDOG</b> <span class=\"up\">+8.01%</span> $201.23 — <!--CAUSE:DDOG--> <a href=\"https://finance.yahoo.com/technology/articles/oracle-servicenow-snowflake-among-mizuhos-164353466.html\">GuruFocus.com</a></div><div class=\"mv\"><b>RGTI</b> <span class=\"up\">+7.97%</span> $11.25 — <!--CAUSE:RGTI--> <a href=\"https://247wallst.com/investing/2026/12/17/rigetti-computing-is-still-down-50-this-year-despite-a-6-gain-today-alongside-ionq-can-rgti-stock-hit-14-by-the-end-of-2027/\">24/7 Wall St.</a></div><div class=\"mv\"><b>AVGO</b> <span class=\"up\">+7.87%</span> $389.05 — <!--CAUSE:AVGO--> <a href=\"https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html\">Yahoo Finance</a></div><div class=\"mv\"><b>PWR</b> <span class=\"up\">+7.67%</span> $652.51 — <!--CAUSE:PWR--> <a href=\"https://www.tikr.com/blog/ge-vernova-rises-5-eaton-up-5-as-anthropic-seeks-17-billion-loan-for-nvidia-chips?ref=yahoofinance&amp;tlnk=yf-261217-cm2r6cj5\">TIKR</a></div><div class=\"mv\"><b>ANET</b> <span class=\"up\">+7.62%</span> $219.67 — <!--CAUSE:ANET--> <a href=\"https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&amp;yptr=yahoo\">Investor&#x27;s Business Daily</a></div><div class=\"mv\"><b>KLAC</b> <span class=\"up\">+7.37%</span> $151.30 — <!--CAUSE:KLAC--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/kla-klac-stock-focus-133-181101379.html\">Simply Wall St.</a></div><div class=\"mv\"><b>DOCN</b> <span class=\"up\">+7.29%</span> $83.75 — <!--CAUSE:DOCN--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/hubs-vs-docn-stock-value-154004394.html\">Zacks</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"up\">+7.25%</span> $9.32 — <!--CAUSE:QBTS--> <a href=\"https://247wallst.com/investing/2026/12/17/rigetti-computing-is-still-down-50-this-year-despite-a-6-gain-today-alongside-ionq-can-rgti-stock-hit-14-by-the-end-of-2027/\">24/7 Wall St.</a></div><div class=\"mv\"><b>MU</b> <span class=\"up\">+7.24%</span> $859.81 — <!--CAUSE:MU--> <a href=\"https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html\">Yahoo Finance</a></div><div class=\"mv\"><b>ORCL</b> <span class=\"up\">+6.75%</span> $120.01 — <!--CAUSE:ORCL--> <a href=\"https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html\">Yahoo Finance Video</a></div><div class=\"mv\"><b>APO</b> <span class=\"up\">+6.57%</span> $113.34 — <!--CAUSE:APO--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/apollo-stock-ai-financing-wave-231928391.html\">Simply Wall St.</a></div><div class=\"mv\"><b>CEG</b> <span class=\"up\">+6.36%</span> $268.03 — <!--CAUSE:CEG--> <a href=\"https://247wallst.com/investing/2026/12/17/grandmas-safe-utility-stocks-became-ai-rocket-ships-now-theyre-falling-like-them-too/\">24/7 Wall St.</a></div><div class=\"mv\"><b>RKLB</b> <span class=\"up\">+5.50%</span> $56.75 — <!--CAUSE:RKLB--> <a href=\"https://stocktwits.com/news-articles/markets/equity/spcx-outruns-pl-rklb-cant-catch-asts-week-space-race-yss-trails-by-a-mile/cNddXkdRaPi\">Stocktwits</a></div><div class=\"mv\"><b>CCJ</b> <span class=\"up\">+5.49%</span> $67.82 — <!--CAUSE:CCJ--> <a href=\"https://247wallst.com/investing/2026/12/17/on-this-day-in-1938-otto-hahn-split-the-uranium-atom-and-released-100-million-times-the-energy-of-burning-carbon-but-the-stocks-built-on-that-discovery-are-down-as-much-as-81-in-2026/\">24/7 Wall St.</a></div><div class=\"mv\"><b>QTUM</b> <span class=\"up\">+5.35%</span> $131.44 — <!--CAUSE:QTUM--> <a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YdUZZWF9rU3JOVUd1MHk2OVgwRDBBSGdWN1RtejZqNVBOMElWWTNNZnVOaEhieVhMWjh4XzJ6Z0tNUDB2YjUzNXZnbXFxZDhnZ3Rz?oc=5\">Yahoo! Finance Canada</a></div><div class=\"mv\"><b>VGT</b> <span class=\"up\">+5.29%</span> $107.09 — <!--CAUSE:VGT--> <a href=\"https://247wallst.com/investing/2026/12/17/63-year-olds-who-want-to-retire-soon-have-to-solve-their-2600-palantir-problem-first/\">24/7 Wall St.</a></div><div class=\"mv\"><b>GOOGL</b> <span class=\"up\">+5.23%</span> $279.92 — <!--CAUSE:GOOGL--> <a href=\"https://www.fool.com/investing/2026/12/18/not-nvidia-not-alphabet-ai-stock-buy-with-usd5000-before-2027-broadcom/\">Motley Fool</a></div><div class=\"mv\"><b>ETN</b> <span class=\"up\">+5.22%</span> $331.68 — <!--CAUSE:ETN--> <a href=\"https://www.tikr.com/blog/ge-vernova-rises-5-eaton-up-5-as-anthropic-seeks-17-billion-loan-for-nvidia-chips?ref=yahoofinance&amp;tlnk=yf-261217-cm2r6cj5\">TIKR</a></div><div class=\"mv\"><b>IBIT</b> <span class=\"up\">+5.21%</span> $26.05 — <!--CAUSE:IBIT--> <a href=\"https://www.trefis.com/stock/ibit/articles/635609/every-big-bitcoin-fall-bottomed-by-day-406-ibit-hit-a-low-on-day-436/2026-12-17\">Trefis</a></div><div class=\"mv\"><b>VRT</b> <span class=\"up\">+5.08%</span> $190.33 — <!--CAUSE:VRT--> <a href=\"https://www.tikr.com/blog/nebius-soars-10-as-anthropics-17-billion-chip-loan-talks-lift-neoclouds?ref=yahoofinance&amp;tlnk=yf-261217-4rm7gv4c\">TIKR</a></div><div class=\"mv\"><b>NET</b> <span class=\"up\">+5.03%</span> $366.05 — <!--CAUSE:NET--> <a href=\"https://www.thestreet.com/technology/ibm-cloudflare-want-new-digital-locks-xdc-is-testing-5-designs\">TheStreet</a></div><div class=\"mv\"><b>ASML</b> <span class=\"up\">+5.02%</span> $1,396.20 — <!--CAUSE:ASML--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-knows-ship-014046949.html\">Insider Monkey</a></div><div class=\"mv\"><b>GEV</b> <span class=\"up\">+4.97%</span> $805.20 — <!--CAUSE:GEV--> <a href=\"https://www.barrons.com/articles/ge-vernova-stock-dividend-hike-energy-d94fb811?siteid=yhoof2&amp;yptr=yahoo\">Barrons.com</a></div><div class=\"mv\"><b>CAT</b> <span class=\"up\">+4.59%</span> $569.64 — <!--CAUSE:CAT--> <a href=\"https://www.barrons.com/advisor/articles/growth-stocks-value-stocks-investing-60c61def?siteid=yhoof2&amp;yptr=yahoo\">Barrons.com</a></div><div class=\"mv\"><b>SYM</b> <span class=\"up\">+4.17%</span> $32.72 — <!--CAUSE:SYM--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/ingm-vs-sym-stock-better-154003483.html\">Zacks</a></div><div class=\"mv\"><b>SCCO</b> <span class=\"up\">+4.07%</span> $139.35 — <!--CAUSE:SCCO--> <a href=\"https://finance.yahoo.com/markets/commodities/articles/fcx-vs-scco-copper-mining-120500663.html\">Zacks</a></div><div class=\"mv\"><b>MDB</b> <span class=\"up\">+4.05%</span> $269.76 — <!--CAUSE:MDB--> <a href=\"https://finance.yahoo.com/technology/ai/articles/citi-names-preferred-software-picks-181530414.html\">Investing.com</a></div>"
+  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"up\">+20.76%</span> $16.87 — <!--CAUSE:ARQQ--> <a href=\"https://app.moby.co/home/research/tools/earningsCalendar/earnings-arqit-quantum-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&amp;utm_medium=rss\">Moby</a></div><div class=\"mv\"><b>GEMI</b> <span class=\"up\">+19.00%</span> $1.19 — <!--CAUSE:GEMI--> <a href=\"https://247wallst.com/investing/cryptocurrency/2026/12/17/why-is-a-senator-asking-ripple-about-its-donation-to-trumps-ballroom/\">24/7 Wall St.</a></div><div class=\"mv\"><b>BMNR</b> <span class=\"up\">+17.35%</span> $12.51 — <!--CAUSE:BMNR--> <a href=\"https://finance.yahoo.com/markets/crypto/articles/bitmine-bmnr-suddenly-making-big-024714993.html\">Insider Monkey</a></div><div class=\"mv\"><b>HOOD</b> <span class=\"up\">+12.12%</span> $72.43 — <!--CAUSE:HOOD--> <a href=\"https://www.barrons.com/articles/robinhood-reddit-doordash-tax-loss-harvesting-stocks-f6b47c72?siteid=yhoof2&amp;yptr=yahoo\">Barrons.com</a></div><div class=\"mv\"><b>NVDA</b> <span class=\"up\">+11.75%</span> $137.77 — <!--CAUSE:NVDA--> <a href=\"https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html\">Yahoo Finance</a></div><div class=\"mv\"><b>BE</b> <span class=\"up\">+10.51%</span> $212.21 — <!--CAUSE:BE--> <a href=\"https://www.tikr.com/blog/ferc-clears-the-gas-pipeline-for-oracles-project-jupiter-thats-one-fewer-delay-for-oracles-ai-build?ref=yahoofinance&amp;tlnk=yf-261218-394pm3qx\">TIKR</a></div><div class=\"mv\"><b>ETHA</b> <span class=\"up\">+10.17%</span> $33.69 — <!--CAUSE:ETHA--> <a href=\"https://www.trefis.com/stock/ibit/articles/635609/every-big-bitcoin-fall-bottomed-by-day-406-ibit-hit-a-low-on-day-436/2026-12-17\">Trefis</a></div><div class=\"mv\"><b>DDOG</b> <span class=\"up\">+8.01%</span> $201.23 — <!--CAUSE:DDOG--> <a href=\"https://www.tikr.com/blog/datadog-is-still-down-31-from-its-high-why-mizuho-sees-37-upside?ref=yahoofinance&amp;tlnk=yf-261218-vj5wffm7\">TIKR</a></div><div class=\"mv\"><b>RGTI</b> <span class=\"up\">+7.97%</span> $11.25 — <!--CAUSE:RGTI--> <a href=\"https://247wallst.com/investing/2026/12/17/rigetti-computing-is-still-down-50-this-year-despite-a-6-gain-today-alongside-ionq-can-rgti-stock-hit-14-by-the-end-of-2027/\">24/7 Wall St.</a></div><div class=\"mv\"><b>AVGO</b> <span class=\"up\">+7.87%</span> $389.05 — <!--CAUSE:AVGO--> <a href=\"https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html\">Yahoo Finance</a></div><div class=\"mv\"><b>PWR</b> <span class=\"up\">+7.67%</span> $652.51 — <!--CAUSE:PWR--> <a href=\"https://www.tikr.com/blog/ge-vernova-rises-5-eaton-up-5-as-anthropic-seeks-17-billion-loan-for-nvidia-chips?ref=yahoofinance&amp;tlnk=yf-261217-cm2r6cj5\">TIKR</a></div><div class=\"mv\"><b>ANET</b> <span class=\"up\">+7.62%</span> $219.67 — <!--CAUSE:ANET--> <a href=\"https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&amp;yptr=yahoo\">Investor&#x27;s Business Daily</a></div><div class=\"mv\"><b>KLAC</b> <span class=\"up\">+7.37%</span> $151.30 — <!--CAUSE:KLAC--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/kla-klac-stock-focus-133-181101379.html\">Simply Wall St.</a></div><div class=\"mv\"><b>DOCN</b> <span class=\"up\">+7.29%</span> $83.75 — <!--CAUSE:DOCN--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/hubs-vs-docn-stock-value-154004394.html\">Zacks</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"up\">+7.25%</span> $9.32 — <!--CAUSE:QBTS--> <a href=\"https://247wallst.com/investing/2026/12/17/rigetti-computing-is-still-down-50-this-year-despite-a-6-gain-today-alongside-ionq-can-rgti-stock-hit-14-by-the-end-of-2027/\">24/7 Wall St.</a></div><div class=\"mv\"><b>MU</b> <span class=\"up\">+7.24%</span> $859.81 — <!--CAUSE:MU--> <a href=\"https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html\">Yahoo Finance</a></div><div class=\"mv\"><b>ORCL</b> <span class=\"up\">+6.75%</span> $120.01 — <!--CAUSE:ORCL--> <a href=\"https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html\">Yahoo Finance Video</a></div><div class=\"mv\"><b>APO</b> <span class=\"up\">+6.57%</span> $113.34 — <!--CAUSE:APO--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/apollo-stock-ai-financing-wave-231928391.html\">Simply Wall St.</a></div><div class=\"mv\"><b>CEG</b> <span class=\"up\">+6.36%</span> $268.03 — <!--CAUSE:CEG--> <a href=\"https://247wallst.com/investing/2026/12/17/grandmas-safe-utility-stocks-became-ai-rocket-ships-now-theyre-falling-like-them-too/\">24/7 Wall St.</a></div><div class=\"mv\"><b>RKLB</b> <span class=\"up\">+5.50%</span> $56.75 — <!--CAUSE:RKLB--> <a href=\"https://stocktwits.com/news-articles/markets/equity/spcx-outruns-pl-rklb-cant-catch-asts-week-space-race-yss-trails-by-a-mile/cNddXkdRaPi\">Stocktwits</a></div><div class=\"mv\"><b>CCJ</b> <span class=\"up\">+5.49%</span> $67.82 — <!--CAUSE:CCJ--> <a href=\"https://247wallst.com/investing/2026/12/17/on-this-day-in-1938-otto-hahn-split-the-uranium-atom-and-released-100-million-times-the-energy-of-burning-carbon-but-the-stocks-built-on-that-discovery-are-down-as-much-as-81-in-2026/\">24/7 Wall St.</a></div><div class=\"mv\"><b>QTUM</b> <span class=\"up\">+5.35%</span> $131.44 — <!--CAUSE:QTUM--> <a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YdUZZWF9rU3JOVUd1MHk2OVgwRDBBSGdWN1RtejZqNVBOMElWWTNNZnVOaEhieVhMWjh4XzJ6Z0tNUDB2YjUzNXZnbXFxZDhnZ3Rz?oc=5\">Yahoo! Finance Canada</a></div><div class=\"mv\"><b>VGT</b> <span class=\"up\">+5.29%</span> $107.09 — <!--CAUSE:VGT--> <a href=\"https://247wallst.com/investing/2026/12/17/63-year-olds-who-want-to-retire-soon-have-to-solve-their-2600-palantir-problem-first/\">24/7 Wall St.</a></div><div class=\"mv\"><b>GOOGL</b> <span class=\"up\">+5.23%</span> $279.92 — <!--CAUSE:GOOGL--> <a href=\"https://247wallst.com/investing/2026/12/18/jim-cramer-says-wall-street-got-too-negative-on-oracle-as-the-stock-surged-10/\">24/7 Wall St.</a></div><div class=\"mv\"><b>ETN</b> <span class=\"up\">+5.22%</span> $331.68 — <!--CAUSE:ETN--> <a href=\"https://www.tikr.com/blog/ge-vernova-rises-5-eaton-up-5-as-anthropic-seeks-17-billion-loan-for-nvidia-chips?ref=yahoofinance&amp;tlnk=yf-261217-cm2r6cj5\">TIKR</a></div><div class=\"mv\"><b>IBIT</b> <span class=\"up\">+5.21%</span> $26.05 — <!--CAUSE:IBIT--> <a href=\"https://www.trefis.com/stock/ibit/articles/635609/every-big-bitcoin-fall-bottomed-by-day-406-ibit-hit-a-low-on-day-436/2026-12-17\">Trefis</a></div><div class=\"mv\"><b>VRT</b> <span class=\"up\">+5.08%</span> $190.33 — <!--CAUSE:VRT--> <a href=\"https://www.tikr.com/blog/aws-will-end-up-over-1-trillion-in-annual-revenue-says-amazon-ceo-andy-jassy-thats-more-than-5x-today?ref=yahoofinance&amp;tlnk=yf-261218-4mrh9x38\">TIKR</a></div><div class=\"mv\"><b>NET</b> <span class=\"up\">+5.03%</span> $366.05 — <!--CAUSE:NET--> <a href=\"https://www.thestreet.com/technology/ibm-cloudflare-want-new-digital-locks-xdc-is-testing-5-designs\">TheStreet</a></div><div class=\"mv\"><b>ASML</b> <span class=\"up\">+5.02%</span> $1,396.20 — <!--CAUSE:ASML--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-knows-ship-014046949.html\">Insider Monkey</a></div><div class=\"mv\"><b>GEV</b> <span class=\"up\">+4.97%</span> $805.20 — <!--CAUSE:GEV--> <a href=\"https://www.barrons.com/articles/ge-vernova-stock-dividend-hike-energy-d94fb811?siteid=yhoof2&amp;yptr=yahoo\">Barrons.com</a></div><div class=\"mv\"><b>CAT</b> <span class=\"up\">+4.59%</span> $569.64 — <!--CAUSE:CAT--> <a href=\"https://www.barrons.com/advisor/articles/growth-stocks-value-stocks-investing-60c61def?siteid=yhoof2&amp;yptr=yahoo\">Barrons.com</a></div><div class=\"mv\"><b>SYM</b> <span class=\"up\">+4.17%</span> $32.72 — <!--CAUSE:SYM--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/ingm-vs-sym-stock-better-154003483.html\">Zacks</a></div><div class=\"mv\"><b>SCCO</b> <span class=\"up\">+4.07%</span> $139.35 — <!--CAUSE:SCCO--> <a href=\"https://finance.yahoo.com/markets/commodities/articles/fcx-vs-scco-copper-mining-120500663.html\">Zacks</a></div><div class=\"mv\"><b>MDB</b> <span class=\"up\">+4.05%</span> $269.76 — <!--CAUSE:MDB--> <a href=\"https://finance.yahoo.com/technology/ai/articles/citi-names-preferred-software-picks-181530414.html\">Investing.com</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-17",
@@ -84,6 +84,12 @@
    ],
    "HOOD": [
     {
+     "title": "Reddit and 5 More Tax-Loss Selling Victims to Buy Now",
+     "source": "Barrons.com",
+     "link": "https://www.barrons.com/articles/robinhood-reddit-doordash-tax-loss-harvesting-stocks-f6b47c72?siteid=yhoof2&yptr=yahoo",
+     "published": "2026-12-18T10:00+00:00"
+    },
+    {
      "title": "MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks",
      "source": "Stocktwits",
      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-btc-reclaims-45000-mstr-hood-asst-stocks-rally-price-target/cNddIveRaP2",
@@ -94,15 +100,15 @@
      "source": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/article/is-robinhood-a-bank-now-what-its-new-charter-bid-would--and-wouldnt-do--for-your-money-190211033.html",
      "published": "2026-12-17T19:02+00:00"
-    },
-    {
-     "title": "Exchanges move coins off exposed keys, Ethereum's Drake warns of a worse attack",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/exchanges-move-coins-off-exposed-keys-ethereums-drake-warns-of-a-worse-attack-165223846.html",
-     "published": "2026-12-17T16:52+00:00"
     }
    ],
    "NVDA": [
+    {
+     "title": "The stock market just staged a monster rally. Don't believe the hype",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html",
+     "published": "2026-12-18T10:49+00:00"
+    },
     {
      "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
      "source": "Yahoo Finance Video",
@@ -114,15 +120,15 @@
      "source": "Yahoo Finance Video",
      "link": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html",
      "published": "2026-12-17T22:09+00:00"
-    },
-    {
-     "title": "The AI trade is back as funding fears ease",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html",
-     "published": "2026-12-17T21:26+00:00"
     }
    ],
    "BE": [
+    {
+     "title": "FERC Clears the Gas Pipeline for Oracle’s Project Jupiter. That’s One Fewer Delay for Oracle’s AI Build",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/ferc-clears-the-gas-pipeline-for-oracles-project-jupiter-thats-one-fewer-delay-for-oracles-ai-build?ref=yahoofinance&tlnk=yf-261218-394pm3qx",
+     "published": "2026-12-18T10:42+00:00"
+    },
     {
      "title": "Bloom Energy Is Up 146% This Year and Jumped Another 11% Today. Can BE Stock Hit $250 by the End of 2027?",
      "source": "24/7 Wall St.",
@@ -134,12 +140,6 @@
      "source": "Barrons.com",
      "link": "https://www.barrons.com/articles/anthropic-stock-sandisk-marvell-ai-rally-2db54935?siteid=yhoof2&yptr=yahoo",
      "published": "2026-12-17T18:24+00:00"
-    },
-    {
-     "title": "Bloom Energy Stocks Surge 10.67% After Fresh Upgrades Revive the AI Power Trade",
-     "source": "GuruFocus.com",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stocks-surge-10-175609115.html",
-     "published": "2026-12-17T17:56+00:00"
     }
    ],
    "ETHA": [
@@ -150,36 +150,30 @@
      "published": "2026-12-17T13:06+00:00"
     },
     {
-     "title": "ETHA Dec 2026 32.500 call (ETHA261218C00032500) Stock Price, News, Quote & History",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xLTVwUUZJS1lia2NGYmoyWF9VY0ROMW9KWk1QWGlVcFRfblpJdHlxc1VNa2xpd3N3NFJWaERXb05qTmowU1lLTVdkVk9hYkp3UTRpbl9uVlBPdWd6dUVwOXlvZVhyQQ?oc=5",
-     "published": "2026-12-17T12:02+00:00"
+     "title": "ETHA270108C00043000 interactive stock chart | ETHA Jan 2027 43.000 call stock",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TRk5UcE80UmZ0Nkl1QWpQS1pUTVBnNzRWclJXMUthY3dEUXByNjh2dEFKc2I3dUtUcUZSbFhsam5oWnI4YTlUWUpXeFhtd2JDemx6SXpJS1hSVkl5alE2QjVHSVg?oc=5",
+     "published": "2026-12-17T19:42+00:00"
     },
     {
-     "title": "ETHA Dec 2026 40.500 put (ETHA261218P00040500) Interactive Stock Chart - Yahoo Finance",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLak4tU3hEazRLbVVlUlAzU3JmSWZuSGhtS2xPbGJPT0xJQWlnN2NNOVRveGhYRzF1SWItQzFqMkg4SnJveTVLMFNNclNsXzlDcHpFRXktaWRjMzdRMG9YUGtEb1lGTk50eGRNbkhB?oc=5",
-     "published": "2026-12-17T11:27+00:00"
+     "title": "ETHA Mar 2027 37.000 call (ETHA270319C00037000) stock price, news, quote and history",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UdTRkX2hnQ1hiY2FNbzJSVlJ2enVpRmN1YVdkaWdYWVhXSUpBMk1aQUpsaXR3U0ZnTEwtYnNlYTlaOF9semlBSVNIR24wLU04UXZwZmQ3S3Y1aXg1c2RpUmdYbUNjdw?oc=5",
+     "published": "2026-12-17T16:26+00:00"
     }
    ],
    "DDOG": [
+    {
+     "title": "Datadog Is Still Down 31% From Its High: Why Mizuho Sees 37% Upside",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/datadog-is-still-down-31-from-its-high-why-mizuho-sees-37-upside?ref=yahoofinance&tlnk=yf-261218-vj5wffm7",
+     "published": "2026-12-18T09:53+00:00"
+    },
     {
      "title": "Oracle, ServiceNow and Snowflake Among Mizuho's Top Software Stock Picks for 2027",
      "source": "GuruFocus.com",
      "link": "https://finance.yahoo.com/technology/articles/oracle-servicenow-snowflake-among-mizuhos-164353466.html",
      "published": "2026-12-17T16:43+00:00"
-    },
-    {
-     "title": "Datadog (DDOG) Up 8.0% and Still Undervalued",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlpLQWhsN3Q1aVg1RnZ1QWJyUzRCRXRjWi1aOWphRGNiWU9PRGtFRlpwNzNDU2JHOC1mN0hqU3pmS3RNRU5vYmdxZ3ZYRGlzSlkwSFV0d2RVeG94OXQxZU5hREhjaWl0QkxhOHdKTVpJMkl1TDQ0dHJGUDZJamhrSldBaXdqQQ?oc=5",
-     "published": "2026-12-17T23:01+00:00"
-    },
-    {
-     "title": "3 Software Stocks Wall Street Is Betting On for 2027",
-     "source": "TipRanks",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU0lpQVpjNno2azFZbS1wVk5oRTZEMFFTTTZVVnFqWlBSRVREdzREbG8zdEdWUVFsd2lSbEM0TTlQTnZ0aDJfRS13UWp5cnZQQVpCZW93OGFCYzk3Y0FuSDRYSUZXVjR4TmRfU0N1OC02SGFRVkhGUXRqclRWODVobkhLbzlFOXlIX2g0?oc=5",
-     "published": "2026-12-17T18:40+00:00"
     }
    ],
    "RGTI": [
@@ -210,16 +204,16 @@
      "published": "2026-12-17T13:36+00:00"
     },
     {
-     "title": "Could Nvidia be 'dead money' for a while?",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html",
-     "published": "2026-12-17T18:12+00:00"
+     "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
+     "source": "Investor's Business Daily",
+     "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
+     "published": "2026-12-18T11:17+00:00"
     },
     {
-     "title": "Astera Labs Just Gained 32% in a Week. Take Profits, or Buy More?",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/astera-labs-just-gained-32-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261218-39pfc2q5",
-     "published": "2026-12-18T09:26+00:00"
+     "title": "US stock futures dip as chip rally pauses; Micron, Nike slide after results",
+     "source": "Reuters",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html",
+     "published": "2026-12-18T10:53+00:00"
     }
    ],
    "PWR": [
@@ -244,10 +238,10 @@
    ],
    "ANET": [
     {
-     "title": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
+     "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
      "source": "Investor's Business Daily",
      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
-     "published": "2026-12-18T04:05+00:00"
+     "published": "2026-12-18T11:17+00:00"
     },
     {
      "title": "Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
@@ -290,16 +284,16 @@
      "published": "2026-12-17T15:40+00:00"
     },
     {
+     "title": "DOCN Dec 2027 190.000 call (DOCN271217C00190000) interactive stock chart",
+     "source": "Yahoo Finance Australia",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5abkJiX0VXXzBaMUc4bG5nMHB3YlMtTnQ4a3J4VTJMTDM2TTNBSmtmOVU5Q3pJUk9nbU56c3RLSzR0ZVFEMHZvY3VMb1pRWUxVSlpxUnd0enBwcTdqc3hSNmhsemRwU2VsbExIRGdR?oc=5",
+     "published": "2026-12-18T06:05+00:00"
+    },
+    {
      "title": "Top Ionic Digital (IOND) Competitors 2026",
      "source": "MarketBeat",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY0J0anF3ZW81OTlMbVJ1SHVYSjhGR3lxZzRGb2o2d3I4NTZVcC1qaUtBZnBuSHpGOWNPaDFIY3NSTkY0ZzVCNy1sWmY2YUdWanNmaDhpLXZqbVF2SXNpcXZfNjVucFlKRTlZYXZ6eTBaZUEyVHBoUGNPM255OU9idg?oc=5",
      "published": "2026-12-18T05:17+00:00"
-    },
-    {
-     "title": "DOCN Dec 2027 87.500 call (DOCN271217C00087500) Stock Price, News, Quote & History",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vWUh6dTloQVBwZ2NpNU0xZlFjRFQ1d3ltN3FHZTB3QWsxRUJtZWxicWx5Nm9RU1lkZ1ZuTWZfRlpHRFdzaVdycWQ3YjV0MFpLbkE5LVZ4UF9xQ0c3NTlmRjcxcWRiZw?oc=5",
-     "published": "2026-12-18T02:02+00:00"
     }
    ],
    "QBTS": [
@@ -330,16 +324,16 @@
      "published": "2026-12-18T09:15+00:00"
     },
     {
+     "title": "Chip stocks' blistering $1.6 trillion rally has a dot-com echo — here's what history says comes next: Chart of the Day",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/technology/article/chip-stocks-blistering-16-trillion-rally-has-a-dot-com-echo--heres-what-history-says-comes-next-chart-of-the-day-110000159.html",
+     "published": "2026-12-18T11:00+00:00"
+    },
+    {
      "title": "Micron stock falls despite handily topping estimates amid high expectations",
      "source": "Yahoo Finance",
      "link": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
      "published": "2026-12-17T21:21+00:00"
-    },
-    {
-     "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html",
-     "published": "2026-12-17T22:09+00:00"
     }
    ],
    "ORCL": [
@@ -356,10 +350,10 @@
      "published": "2026-12-17T21:26+00:00"
     },
     {
-     "title": "Oracle, Micron Results Boost AI Sentiment — Nvidia Still Under Scanner As More CEO Affairs Come To Light",
-     "source": "Stocktwits",
-     "link": "https://stocktwits.com/news-articles/markets/equity/oracle-micron-results-boost-ai-sentiment-nvidia-still-under-scanner-as-more-ceo-affairs-come-to-light/cNdd17kRaPq",
-     "published": "2026-12-18T09:06+00:00"
+     "title": "Jim Cramer Says Wall Street Got Too Negative on Oracle as the Stock Surged 10%",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/18/jim-cramer-says-wall-street-got-too-negative-on-oracle-as-the-stock-surged-10/",
+     "published": "2026-12-18T11:17+00:00"
     }
    ],
    "APO": [
@@ -484,22 +478,22 @@
    ],
    "GOOGL": [
     {
+     "title": "Jim Cramer Says Wall Street Got Too Negative on Oracle as the Stock Surged 10%",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/18/jim-cramer-says-wall-street-got-too-negative-on-oracle-as-the-stock-surged-10/",
+     "published": "2026-12-18T11:17+00:00"
+    },
+    {
+     "title": "Anthropic Has “Lost Nine Points of Market Share” in Six Months, per Ramp. Its Premium Valuation Assumes the Opposite",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/anthropic-has-lost-nine-points-of-market-share-in-six-months-per-ramp-its-premium-valuation-assumes-the-opposite?ref=yahoofinance&tlnk=yf-261218-9gm9gqvv",
+     "published": "2026-12-18T09:51+00:00"
+    },
+    {
      "title": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
      "source": "Motley Fool",
      "link": "https://www.fool.com/investing/2026/12/18/not-nvidia-not-alphabet-ai-stock-buy-with-usd5000-before-2027-broadcom/",
      "published": "2026-12-18T09:26+00:00"
-    },
-    {
-     "title": "Mizuho Sees 18% Downside in The Trade Desk. Is the Bad News Already Priced In?",
-     "source": "TIKR",
-     "link": "https://www.tikr.com/blog/mizuho-sees-18-downside-in-the-trade-desk-is-the-bad-news-already-priced-in?ref=yahoofinance&tlnk=yf-261218-rxwp6x82",
-     "published": "2026-12-18T08:15+00:00"
-    },
-    {
-     "title": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/investing/2026/12/18/prediction-next-phase-ai-boom-will-produce-new-set-winners-what-id-buy-now/",
-     "published": "2026-12-18T08:05+00:00"
     }
    ],
    "ETN": [
@@ -532,6 +526,12 @@
    ],
    "VRT": [
     {
+     "title": "AWS Will End Up “Over $1 Trillion in Annual Revenue,” Says Amazon CEO Andy Jassy. That’s More Than 5x Today",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/aws-will-end-up-over-1-trillion-in-annual-revenue-says-amazon-ceo-andy-jassy-thats-more-than-5x-today?ref=yahoofinance&tlnk=yf-261218-4mrh9x38",
+     "published": "2026-12-18T06:39+00:00"
+    },
+    {
      "title": "Nebius Soars 10% as Anthropic’s $17 Billion Chip Loan Talks Lift Neoclouds",
      "source": "TIKR",
      "link": "https://www.tikr.com/blog/nebius-soars-10-as-anthropics-17-billion-chip-loan-talks-lift-neoclouds?ref=yahoofinance&tlnk=yf-261217-4rm7gv4c",
@@ -542,12 +542,6 @@
      "source": "TIKR",
      "link": "https://www.tikr.com/blog/oracle-soars-7-as-chip-export-relief-revives-ai-trade-and-stargate-pipeline-wins-approval?ref=yahoofinance&tlnk=yf-261217-c28rjv6p",
      "published": "2026-12-17T20:08+00:00"
-    },
-    {
-     "title": "Vertiv (VRT) Stock Gets Fair Value Trim As Analysts Rework AI Data Center Outlook",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/vertiv-vrt-stock-gets-fair-191804868.html",
-     "published": "2026-12-17T19:18+00:00"
     }
    ],
    "NET": [
@@ -652,10 +646,16 @@
      "published": "2026-12-17T12:05+00:00"
     },
     {
-     "title": "How Investors May Respond To Southern Copper (SCCO) Smelter Output Cuts",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-southern-copper-232345431.html",
-     "published": "2026-12-16T23:23+00:00"
+     "title": "SCCO Dec 2026 130.000 put (SCCO261224P00130000) Interactive Stock Chart - Yahoo Finance",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yMGJsd3pBUGVSS1ZFaHpROW55QkFvY20yTk9NS0FUZ2cwY0Z5Vk1qVEVmMnpsQTVfTml3dlFJbVQtZktGMER6aDRQRGczd0NJMVVheWNRaHhOQWJOUHduYVBwQTd0VzhfOGpBSWx3?oc=5",
+     "published": "2026-12-18T04:21+00:00"
+    },
+    {
+     "title": "SCCO Dec 2026 140.000 put (SCCO261224P00140000) Interactive Stock Chart - Yahoo Finance",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WUlpNT3VkNkUwYlB5LTFEVzJFRXFtX1lrWXV4Z01yaWU5LU1uN2FKcnFfbmdKenR4UW9KT2NQVXNpYUxOZlFfTjY5b0Ytc3ctNEMyNFIwQl9rNm00SGtwN3F4dFE2VW9qbjQ0YXV3?oc=5",
+     "published": "2026-12-18T03:16+00:00"
     }
    ],
    "MDB": [
@@ -685,46 +685,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "Casa do Brasil lança guia para ajudar mulheres imigrantes",
+     "title": "Immigrants ‘welcome’ in Portugal but must come legally – PM",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/immigrants-welcome-portugal-but-must-come-legally-pm/",
+     "published": "2026-12-18T11:28+00:00",
+     "summary": "Portuguese Prime Minister Luís Montenegro has stressed that immigrants are both welcome and needed in Portugal, provided they enter the country through legal channels, as his government prepares to present The post Immi…"
+    },
+    {
+     "title": "11h. Um detido depois de confrontos entre PSP e Okupas",
      "source": "Observador",
-     "link": "https://observador.pt/2026/12/18/casa-do-brasil-de-lisboa-lanca-guia-para-ajudar-mulheres-migrantes-a-reconhecer-e-denunciar-discriminacao-racial/",
-     "published": "2026-12-18T09:57+00:00",
-     "summary": "O guia, além de explicar como reconhecer, registar, denunciar situações de discriminação racial e indicar contactos de apoio em Portugal, sensibiliza a sociedade para o combate ao racismo e xenofobia."
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-11h-1361/",
+     "published": "2026-12-18T11:24+00:00",
+     "summary": "Em comunicado, PSP adianta que foi obrigada a intervir: ativistas voltaram a ocupar um prédio. Ainda, arranca hoje em todo o país campanha de segurança rodoviária de Natal e ano novo."
     },
     {
-     "title": "Viticultores aplaudem uso exclusivo de aguardente do Douro",
+     "title": "PSP. Três detidos e 1.000 doses de droga apreendidas",
      "source": "Observador",
-     "link": "https://observador.pt/2026/12/18/associacao-de-viticultores-aplaude-uso-exclusivo-de-aguardente-do-douro/",
-     "published": "2026-12-18T09:57+00:00",
-     "summary": "Com a votação final global marcada para esta sexta-feira no parlamento, associação de viticultores diz que a medida combate excedentes e a \"falência económica\" da região. Ministério diz o contrário."
+     "link": "https://observador.pt/2026/12/18/tres-detidos-e-1-000-doses-de-droga-apreendidas-em-operacao-nas-caldas-da-rainha/",
+     "published": "2026-12-18T11:17+00:00",
+     "summary": "Uma operação, que envolveu 40 agentes, levou à detenção de três pessoas e à apreensão de 1.000 doses de droga, bem como diversos equipamentos utilizados no tráfico de droga e 1.200 euros."
     },
     {
-     "title": "Fundão, Oleiros e Vila Real de Santo António vencem prémio",
+     "title": "Caças dos EUA que aterraram nas Lajes estiveram na base",
      "source": "Observador",
-     "link": "https://observador.pt/2026/12/18/fundao-oleiros-e-vila-real-de-santo-antonio-vencem-premio-medida-inovadora/",
-     "published": "2026-12-18T09:56+00:00",
-     "summary": "Fundão, Oleiros e Vila Real de Santo António vencem prémio \"Medida + Inovadora\" que distingue projetos de apoio a famílias na educação, habitação e fixação de população, entre 78 candidaturas no país."
+     "link": "https://observador.pt/2026/12/18/cacas-dos-eua-que-aterraram-nas-lajes-estiveram-na-base-dias-antes-do-inicio-da-guerra-no-irao/",
+     "published": "2026-12-18T11:04+00:00",
+     "summary": "Caças norte-americanos que aterraram nas Lajes entre terça e quinta-feira terão participado na guerra no Irão e já tinham passado pela base nos Açores dias antes do início da ofensiva."
     },
     {
-     "title": "Líder FC Porto e perseguidor Benfica com deslocações difíceis antes do Natal",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/benfica/lider-fc-porto-e-perseguidor-benfica-com-deslocacoes-dificeis-antes-do-natal_d1786381",
-     "published": "2026-12-18T09:55+00:00",
-     "summary": "O líder FC Porto e o perseguidor Benfica têm deslocações teoricamente complicadas nos redutos de Famalicão e Rio Ave, na segunda-feira, para a 15.ª jornada da I Liga portuguesa de futebol, que antecede o período natalíc…"
+     "title": "Man stabbed to death in Portimão over ‘petty dispute’",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/man-stabbed-to-death-portimao-petty-dispute/",
+     "published": "2026-12-18T11:03+00:00",
+     "summary": "A long-running dispute between two men ended in tragedy on Thursday night (December 17) when a 28-year-old man was fatally stabbed in the centre of Portimão. Portugal’s criminal investigation police The post Man stabbed…"
     },
     {
-     "title": "Valor de 200 ME por direitos televisivos \"dificilmente\" será atingido, alega especialista",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/futebol-nacional/valor-de-200-me-por-direitos-televisivos-dificilmente-sera-atingido-alega-especialista_d1786378",
-     "published": "2026-12-18T09:47+00:00",
-     "summary": "A centralização por fases pode ser o modelo mais apropriado para vender os direitos audiovisuais do futebol profissional em Portugal, num processo que dificilmente atingirá os 200 milhões de euros (ME) na globalidade, c…"
-    },
-    {
-     "title": "Museu do Traje muda-se para o Palácio Foz",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/cultura/museu-do-traje-muda-se-para-o-palacio-foz_v1786377",
-     "published": "2026-12-18T09:46+00:00",
-     "summary": "O novo Museu do Traje e da Moda vai instalar-se no Palácio Foz, nos Restauradores, em Lisboa, com abertura prevista para o segundo semestre de 2028."
+     "title": "Greve na CP com adesão total, só funcionam serviços mínimos nos comboios urbanos",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/18/economia/noticia/greve-cp-adesao-total-so-funcionam-servicos-minimos-comboios-urbanos-2198769",
+     "published": "2026-12-18T11:01+00:00",
+     "summary": "De acordo com um balanço da CP, foram suprimidos 70,7% dos comboios previstos para o período da madrugada e início da manhã. Greve dura todo o dia."
     }
    ],
    "failed_feeds": []
@@ -785,46 +785,46 @@
   "labs": {
    "items": [
     {
-     "title": "Anthropic Is Already Worth More Than All but 7 Companies in the S&P 500. Is It Too Late to Buy the Stock?",
-     "source": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxORC0xOW9NcmJ5YUU2ZjFiR0FTSjRGaTladVV6ZHYxa3NDQTdIR1htTmM1OVdCdW56YzJxRGhSd0x1VEdER2ZXa3p2cUszY3pUV2JQUE9WMVRSQUVpWW00S2o5cXVaTU5neG50Uk5QLUJsRmk1RkxRQ0phY2pHdHE4LXZIVGdrTHNvVnluYWFjLVRqRDd6UXl1Mm5xTUpOZjZudTU4YlpSc011Skw1MUxvM0lQejVjT2E4TUZzdGFsRFJYcXYwdFdmTEE1RjNYMFY1NGM0Tm9tYWFEMWtzTGJyLTd5ZFpyQmFnMFVNZC1kX3JrREZzQ0theWVIcXp6VnE1LUxPdmRjMkNnV09HN2tQV3czVVhMNEt1?oc=5",
-     "published": "2026-12-18T09:55+00:00",
-     "summary": "Anthropic Is Already Worth More Than All but 7 Companies in the S&P 500. Is It Too Late to Buy the Stock? The Globe and Mail"
+     "title": "OpenAI Likely Developing Startup Hub Inside ChatGPT",
+     "source": "citybiz",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGtoel9zU1hXYWxqNkxVb0c5WElndTVqcnZmWXF4b3dXajlYdUNCYWtEd1RlczhwZGEyUXJNTjRtRE04Z3pBZmc0eGMyWjBCTVhudWVlR0pueDF1MzQ1WlVvUE5GamExTlNuYkIwaGlEX1h4SEQ0WFBLbWxOZlRENGY2VGxuS2t6eXZDTld2R1p2NkRk?oc=5",
+     "published": "2026-12-18T11:21+00:00",
+     "summary": "OpenAI Likely Developing Startup Hub Inside ChatGPT citybiz"
     },
     {
-     "title": "As AI companies ‘battle’ for achieving AI that thinks like humans, Anthropic rejects treating Claude as ‘",
-     "source": "The Times of India",
-     "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPb1piTmNvcXpQcjVhci1ScG10YXVrNWcwWU9TTnYzajhCa25VQzJMVUtib0pMdFZRZkdIVWk3bUZrTDhMZUZweGtZWWZGWGY2X21FcGkxZ3pJZS04c0cycUxVWFhLRkRoc3llOW5DWnNTR3ZvNW02bGN4bDV0OTg0eFNFdXVkUHJXUGw1TnozeUoxUHNsM1JoS0xBd2k0d3l1LXJiaDFpT3I4ZTczSmxYbjNMYmI2V0FDTTZQNzltZ2R2ZmRPSXY1aWUxTVZyMnphLWVCeDY1Z2hCUXJoQzM3S192TlVGTFJoaWJYZ21wZkNXa05sMXdFLWdreEpRcUtRNlpxd1pPR3F4dXJwWXVUeVRTYzBtcm5jZ0tWb1ZHZ09rX3FUVjFKUVZKNF9DQjVzWW9ObVlqRUJaRUhMU1ZQN1hrRU9BSlc4MlNadS1R0gHTAkFVX3lxTE9ONzl2eGsxS0pWbWlCNWh5SEZiSjNaaTN0YURBektrRmZ2REN4UEdycndyQ3MtcU1Ja1VhQjd4czhxWUY3OU5KWWoxZmtmdHROTnpyYllHemlBWU5EQzl0MndWT29HZy1DNUdxeW93MFd2Zk52bjEzMjJnYktDVm9sMmdMcjVNMV9vZW5kdmNqM2ZuUTlRb3NfX0RVR3JKcmJmVE1vTXRQdTJKOW1SWFdDQkwwWm02VTllZmV6NGNhR21aTXdFWnFCZWZxaHlkNktIRjdvMlpMLVVxQTEzSEF0LWpXc29mNEtoNVV5X0ZCanN2NWdzbk9hOUdUWnhpUmJlTDZfTGswbjNDOGdUUkxGVFU3RDRfdVFPN0paeVFFYjVJRlA3RzFmbGFiZm54WmgwclN0Y1R0dkxLWG8zek1oVlU2VHlrRGlQamRnZHBEaUhVQQ?oc=5",
-     "published": "2026-12-18T09:41+00:00",
-     "summary": "As AI companies ‘battle’ for achieving AI that thinks like humans, Anthropic rejects treating Claude as ‘ The Times of India"
+     "title": "Anthropic Puts Up $100 Million For Scientists To Test Possible AI Biology Discoveries",
+     "source": "Engadget",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcTluVFY4V2VzdDhwY2pBSmVuUnBzYjVpY3JQWGhRcFl0RVlGYTd4a254ZjRfcldVNHduTXFJQUI0SmtfS2U1dEUwcEJCSWItX21Mb0g4dnU3YjV2aElnSElPbjRGa1c1eGJyRElMMVFEWEJMNW93NkpEaUJiQzU3NnVfRHVUOV9ra3V6QWRyZ2RNdnJrLWpFWlJIVUVBd0IyeENDTGd0QTROLVpiYU1TZ3ZKakJjRWRVaFE?oc=5",
+     "published": "2026-12-18T11:19+00:00",
+     "summary": "Anthropic Puts Up $100 Million For Scientists To Test Possible AI Biology Discoveries Engadget"
     },
     {
-     "title": "The CEO of Anthropic is TIME’s ‘Person of the Year’ —But Wait, It Gets Stupider",
-     "source": "Inc.com",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2VKcGlDSENJYXRES3VWdmFvMnFKS1RkbmdnTkZSSkZNU3VKUTNYb3BTMUtVeG1SY2ZtcWl5aEsxUXA0cDZnMVZCeklEanNDcXNPUDFsd3YwamcxOG9POEtFNThHQ1NtWHFJZFFTX05JZXBDMlQxb2hXWXNtdTBDMURKYy0wNUE3RUZPOHVtMDlETnNnaGRnWkdaOUo4TEpuSDVvRVJMdmVEQXRjeDd6WDNRTTRiZTA?oc=5",
-     "published": "2026-12-18T09:40+00:00",
-     "summary": "The CEO of Anthropic is TIME’s ‘Person of the Year’ —But Wait, It Gets Stupider Inc.com"
+     "title": "Should You Buy Anthropic Stock Ahead of 2027? The Answer Might Surprise You.",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2xiRG9iS29wSnRzTW5uMGhFYzhLcDhqVlZuUm40cmY2eWJrQkF6Sjh4NXRtb0xFNnZ3bUYtOTZRaTFMZnBOUlJuWUttZVBPNmVTSWxacHg0Y1V4R0dCT3d4Qkxlb1k2cjVUd3RGRkIxYm5DemdKM2tRTEMxbHA5R2xubU5oZGhFLWh3dHFjSGFLQ09xeFBoQnRsOVpnMG5vR3BIWEVhR1VBdw?oc=5",
+     "published": "2026-12-18T11:12+00:00",
+     "summary": "Should You Buy Anthropic Stock Ahead of 2027? The Answer Might Surprise You. The Motley Fool"
     },
     {
-     "title": "OpenAI's Dots are now available on the Apple Watch",
-     "source": "Mashable",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tYnRPNWdNUjNBQjIwZm9YWHdvb3ZYYzVjcFlRVXNnNFk3RGZpSkJjX2Y0MGljUFpJblUtRFFNemsyOWlEaENwM3pXQVNIM19YYmpPZEpZWWdQcjBaakE?oc=5",
-     "published": "2026-12-18T09:13+00:00",
-     "summary": "OpenAI's Dots are now available on the Apple Watch Mashable"
+     "title": "Exclusive: Enveda taps AI, Anthropic to help write trial documents",
+     "source": "Endpoints News",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbWxLR0dBZXBqSzhlSDZ5T2NPdHJfdDFSTFM3T3FqekUxTlVOcmZ5MVhGeWhzR19yeFdhd0RUekhFSm00U0lTSHUwUDI0QndFV1d1THRwc1RwN3pyZ0o2UUZWSTNkOEdsWS02aFFSYzZ0WWN5bXowWDllTDJtNE43WXdYREVVd08wanc?oc=5",
+     "published": "2026-12-18T11:00+00:00",
+     "summary": "Exclusive: Enveda taps AI, Anthropic to help write trial documents Endpoints News"
     },
     {
-     "title": "GPT-6.3 Astra vs SubQ Savant: 143x Cheaper Long Context",
-     "source": "OrcaRouter",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vbGs2aEZwUUlFdGFMVlNLZWNmUm5WVGRMbzNZNEZERGRUZ05BSkpKUUFnVVZULWxSRlBIRkNkVWFLTGlVbUc3akRyTXFYbHg2TFZwaU5Qdkh1MGhJSjNVZXZ0RUc3US1GQkI0?oc=5",
-     "published": "2026-12-18T09:05+00:00",
-     "summary": "GPT-6.3 Astra vs SubQ Savant: 143x Cheaper Long Context OrcaRouter"
+     "title": "OpenAI Launches Dots For Apple Watch With Smart Home, App Integration",
+     "source": "Tech Times",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVnh6QmdPRUFwaVpPOUoycGpHS0g5SUczajQ4SVlWeHh5ZTdDTld6c0RERENHd293SmFQUnFlUHJnT21iRWlNX1V4Rjh4dlJXUFdkQVgtZWQ4OEtoZmdNVk5BanNPUkFNUTlNSWl0LW5Qb2hpcTE0OUFfaHJiS3NXZXRSbGpydVVDRldmeHdudWV5eDIxT2J6X1QzSWxXYVZYZW4yN2pibTZ6cl9feFN0SE4wOHc?oc=5",
+     "published": "2026-12-18T10:40+00:00",
+     "summary": "OpenAI Launches Dots For Apple Watch With Smart Home, App Integration Tech Times"
     },
     {
-     "title": "OpenAI Holds Onto The Secrets You Tell ChatGPT",
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWZJeHpQbjZzNUdBZ3h0VWQ3MlhLZmpmSkJweUpiWXlGRWVSZkZUVGpTdEZtUnNDb0NyY2VUTEtlblpEM1Fzb1VJcUtlMlkydkYzNDMycjdOaEk0amVoZmRBYTV3ZFY5eUNsQXlOVGZ1UTNhZFVxUzNLMlVaTXBBNllyekJKQUs0UmozVjVma291bmNCVzRzUXZ2aGRPeHhSOVJMX1dxVDV6bTFf?oc=5",
-     "published": "2026-12-18T09:02+00:00",
-     "summary": "OpenAI Holds Onto The Secrets You Tell ChatGPT Bloomberg"
+     "title": "AI Roundup: OpenAI Brings Dots To Apple Watch, Google Unveils Biomedical AI, Anthropic Expands Voice In India",
+     "source": "ETV Bharat",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRGZhYmM2TVJUbWFENDBOaWYwNXUzZTNtYTRicXRXNEN4UmJxTHJpbWJ6QWwwWVJJa2ZjX1J4TVBrRUN2YS1CMElCVWhBeTdsazhpdTRaQk1CWGVBOTlNMzJDUFhEaGNWX0lKSEZkZ181TU94SWRLVzEyQ05tM1hNd0Y2ODl6VzJzUWJxRWtZZ1ptX2pEeTRlZXBTdXZFU1pKN2xtVmxtRUc0RVZmdjJHbUJOSHBhZUZMMTR4OUs4YVNVV1MxVmN6WVZWZjNuOE56ZUlrVHZfRG5uUG1DQWZMVlowTWljT2F0MTMtX3BTVGJxRzV1eHZVRi1QV2o4dlpTQ3NqSlp3WnFQYTJH0gGSAkFVX3lxTE55RlBfNkNMMlVpQzFBSWtXaWQzVEUtWUxSMjcxQ3RmSlk1S3FueVhGVkw2V004UTJOVEp2SUp6T3lPbDFmNGRoakFfUVdReFA1NEk4Qi00SHZPR1o5Q3RReUpRWVcwVFc0VnJfc0poc1pkMU5UWXVfNnJZaXh6ZWYycUVtcWM1R1F1Tnp1NVRSbXNKR1JnaVg1Z2wtNDB3eGdGZWVKM0d0Z2Zsa1hqMS1jMjY0YzR2bWMxSUJ3ei1rNXkwWFJSSjJuXy05NVFmQWdLT2lSd2M1T3BxTXRLWklWbXJlcWFsQWN6ZWJjZHQ2aFVlWG1qQUNVbnh5d1Njbm9qTmFyeVVMLXAxb2RpUFByMUE?oc=5",
+     "published": "2026-12-18T10:39+00:00",
+     "summary": "AI Roundup: OpenAI Brings Dots To Apple Watch, Google Unveils Biomedical AI, Anthropic Expands Voice In India ETV Bharat"
     }
    ],
    "failed_feeds": []
