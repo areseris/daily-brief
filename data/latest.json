@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-21T06:23:05+00:00",
-  "generated_at_lisbon": "2026-12-21T06:23:05+00:00",
+  "generated_at_utc": "2026-12-21T07:16:02+00:00",
+  "generated_at_lisbon": "2026-12-21T07:16:02+00:00",
   "brief_date": "2026-12-21",
   "markets": {
     "indices": {
@@ -31,32 +31,32 @@
     },
     "futures": {
       "S&P 500 futures": {
-        "last": 7389.5,
+        "last": 7395.75,
         "prev_close": 7215.06,
-        "change_pct": 2.42,
+        "change_pct": 2.5,
         "prev_close_date": "2026-12-18",
         "symbol": "ES=F"
       },
       "Nasdaq 100 futures": {
-        "last": 28250.25,
+        "last": 28289.5,
         "prev_close": 27370.68,
-        "change_pct": 3.21,
+        "change_pct": 3.36,
         "prev_close_date": "2026-12-18",
         "symbol": "NQ=F"
       },
       "Dow futures": {
-        "last": 50003.0,
+        "last": 50030.0,
         "prev_close": 49524.0,
-        "change_pct": 0.97,
+        "change_pct": 1.02,
         "prev_close_date": "2026-12-18",
         "symbol": "YM=F"
       }
     },
     "fx": {
       "EUR/USD": {
-        "last": 1.0686,
+        "last": 1.0681,
         "prev_close": 1.0731,
-        "change_pct": -0.42,
+        "change_pct": -0.46,
         "prev_close_date": "2026-12-18",
         "symbol": "EURUSD=X"
       }
@@ -862,21 +862,21 @@
     "all": [
       {
         "ticker": "BTC",
-        "price_usd": 45775,
-        "change_24h_pct": -1.81,
-        "as_of_utc": "2026-12-21T06:21:43+00:00"
+        "price_usd": 45805,
+        "change_24h_pct": -1.36,
+        "as_of_utc": "2026-12-21T07:15:07+00:00"
       },
       {
         "ticker": "ETH",
-        "price_usd": 1515.55,
-        "change_24h_pct": -2.28,
-        "as_of_utc": "2026-12-21T06:21:54+00:00"
+        "price_usd": 1517.6,
+        "change_24h_pct": -1.66,
+        "as_of_utc": "2026-12-21T07:15:07+00:00"
       },
       {
         "ticker": "SOL",
-        "price_usd": 59.24,
-        "change_24h_pct": -0.36,
-        "as_of_utc": "2026-12-21T06:21:54+00:00"
+        "price_usd": 59.15,
+        "change_24h_pct": -0.48,
+        "as_of_utc": "2026-12-21T07:14:59+00:00"
       }
     ],
     "source": "CoinGecko"
