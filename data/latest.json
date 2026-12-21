@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-21T07:16:02+00:00",
-  "generated_at_lisbon": "2026-12-21T07:16:02+00:00",
+  "generated_at_utc": "2026-12-21T11:09:14+00:00",
+  "generated_at_lisbon": "2026-12-21T11:09:14+00:00",
   "brief_date": "2026-12-21",
   "markets": {
     "indices": {
@@ -31,40 +31,44 @@
     },
     "futures": {
       "S&P 500 futures": {
-        "last": 7395.75,
+        "last": 7402.25,
         "prev_close": 7215.06,
-        "change_pct": 2.5,
+        "change_pct": 2.59,
         "prev_close_date": "2026-12-18",
         "symbol": "ES=F"
       },
       "Nasdaq 100 futures": {
-        "last": 28289.5,
+        "last": 28276.25,
         "prev_close": 27370.68,
-        "change_pct": 3.36,
+        "change_pct": 3.31,
         "prev_close_date": "2026-12-18",
         "symbol": "NQ=F"
       },
       "Dow futures": {
-        "last": 50030.0,
+        "last": 50089.0,
         "prev_close": 49524.0,
-        "change_pct": 1.02,
+        "change_pct": 1.14,
         "prev_close_date": "2026-12-18",
         "symbol": "YM=F"
       }
     },
     "fx": {
       "EUR/USD": {
-        "last": 1.0681,
+        "last": 1.0709,
         "prev_close": 1.0731,
-        "change_pct": -0.46,
+        "change_pct": -0.2,
         "prev_close_date": "2026-12-18",
         "symbol": "EURUSD=X"
       }
-    }
+    },
+    "expected_session": "2026-12-18",
+    "stale": false
   },
   "watchlist": {
     "threshold_pct": 4.0,
     "session_date": "2026-12-18",
+    "expected_session": "2026-12-18",
+    "session_stale": false,
     "stale": [],
     "movers": [
       {
@@ -862,21 +866,21 @@
     "all": [
       {
         "ticker": "BTC",
-        "price_usd": 45805,
-        "change_24h_pct": -1.36,
-        "as_of_utc": "2026-12-21T07:15:07+00:00"
+        "price_usd": 45120,
+        "change_24h_pct": -2.73,
+        "as_of_utc": "2026-12-21T11:08:47+00:00"
       },
       {
         "ticker": "ETH",
-        "price_usd": 1517.6,
-        "change_24h_pct": -1.66,
-        "as_of_utc": "2026-12-21T07:15:07+00:00"
+        "price_usd": 1489.04,
+        "change_24h_pct": -3.75,
+        "as_of_utc": "2026-12-21T11:08:38+00:00"
       },
       {
         "ticker": "SOL",
-        "price_usd": 59.15,
-        "change_24h_pct": -0.48,
-        "as_of_utc": "2026-12-21T07:14:59+00:00"
+        "price_usd": 57.83,
+        "change_24h_pct": -3.03,
+        "as_of_utc": "2026-12-21T11:08:38+00:00"
       }
     ],
     "source": "CoinGecko"
@@ -887,26 +891,26 @@
     "today": {
       "date": "2026-12-21",
       "summary": "Light showers",
-      "temp_max_c": 14.1,
+      "temp_max_c": 14.3,
       "temp_min_c": 11.1,
-      "rain_chance_pct": 13,
-      "rain_mm": 1.4,
-      "wind_max_kmh": 17.9,
-      "gusts_max_kmh": 36.4,
-      "wind_from_deg": 296,
+      "rain_chance_pct": 20,
+      "rain_mm": 0.7,
+      "wind_max_kmh": 18.9,
+      "gusts_max_kmh": 38.2,
+      "wind_from_deg": 295,
       "sunrise": "07:52",
       "sunset": "17:17"
     },
     "tomorrow": {
       "date": "2026-12-22",
-      "summary": "Light rain",
-      "temp_max_c": 16.0,
-      "temp_min_c": 12.5,
-      "rain_chance_pct": 63,
-      "rain_mm": 0.8,
-      "wind_max_kmh": 21.7,
+      "summary": "Light showers",
+      "temp_max_c": 15.6,
+      "temp_min_c": 12.2,
+      "rain_chance_pct": 50,
+      "rain_mm": 0.9,
+      "wind_max_kmh": 20.2,
       "gusts_max_kmh": 39.2,
-      "wind_from_deg": 313,
+      "wind_from_deg": 315,
       "sunrise": "07:52",
       "sunset": "17:18"
     }
@@ -919,7 +923,7 @@
       {
         "level": "yellow",
         "type": "Agitação Marítima",
-        "start": "2026-12-21T03:00:00",
+        "start": "2026-12-21T07:15:00",
         "end": "2026-12-21T12:00:00",
         "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
       }
