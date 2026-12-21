@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-21T11:09:14+00:00",
-  "generated_at_lisbon": "2026-12-21T11:09:14+00:00",
+  "generated_at_utc": "2026-12-21T13:18:48+00:00",
+  "generated_at_lisbon": "2026-12-21T13:18:48+00:00",
   "brief_date": "2026-12-21",
   "markets": {
     "indices": {
@@ -31,23 +31,23 @@
     },
     "futures": {
       "S&P 500 futures": {
-        "last": 7402.25,
+        "last": 7414.25,
         "prev_close": 7215.06,
-        "change_pct": 2.59,
+        "change_pct": 2.76,
         "prev_close_date": "2026-12-18",
         "symbol": "ES=F"
       },
       "Nasdaq 100 futures": {
-        "last": 28276.25,
+        "last": 28258.75,
         "prev_close": 27370.68,
-        "change_pct": 3.31,
+        "change_pct": 3.24,
         "prev_close_date": "2026-12-18",
         "symbol": "NQ=F"
       },
       "Dow futures": {
-        "last": 50089.0,
+        "last": 50257.0,
         "prev_close": 49524.0,
-        "change_pct": 1.14,
+        "change_pct": 1.48,
         "prev_close_date": "2026-12-18",
         "symbol": "YM=F"
       }
@@ -862,25 +862,44 @@
   },
   "crypto": {
     "threshold_pct": 4.0,
-    "movers": [],
-    "all": [
+    "movers": [
       {
         "ticker": "BTC",
-        "price_usd": 45120,
-        "change_24h_pct": -2.73,
-        "as_of_utc": "2026-12-21T11:08:47+00:00"
+        "price_usd": 45087,
+        "change_24h_pct": -4.24,
+        "as_of_utc": "2026-12-21T13:18:09+00:00"
       },
       {
         "ticker": "ETH",
-        "price_usd": 1489.04,
-        "change_24h_pct": -3.75,
-        "as_of_utc": "2026-12-21T11:08:38+00:00"
+        "price_usd": 1487.11,
+        "change_24h_pct": -4.96,
+        "as_of_utc": "2026-12-21T13:18:20+00:00"
       },
       {
         "ticker": "SOL",
-        "price_usd": 57.83,
-        "change_24h_pct": -3.03,
-        "as_of_utc": "2026-12-21T11:08:38+00:00"
+        "price_usd": 57.74,
+        "change_24h_pct": -5.28,
+        "as_of_utc": "2026-12-21T13:17:55+00:00"
+      }
+    ],
+    "all": [
+      {
+        "ticker": "BTC",
+        "price_usd": 45087,
+        "change_24h_pct": -4.24,
+        "as_of_utc": "2026-12-21T13:18:09+00:00"
+      },
+      {
+        "ticker": "ETH",
+        "price_usd": 1487.11,
+        "change_24h_pct": -4.96,
+        "as_of_utc": "2026-12-21T13:18:20+00:00"
+      },
+      {
+        "ticker": "SOL",
+        "price_usd": 57.74,
+        "change_24h_pct": -5.28,
+        "as_of_utc": "2026-12-21T13:17:55+00:00"
       }
     ],
     "source": "CoinGecko"
@@ -890,27 +909,27 @@
     "source": "Open-Meteo",
     "today": {
       "date": "2026-12-21",
-      "summary": "Light showers",
+      "summary": "Light rain",
       "temp_max_c": 14.3,
       "temp_min_c": 11.1,
       "rain_chance_pct": 20,
-      "rain_mm": 0.7,
-      "wind_max_kmh": 18.9,
-      "gusts_max_kmh": 38.2,
-      "wind_from_deg": 295,
+      "rain_mm": 0.9,
+      "wind_max_kmh": 17.3,
+      "gusts_max_kmh": 34.9,
+      "wind_from_deg": 294,
       "sunrise": "07:52",
       "sunset": "17:17"
     },
     "tomorrow": {
       "date": "2026-12-22",
       "summary": "Light showers",
-      "temp_max_c": 15.6,
+      "temp_max_c": 15.1,
       "temp_min_c": 12.2,
       "rain_chance_pct": 50,
-      "rain_mm": 0.9,
-      "wind_max_kmh": 20.2,
-      "gusts_max_kmh": 39.2,
-      "wind_from_deg": 315,
+      "rain_mm": 0.6,
+      "wind_max_kmh": 21.9,
+      "gusts_max_kmh": 40.0,
+      "wind_from_deg": 319,
       "sunrise": "07:52",
       "sunset": "17:18"
     }
@@ -919,15 +938,7 @@
     "area": "Lisboa district",
     "source": "IPMA",
     "url": "https://www.ipma.pt/pt/otempo/prev-sam/",
-    "active": [
-      {
-        "level": "yellow",
-        "type": "Agitação Marítima",
-        "start": "2026-12-21T07:15:00",
-        "end": "2026-12-21T12:00:00",
-        "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
-      }
-    ]
+    "active": []
   },
   "errors": []
 }
