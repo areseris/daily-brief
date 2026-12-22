@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-22",
  "weekday": "Tuesday",
- "generated_at_lisbon": "2026-12-22T07:32:40+00:00",
+ "generated_at_lisbon": "2026-12-22T10:43:39+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,9 +13,9 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,349.16</td><td class=\"n\"><span class=\"up\">+0.66%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,017.28</td><td class=\"n\"><span class=\"up\">+0.52%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">49,799.83</td><td class=\"n\"><span class=\"up\">+0.45%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,399.25</td><td class=\"n\"><span class=\"down\">-0.21%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">27,947.50</td><td class=\"n\"><span class=\"down\">-0.82%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,263.00</td><td class=\"n\"><span class=\"up\">+0.11%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0687</td><td class=\"n\"><span class=\"up\">+0.06%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-21 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Light showers, 12–15°C, rain 60% (1.1 mm), wind 24 km/h NW (gusts 44). Sun 07:52–17:18.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 11–16°C, rain 0%, wind 14 km/h N (gusts 26). Sun 07:53–17:18.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": "<div class=\"mv\"><b>NET</b> <span class=\"up\">+6.18%</span> $398.00 — <!--CAUSE:NET--> <a href=\"https://www.fool.com/investing/2026/12/22/cloudflare-surged-by-more-than-70-this-year-is-it-still-a-buy-in-2027/\">Motley Fool</a></div><div class=\"mv\"><b>RDDT</b> <span class=\"up\">+5.19%</span> $113.44 — <!--CAUSE:RDDT--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/reddit-trades-premium-valuation-buy-163900581.html\">Zacks</a></div><div class=\"mv\"><b>SHOP</b> <span class=\"up\">+4.79%</span> $173.65 — <!--CAUSE:SHOP--> <a href=\"https://www.fool.com/coverage/moneyball/2026/12/21/global-e-online-s-2027-outlook-profit-rises-moat-widens-and-shopify-partnership-deepens/\">Motley Fool</a></div><div class=\"mv\"><b>ETH</b> <span class=\"down\">-4.51%</span> $1,450.78 — <!--CAUSE:ETH--> <a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPXzZaNnROMDZ6Nm9MZ29PTExTNDRWa1A2akRlRjBBUC1mcnduMDNWZXltTmNFVVVMa29PTWQ1VWJsemJuSWVUcEZUNzJlTGlNSGZUcllIejVQRlY2a0VRcEVLRjg5azVLeUZjeHdCU2YzTjdPSDU2S3EyMnF3a3dSbXNFd1VJX2l1eVo3QmxwYVpKc2w5bEc2bVZXVERCNVAxc3pLUUQ1VThNQllLVnZTaFBmMmp2Zw?oc=5\">Robinhood</a></div>"
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,349.16</td><td class=\"n\"><span class=\"up\">+0.66%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,017.28</td><td class=\"n\"><span class=\"up\">+0.52%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">49,799.83</td><td class=\"n\"><span class=\"up\">+0.45%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,386.50</td><td class=\"n\"><span class=\"down\">-0.38%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">27,848.50</td><td class=\"n\"><span class=\"down\">-1.17%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,236.00</td><td class=\"n\"><span class=\"up\">+0.06%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0705</td><td class=\"n\"><span class=\"up\">+0.23%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-21 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Light showers, 12–15°C, rain 60% (1.3 mm), wind 22 km/h NW (gusts 43). Sun 07:52–17:18.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 10–16°C, rain 0%, wind 14 km/h N (gusts 28). Sun 07:53–17:18.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
+  "movers": "<div class=\"mv\"><b>NET</b> <span class=\"up\">+6.18%</span> $398.00 — <!--CAUSE:NET--> <a href=\"https://www.fool.com/investing/2026/12/22/cloudflare-surged-by-more-than-70-this-year-is-it-still-a-buy-in-2027/\">Motley Fool</a></div><div class=\"mv\"><b>RDDT</b> <span class=\"up\">+5.19%</span> $113.44 — <!--CAUSE:RDDT--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/reddit-trades-premium-valuation-buy-163900581.html\">Zacks</a></div><div class=\"mv\"><b>SHOP</b> <span class=\"up\">+4.79%</span> $173.65 — <!--CAUSE:SHOP--> <a href=\"https://www.fool.com/coverage/moneyball/2026/12/21/global-e-online-s-2027-outlook-profit-rises-moat-widens-and-shopify-partnership-deepens/\">Motley Fool</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-21",
@@ -74,26 +74,6 @@
      "source": "GuruFocus.com",
      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-48-9-141627784.html",
      "published": "2026-12-21T14:16+00:00"
-    }
-   ],
-   "ETH": [
-    {
-     "title": "ETH price range on Dec 22, 2026 at 3am EST Crypto Prediction Market",
-     "source": "Robinhood",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPXzZaNnROMDZ6Nm9MZ29PTExTNDRWa1A2akRlRjBBUC1mcnduMDNWZXltTmNFVVVMa29PTWQ1VWJsemJuSWVUcEZUNzJlTGlNSGZUcllIejVQRlY2a0VRcEVLRjg5azVLeUZjeHdCU2YzTjdPSDU2S3EyMnF3a3dSbXNFd1VJX2l1eVo3QmxwYVpKc2w5bEc2bVZXVERCNVAxc3pLUUQ1VThNQllLVnZTaFBmMmp2Zw?oc=5",
-     "published": "2026-12-22T07:07+00:00"
-    },
-    {
-     "title": "Ethereum layer 2 Eclipse sets Feb. 15 withdrawal deadline ahead of March 31 shutdown",
-     "source": "PrimeXBT",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcHJ0SUZ1UUZnUUxPemJDaUo4RUh3OUhldzRwZGpZNFRVbVp2SlNOeGNYV2JvTUt0RDBCYlI2d3hyNGlFN0RNZTc0UEVDem9zeU81THFBV3pUYklZNkwza21Vei1hOW45X0IyWi1HaDNpT1FSX2czWWdXRmJ0dmVZengzWWJyUjRGZThzV2FRaWZHd1RQSmxxbmZEb0xUbUp6VVc5bU1wV0l1SXM?oc=5",
-     "published": "2026-12-22T07:02+00:00"
-    },
-    {
-     "title": "Ethereum Price Analysis: ETH’s Rejection at $1.55K Puts $1.25K on the Map",
-     "source": "CryptoPotato",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmctQ1g4dUlGODA1UDZnSWlETFB6d2RBYVJHajZFemtlb0ZjWUptRERiR0puX3NuRzM3aERMYTQ2anFkVzdTcGxNUG1DcmphRVlkRXY5QmRmdTlHZWtseDRZcC1wZzFnRGtzYnlLNnVJVDI3MW5ESThrNDA3bUpqVFpQR0U0YnlIcEFVelUxLW05b3NWcmFaaXRMZw?oc=5",
-     "published": "2026-12-22T06:51+00:00"
     }
    ]
   }
@@ -175,46 +155,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "China acusa EUA de coagir países terceiros com restrições à exportação de chips",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/economia/china-acusa-eua-de-coagir-paises-terceiros-com-restricoes-a-exportacao-de-chips_n1787220",
-     "published": "2026-12-22T07:31+00:00",
-     "summary": "Pequim acusou hoje Washington de recorrer a sanções e à aplicação extraterritorial de legislação para obrigar países terceiros a adotar restrições tecnológicas, após o Congresso norte-americano reforçar os controlos à e…"
-    },
-    {
-     "title": "Guarda Revolucionária ataca sistemas antimíssil dos EUA em base no Kuwait",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/guarda-revolucionaria-ataca-sistemas-antimissil-dos-eua-em-base-no-kuwait_n1787198",
-     "published": "2026-12-22T07:27+00:00",
-     "summary": "A Guarda Revolucionária do Irão afirmou ter realizado, durante a madrugada, um ataque contra uma base militar no Kuwait que albergava sistemas antimíssil Patriot dos Estados Unidos (EUA), como resposta a uma violação do…"
-    },
-    {
-     "title": "SpaceX espera conseguir recuperação inédita de nave espacial",
+     "title": "Ataque à CGD. Qual a probabilidade de um roubo digital?",
      "source": "Observador",
-     "link": "https://observador.pt/2026/12/22/spacex-lanca-starship-em-nova-tentativa-de-voo-de-teste-e-recupera-foguetao/",
-     "published": "2026-12-22T07:26+00:00",
-     "summary": "SpaceX recuperou foguetão da nave espacial \"Starship\", que foi lançada para a órbita da terra com objetivo inédito de ser recuperada em duas fases. Nave propriamente dita é esperada esta terça-feira."
+     "link": "https://observador.pt/programas/explicador/ataque-a-cgd-qual-a-probabilidade-de-um-roubo-digital/",
+     "published": "2026-12-22T10:32+00:00",
+     "summary": "Rodrigo Adão de Fonseca, especialista em cibersegurança, explica a dificuldade de aceder aos sistemas críticos da Caixa, mas avisa que alguns dos ciberataques em Portugal são \"ensaios de guerra\"."
     },
     {
-     "title": "Ministro israelita da Defesa admite ter anulado ordem de ataque de Netanyahu para ataque ao Irão",
+     "title": "PSP e GNR registam mais de 1.700 acidentes em quatro dias",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/ministro-israelita-da-defesa-admite-ter-anulado-ordem-de-ataque-de-netanyahu_n1787180",
-     "published": "2026-12-22T07:24+00:00",
-     "summary": "O novo ministro da Defesa israelita, Avigdor Liberman, admitiu hoje que cancelou uma ordem do ex-chefe do Governo Benjamin Netanyahu para preparar um ataque contra o Irão, considerando que era \"manifestamente ilegal\" e…"
+     "link": "https://www.rtp.pt/noticias/pais/psp-e-gnr-registam-mais-de-1-700-acidentes-em-quatro-dias_n1787240",
+     "published": "2026-12-22T10:31+00:00",
+     "summary": "O excesso de velocidade, a condução sob efeito do álcool e a falta de inspeção estão entre as principais infrações detetadas pelas duas forças de segurança. No balaço provisório das operações de Natal e ano novo da PSP…"
     },
     {
-     "title": "PJ apreendeu este ano bens no valor de mais de 100 milhões",
+     "title": "Doença renal crónica: cuidar melhor e mais cedo",
      "source": "Observador",
-     "link": "https://observador.pt/2026/12/22/gabinete-da-pj-apreendeu-e-arrestou-este-ano-bens-no-valor-de-mais-de-100-milhoes-de-euros/",
-     "published": "2026-12-22T07:23+00:00",
-     "summary": "Diretor do Gabinete de Recuperação de Ativos afirma que o valor das apreensões \"está a aumentar este ano\". Maioria dos crimes estão relacionados com tráfico de estupefacientes."
+     "link": "https://observador.pt/especiais/doenca-renal-cronica-cuidar-melhor-e-mais-cedo/",
+     "published": "2026-12-22T10:29+00:00",
+     "summary": "Muitas pessoas só chegam à Nefrologia quando os rins já pouco funcionam. Mas um diagnóstico atempado e cuidados de saúde prestados em equipa a doentes mais informados podem mudar este percurso."
     },
     {
-     "title": "7h Leitão Amaro preside a reunião do Conselho do Ciberespaço",
+     "title": "Acclaimed acoustic guitarist Jon Gomm to perform in Lagoa",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/acclaimed-acoustic-guitarist-jon-gomm-perform-lagoa/",
+     "published": "2026-12-22T10:24+00:00",
+     "summary": "British guitarist and singer-songwriter Jon Gomm, whose unconventional approach to the acoustic guitar has earned him millions of fans online, is coming to the Algarve for a concert at Lagoa’s The post Acclaimed acousti…"
+    },
+    {
+     "title": "10h Montenegro acompanha missão de patrulhamento da costa",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/10h-montenegro-acompanha-missao-de-patrulhamento-da-costa_a1_1787244",
+     "published": "2026-12-22T10:24+00:00",
+     "summary": ""
+    },
+    {
+     "title": "As notícias das 10h",
      "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2601/",
-     "published": "2026-12-22T07:18+00:00",
-     "summary": "A reunião já estava marcada, mas ganha mais relevância depois do ataque à CGD. Ainda a possível visita do Papa Leão XIV a Portugal em 2027 e o encontro entre Trump e Eisenkot."
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2563/",
+     "published": "2026-12-22T10:20+00:00",
+     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
     }
    ],
    "failed_feeds": []
@@ -227,6 +207,13 @@
   },
   "ai": {
    "items": [
+    {
+     "title": "AI in science: 5 existential questions, answered",
+     "source": "MIT Tech Review",
+     "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+     "published": "2026-12-22T10:00+00:00",
+     "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. B…"
+    },
     {
      "title": "Nvidia scandal propels Congress to crack down on chip exports",
      "source": "The Verge AI",
@@ -261,13 +248,6 @@
      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
      "published": "2026-12-21T19:26+00:00",
      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven h…"
-    },
-    {
-     "title": "Anthropic debuts new models with controversial restrictions on AI research",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-     "published": "2026-12-21T14:00-05:00",
-     "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases wa…"
     }
    ],
    "failed_feeds": []
@@ -275,52 +255,59 @@
   "labs": {
    "items": [
     {
-     "title": "Anthropic Research Restrictions Draw Widespread Ire",
-     "source": "Silicon UK",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aMk80V2dUOUg1aWh5eWxqWktFT255RC1IVXZDZWh1TmdUT2h2YkQxSTVoSGZFLXBLdlAyTEJaVllWSW5wUGpaeUhsSGNiZkJhSUYxbmJVVTRDRmtrd3I5c2dZV0dUcWxRMmYzNmtXQQ?oc=5",
-     "published": "2026-12-22T07:32+00:00",
-     "summary": "Anthropic Research Restrictions Draw Widespread Ire Silicon UK"
+     "title": "Scoop: Anthropic's AI pause isn't actually slowing it down",
+     "source": "Axios",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ea2RpRFR2cnFKaGJhaWI0T1lGTmpxQjhaVWQzdnpTWEE0MklyNGxvdl9iVktBUzVnZ1R3V1gxTy1NMGVpTFA0dFBjLWhoU013UEppeHJxejdSNnpTZEl1SDFYcEJELXpRaGZXRmt0MV9BNUFGTnc?oc=5",
+     "published": "2026-12-22T10:10+00:00",
+     "summary": "Scoop: Anthropic's AI pause isn't actually slowing it down Axios"
     },
     {
-     "title": "Adobe partners with OpenAI to bring creative and marketing tools to ChatGPT",
-     "source": "Social Samosa",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb05OZ0lCTmhNQVE4TVh3Rm9HV3I3cnBJVktnTnA1SW5KZmM1QkcwUnQyQWhrTG1rOEd6VldMT0YtZVBwQ29na3BVVmU1b2xjU09TTllVMTFuOTFkVjJYWXRiNnkxQndqUnBXUFhlQXdlSFQzS0owWV9hNUVRRFhLQXNicV9KSHlzOGtDS1NnNmIxRnBwckZqc2Jkb3hxcWJqaVA1WHFQcUc3ajlmT2FR0gGvAUFVX3lxTE9vTk5nSUJOaE1BUThNWHdGb0dXcjdycElWS2dOcDVJbkpmYzVCRzBSdDJBaGtMbWs4R3pWV0xPRi1lUHBDb2drcFVWZTVvbGNTT1NOWVUxMW45MWRWMlhZdGI2eTFCd2pScFdQWGVBd2VIVDNLSjBZX2E1RVFEWEtBc2JxX0pIeXM4a0NLU2c2YjFGcHByRmpzYmRveHFxYmppUDVYcVBxRzdqOWZPYVE?oc=5",
-     "published": "2026-12-22T07:24+00:00",
-     "summary": "Adobe partners with OpenAI to bring creative and marketing tools to ChatGPT Social Samosa"
+     "title": "ChatGPT Go vs Plus: What $12 More a Month Gets You",
+     "source": "Digital Boom",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tblFreHIzLUNLNlFzeXpJNTNEWVR4YnBFYVF5WmtQUld6ZFNwOUhFVkZfWlhIM205ZnZRNEtnczd4OG5UZVhjNFhVeUtKUnBGR2hhaVpNSVczanphZE1SUWFZcw?oc=5",
+     "published": "2026-12-22T10:06+00:00",
+     "summary": "ChatGPT Go vs Plus: What $12 More a Month Gets You Digital Boom"
     },
     {
-     "title": "OpenAI Voyager Opens GPT-Ada Model to Select Firms and May Take Share of Their Revenue",
-     "source": "Tech Times",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYzctZjJ3emc3WVNyWDF2XzhUdGRQMUlnRklnSHNnbVkySHdTNWE0M2wwM2d6SUtzcEstNkVKS0JkS0FteW1MWVRMeXU2M3l0bkViUE9lS183ZFFfSjEyRV94QXBHWmFKVDUyc2V4ZnpnY1dxTHgwYU9HYnRybFlMWUhUMGwxRlhXRzJoeTg4dGZsSlE0YlVvczJkT2FmMGJnTFNhcDlZS3ZUUmQxR2FSdU5mdDhWWkdnR255dUh0RWRXY3czeVRYcTc0RQ?oc=5",
-     "published": "2026-12-22T07:20+00:00",
-     "summary": "OpenAI Voyager Opens GPT-Ada Model to Select Firms and May Take Share of Their Revenue Tech Times"
+     "title": "OpenAI’s Turbulent Week: Rogue Agent Experiment Halted as It Opens GPT-Ada to Partners and Adds Live Video, Cyber and Pacing Tools",
+     "source": "AI Insider",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSlZGTW5rbDBzbGJXZDA0R0RuSjhDVzFsOVNZaFFHZWVFMy1iUkF6NFlJTThNX1Y5bGlkT1h1VnMzX0hJN1ZQMGt5Rk9pV0tRY2I2dnhPUzJ6ZVR6enlxWVNfM0poMS1DWnlyaGxyNUF6VngzY3FDOVJPWDg0UzVsYWhndWVBTUJqQVlvNEx1LXJSaFpNZ0V6eDN6a0pzcnJWVG91YlF4aGtDblM5SGdtTThTRndaX3BYYkZIMXIydGpZWDFRT1puQXl4T2t5ekFhbVdNbXY3UENEMW1wODFKcFdQM2E3bmRGckJlZ3NsdHZwbXd4ZHpIaw?oc=5",
+     "published": "2026-12-22T10:04+00:00",
+     "summary": "OpenAI’s Turbulent Week: Rogue Agent Experiment Halted as It Opens GPT-Ada to Partners and Adds Live Video, Cyber and Pacing Tools AI Insider"
     },
     {
-     "title": "Anthropic launches Claude Sonnet 5.6 and Opus 5.6 models",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRjhEbF8zRTVFZWZNRnZuUG9pbWRBTFVxWDMzWlNOSG9YRF9XMDgzSzFPd2tXSUlBaFVrR0t5VzJRNmRxUllLLXhfWVJwcFRMdzZJV3FGSHZTc2lxM0tCNWtEMFRGWHk3MGtFeW93V09JNWZpaGVsZFdobTByMkhzVm9WLXl1aEU?oc=5",
-     "published": "2026-12-22T07:13+00:00",
-     "summary": "Anthropic launches Claude Sonnet 5.6 and Opus 5.6 models Yahoo Finance"
+     "title": "OpenAI's GPT-6.2 Cyber can find software flaws and try to break its own fixes",
+     "source": "YourStory.com",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZFZONzVWaGhiUTdWcmpMaXE0cEVicjhUcXBJTS1ldWgzVGFGaDhyVGluREFZOHBzSE1Oczh6ZEN0RUVqdDlUczBKZVM0ZmU5NkZoTVliWnV6TG41VkhuMkkwZnVCLXlKc21nd193c3RTNmZfSVgyRmNqY1ZKTUV4cG92Z0h5a2tkVlkyaVFqZUZoSE5hMFJlWklLTEhsdW5GUU5QOTY3eUVkQQ?oc=5",
+     "published": "2026-12-22T10:02+00:00",
+     "summary": "OpenAI's GPT-6.2 Cyber can find software flaws and try to break its own fixes YourStory.com"
     },
     {
-     "title": "AI barrier — OpenAI and Anthropic Erect High Cost and Tech Walls",
-     "source": "The Korea Daily",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQQWZRbWJsTi04ZTVpU3NNUDNieUUtaXRoaXdWVWEyZjlmdFBGM19lZXd2c0lxZU9MSzlYUE02V0xIRW9TWFZSSktiYnlXWU0zeDM1NHhKOVd4MmptTzQtejRhbVY?oc=5",
-     "published": "2026-12-22T07:09+00:00",
-     "summary": "AI barrier — OpenAI and Anthropic Erect High Cost and Tech Walls The Korea Daily"
+     "title": "SAP Eyes AI Planning Platform Used by Anthropic and Uber",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM1hPM0gtLWYxM3FKdmpCc1pMcTg1OWJFbl9OaDhYWmhVTnhMYmgyWHJwUFFJVG9vbm1kWEhKM1E1SnpneGNpLUZUbDRhSk5YbmJzNTFxOTBqMk5xRkliLTBHZFRqZnBtS19wSkFVOW81WFhQR2dtX1pfbFQyVGJ5LWlSOXZIM3h5UFU5ZnNIRHRWdHU3ZF95UHBnOHZTOVRLZFE?oc=5",
+     "published": "2026-12-22T09:57+00:00",
+     "summary": "SAP Eyes AI Planning Platform Used by Anthropic and Uber Benzinga"
     },
     {
-     "title": "Anthropic Expects Self-Improving AI by Next Summer, FT Report Says",
-     "source": "ClashReport",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOWZZWHRxcDJCSWZRMml5aktlYlNvWmo4cmxYVkJ3QWJlU3F0ZGZsaklYTFNUNW55ak4xN0FxRXItMVVkYjZMeC03cDY5bUk0X3BvUm1OVVpETHlQMnM4SElNYTJ3ZFBsRE9Sa0g3d1U3UDJQSlA1bTRsWm1aajRxd0dnNmNIU0FxYzBNLTNueGJySUVNOE9PTFRVMzRmZnVJcV9McllkVmlZbTQ1Mkp4b2wySEVZQjE1dW0wUjVZOE1oUDQ?oc=5",
-     "published": "2026-12-22T06:57+00:00",
-     "summary": "Anthropic Expects Self-Improving AI by Next Summer, FT Report Says ClashReport"
+     "title": "Anthropic Tests a 14-Day Speed Limit on AI Self-Improvement",
+     "source": "Technology Org",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR1NqekRGV1hNQjd3MXNXbk56ZDVxRzVWWG1xM1Bxa1ljcDZKNUlQWUYwQ1dwX1NRRmI3OGdqZm5nWHlQMkFWMUZ0cnRVeDJjSTFha0lTd3hQT2pud2tOT3pFZnFPM0tPdUhDc3JTUzFDYWlqQlQxNGFPNDZ0TnJBazlhc2NQZ2MyRmJqLWgzaTY3TndfNkVjNm0tU1cwNWZodjJqb2VObU1CaW8?oc=5",
+     "published": "2026-12-22T09:52+00:00",
+     "summary": "Anthropic Tests a 14-Day Speed Limit on AI Self-Improvement Technology Org"
     }
    ],
    "failed_feeds": []
   },
   "software": {
    "items": [
+    {
+     "title": "3.14.5",
+     "source": "Dart",
+     "link": "https://github.com/dart-lang/sdk/releases/tag/3.14.5",
+     "published": "2026-12-22T08:37+00:00",
+     "summary": "3.14.5"
+    },
     {
      "title": "v2.98.0",
      "source": "Git",
