@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-22T10:43:39+00:00",
-  "generated_at_lisbon": "2026-12-22T10:43:39+00:00",
+  "generated_at_utc": "2026-12-22T12:51:14+00:00",
+  "generated_at_lisbon": "2026-12-22T12:51:14+00:00",
   "brief_date": "2026-12-22",
   "markets": {
     "indices": {
@@ -31,32 +31,32 @@
     },
     "futures": {
       "S&P 500 futures": {
-        "last": 7386.5,
+        "last": 7387.75,
         "prev_close": 7414.75,
-        "change_pct": -0.38,
+        "change_pct": -0.36,
         "prev_close_date": "2026-12-21",
         "symbol": "ES=F"
       },
       "Nasdaq 100 futures": {
-        "last": 27848.5,
+        "last": 27816.75,
         "prev_close": 28177.5,
-        "change_pct": -1.17,
+        "change_pct": -1.28,
         "prev_close_date": "2026-12-21",
         "symbol": "NQ=F"
       },
       "Dow futures": {
-        "last": 50236.0,
+        "last": 50287.0,
         "prev_close": 50207.0,
-        "change_pct": 0.06,
+        "change_pct": 0.16,
         "prev_close_date": "2026-12-21",
         "symbol": "YM=F"
       }
     },
     "fx": {
       "EUR/USD": {
-        "last": 1.0705,
+        "last": 1.0694,
         "prev_close": 1.0681,
-        "change_pct": 0.23,
+        "change_pct": 0.13,
         "prev_close_date": "2026-12-21",
         "symbol": "EURUSD=X"
       }
@@ -794,21 +794,21 @@
     "all": [
       {
         "ticker": "BTC",
-        "price_usd": 45601,
-        "change_24h_pct": 0.97,
-        "as_of_utc": "2026-12-22T10:43:34+00:00"
+        "price_usd": 45204,
+        "change_24h_pct": 0.28,
+        "as_of_utc": "2026-12-22T12:50:57+00:00"
       },
       {
         "ticker": "ETH",
-        "price_usd": 1477.99,
-        "change_24h_pct": -0.9,
-        "as_of_utc": "2026-12-22T10:43:34+00:00"
+        "price_usd": 1464.34,
+        "change_24h_pct": -1.72,
+        "as_of_utc": "2026-12-22T12:50:33+00:00"
       },
       {
         "ticker": "SOL",
-        "price_usd": 57.84,
-        "change_24h_pct": -0.1,
-        "as_of_utc": "2026-12-22T10:43:22+00:00"
+        "price_usd": 57.21,
+        "change_24h_pct": -0.84,
+        "as_of_utc": "2026-12-22T12:50:48+00:00"
       }
     ],
     "source": "CoinGecko"
@@ -820,25 +820,25 @@
       "date": "2026-12-22",
       "summary": "Light showers",
       "temp_max_c": 15.2,
-      "temp_min_c": 12.1,
+      "temp_min_c": 12.4,
       "rain_chance_pct": 60,
       "rain_mm": 1.3,
-      "wind_max_kmh": 21.5,
-      "gusts_max_kmh": 43.2,
-      "wind_from_deg": 324,
+      "wind_max_kmh": 21.3,
+      "gusts_max_kmh": 43.6,
+      "wind_from_deg": 325,
       "sunrise": "07:52",
       "sunset": "17:18"
     },
     "tomorrow": {
       "date": "2026-12-23",
       "summary": "Fog",
-      "temp_max_c": 16.3,
+      "temp_max_c": 16.5,
       "temp_min_c": 10.3,
       "rain_chance_pct": 0,
       "rain_mm": 0.0,
-      "wind_max_kmh": 14.5,
-      "gusts_max_kmh": 27.7,
-      "wind_from_deg": 13,
+      "wind_max_kmh": 14.7,
+      "gusts_max_kmh": 27.0,
+      "wind_from_deg": 12,
       "sunrise": "07:53",
       "sunset": "17:18"
     }

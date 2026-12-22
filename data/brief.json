@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-22",
  "weekday": "Tuesday",
- "generated_at_lisbon": "2026-12-22T10:43:39+00:00",
+ "generated_at_lisbon": "2026-12-22T12:51:14+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,9 +13,9 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,349.16</td><td class=\"n\"><span class=\"up\">+0.66%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,017.28</td><td class=\"n\"><span class=\"up\">+0.52%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">49,799.83</td><td class=\"n\"><span class=\"up\">+0.45%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,386.50</td><td class=\"n\"><span class=\"down\">-0.38%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">27,848.50</td><td class=\"n\"><span class=\"down\">-1.17%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,236.00</td><td class=\"n\"><span class=\"up\">+0.06%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0705</td><td class=\"n\"><span class=\"up\">+0.23%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-21 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Light showers, 12–15°C, rain 60% (1.3 mm), wind 22 km/h NW (gusts 43). Sun 07:52–17:18.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 10–16°C, rain 0%, wind 14 km/h N (gusts 28). Sun 07:53–17:18.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": "<div class=\"mv\"><b>NET</b> <span class=\"up\">+6.18%</span> $398.00 — <!--CAUSE:NET--> <a href=\"https://www.fool.com/investing/2026/12/22/cloudflare-surged-by-more-than-70-this-year-is-it-still-a-buy-in-2027/\">Motley Fool</a></div><div class=\"mv\"><b>RDDT</b> <span class=\"up\">+5.19%</span> $113.44 — <!--CAUSE:RDDT--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/reddit-trades-premium-valuation-buy-163900581.html\">Zacks</a></div><div class=\"mv\"><b>SHOP</b> <span class=\"up\">+4.79%</span> $173.65 — <!--CAUSE:SHOP--> <a href=\"https://www.fool.com/coverage/moneyball/2026/12/21/global-e-online-s-2027-outlook-profit-rises-moat-widens-and-shopify-partnership-deepens/\">Motley Fool</a></div>"
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,349.16</td><td class=\"n\"><span class=\"up\">+0.66%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,017.28</td><td class=\"n\"><span class=\"up\">+0.52%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">49,799.83</td><td class=\"n\"><span class=\"up\">+0.45%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,387.75</td><td class=\"n\"><span class=\"down\">-0.36%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">27,816.75</td><td class=\"n\"><span class=\"down\">-1.28%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,287.00</td><td class=\"n\"><span class=\"up\">+0.16%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0694</td><td class=\"n\"><span class=\"up\">+0.13%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-21 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Light showers, 12–15°C, rain 60% (1.3 mm), wind 21 km/h NW (gusts 44). Sun 07:52–17:18.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 10–16°C, rain 0%, wind 15 km/h N (gusts 27). Sun 07:53–17:18.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
+  "movers": "<div class=\"mv\"><b>NET</b> <span class=\"up\">+6.18%</span> $398.00 — <!--CAUSE:NET--> <a href=\"https://www.trefis.com/stock/crwd/articles/636858/crowdstrike-jumped-6-after-doubling-this-year-13-of-19-jumps-like-it-were-lower-3-months-l/2026-12-21\">Trefis</a></div><div class=\"mv\"><b>RDDT</b> <span class=\"up\">+5.19%</span> $113.44 — <!--CAUSE:RDDT--> <a href=\"https://www.tikr.com/blog/53-upside-for-reddit-truist-thinks-so-and-heres-how?ref=yahoofinance&amp;tlnk=yf-261222-6r92gcgh\">TIKR</a></div><div class=\"mv\"><b>SHOP</b> <span class=\"up\">+4.79%</span> $173.65 — <!--CAUSE:SHOP--> <a href=\"https://www.fool.com/coverage/moneyball/2026/12/21/global-e-online-s-2027-outlook-profit-rises-moat-widens-and-shopify-partnership-deepens/\">Motley Fool</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-21",
@@ -23,6 +23,12 @@
   "no_movers": false,
   "mover_headlines": {
    "NET": [
+    {
+     "title": "CrowdStrike Jumped 6% After Doubling In A Year",
+     "source": "Trefis",
+     "link": "https://www.trefis.com/stock/crwd/articles/636858/crowdstrike-jumped-6-after-doubling-this-year-13-of-19-jumps-like-it-were-lower-3-months-l/2026-12-21",
+     "published": "2026-12-22T11:00+00:00"
+    },
     {
      "title": "Cloudflare Surged by More Than 70% This Year. Is It Still a Buy in 2027?",
      "source": "Motley Fool",
@@ -34,15 +40,15 @@
      "source": "TIKR",
      "link": "https://www.tikr.com/blog/cloudflare-soars-6-as-microsoft-ceo-warns-ai-cyber-costs-could-be-a-permanent-tax?ref=yahoofinance&tlnk=yf-261221-4q2f7fh3",
      "published": "2026-12-21T21:50+00:00"
-    },
-    {
-     "title": "Why Cloudflare’s Huge Compute Deal Does Not Make NET Stock Attractive",
-     "source": "Barchart",
-     "link": "https://www.barchart.com/story/news/9384911/why-cloudflares-huge-compute-deal-does-not-make-net-stock-attractive",
-     "published": "2026-12-21T20:56+00:00"
     }
    ],
    "RDDT": [
+    {
+     "title": "53% Upside for Reddit? Truist Thinks So, and Here’s How",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/53-upside-for-reddit-truist-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261222-6r92gcgh",
+     "published": "2026-12-22T06:29+00:00"
+    },
     {
      "title": "Reddit Trades at a Premium Valuation: Buy, Sell or Hold the Stock?",
      "source": "Zacks",
@@ -155,46 +161,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "Ataque à CGD. Qual a probabilidade de um roubo digital?",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/explicador/ataque-a-cgd-qual-a-probabilidade-de-um-roubo-digital/",
-     "published": "2026-12-22T10:32+00:00",
-     "summary": "Rodrigo Adão de Fonseca, especialista em cibersegurança, explica a dificuldade de aceder aos sistemas críticos da Caixa, mas avisa que alguns dos ciberataques em Portugal são \"ensaios de guerra\"."
-    },
-    {
-     "title": "PSP e GNR registam mais de 1.700 acidentes em quatro dias",
+     "title": "\"Café com o Presidente\". Autarca de freguesia de Coimbra conversa todos os meses com a população",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/pais/psp-e-gnr-registam-mais-de-1-700-acidentes-em-quatro-dias_n1787240",
-     "published": "2026-12-22T10:31+00:00",
-     "summary": "O excesso de velocidade, a condução sob efeito do álcool e a falta de inspeção estão entre as principais infrações detetadas pelas duas forças de segurança. No balaço provisório das operações de Natal e ano novo da PSP…"
+     "link": "https://www.rtp.pt/noticias/pais/cafe-com-o-presidente-autarca-de-freguesia-de-coimbra-conversa-todos-os-meses-com-a-populacao_n1787269",
+     "published": "2026-12-22T12:47+00:00",
+     "summary": "Na união das freguesias de Eiras e São Paulo de Frades, no concelho de Coimbra, o presidente da Junta conversa uma vez por mês com a população à mesa do café."
     },
     {
-     "title": "Doença renal crónica: cuidar melhor e mais cedo",
+     "title": "Brincos, coffrets e vinho: que presentes até 100€ sugere ...",
      "source": "Observador",
-     "link": "https://observador.pt/especiais/doenca-renal-cronica-cuidar-melhor-e-mais-cedo/",
-     "published": "2026-12-22T10:29+00:00",
-     "summary": "Muitas pessoas só chegam à Nefrologia quando os rins já pouco funcionam. Mas um diagnóstico atempado e cuidados de saúde prestados em equipa a doentes mais informados podem mudar este percurso."
+     "link": "https://observador.pt/programas/mundo-ia/brincos-coffrets-e-vinho-que-presentes-ate-100e-sugere-a-ia/",
+     "published": "2026-12-22T12:47+00:00",
+     "summary": "Se deixa a compra de presentes de Natal para a última, nada tema: os assistentes de IA estão cá para ajudar. A Rádio Observador fez um teste e até correu bem. Ainda as novidades na Anthropic e Nvidia."
     },
     {
-     "title": "Acclaimed acoustic guitarist Jon Gomm to perform in Lagoa",
+     "title": "O que torna um anúncio de Natal inesquecível? — Debate",
+     "source": "Observador",
+     "link": "https://observador.pt/programas/contra-corrente/o-que-torna-um-anuncio-de-natal-inesquecivel-debate/",
+     "published": "2026-12-22T12:45+00:00",
+     "summary": "Chegam todos os anos, trazem música, luzes e histórias emocionantes. Os anúncios de Natal já fazem parte da tradição. Mas afinal, qual é a receita para criar um anúncio que fica na memória?"
+    },
+    {
+     "title": "Government amends regime for agency doctors “to avoid losing hundreds”",
      "source": "Portugal Resident",
-     "link": "https://www.portugalresident.com/acclaimed-acoustic-guitarist-jon-gomm-perform-lagoa/",
-     "published": "2026-12-22T10:24+00:00",
-     "summary": "British guitarist and singer-songwriter Jon Gomm, whose unconventional approach to the acoustic guitar has earned him millions of fans online, is coming to the Algarve for a concert at Lagoa’s The post Acclaimed acousti…"
+     "link": "https://www.portugalresident.com/government-amends-regime-for-agency-doctors-to-avoid-losing-hundreds/",
+     "published": "2026-12-22T12:42+00:00",
+     "summary": "The government has approved an adjustment to the regime (of its own making) governing agency (temporary contract) doctors) to ensure that healthcare units—particularly those south of Lisbon—do not lose hundreds The post…"
     },
     {
-     "title": "10h Montenegro acompanha missão de patrulhamento da costa",
+     "title": "12h CGD garante segurança de dados após ciberataque",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/10h-montenegro-acompanha-missao-de-patrulhamento-da-costa_a1_1787244",
-     "published": "2026-12-22T10:24+00:00",
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/12h-cgd-garante-seguranca-de-dados-apos-ciberataque_a1_1787264",
+     "published": "2026-12-22T12:32+00:00",
      "summary": ""
     },
     {
-     "title": "As notícias das 10h",
+     "title": "Dominios.pt alvo de ciberataque que acedeu a dados pessoais",
      "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2563/",
-     "published": "2026-12-22T10:20+00:00",
-     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
+     "link": "https://observador.pt/2026/12/22/tecnologica-dominios-pt-alvo-de-ciberataque-que-acede-a-dados-pessoais-de-clientes/",
+     "published": "2026-12-22T12:27+00:00",
+     "summary": "Empresa portuguesa de serviços tecnológicos foi alvo de um ciberataque que teve acesso e extraiu dados de clientes, como nomes, morada, código postal, número de telefone e documentação contida."
     }
    ],
    "failed_feeds": []
@@ -207,6 +213,13 @@
   },
   "ai": {
    "items": [
+    {
+     "title": "Meta Muses can now talk to each other",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+     "published": "2026-12-22T05:41-05:00",
+     "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and collea…"
+    },
     {
      "title": "AI in science: 5 existential questions, answered",
      "source": "MIT Tech Review",
@@ -241,13 +254,6 @@
      "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
      "published": "2026-12-21T20:29+00:00",
      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker."
-    },
-    {
-     "title": "Why biologists sense an AI reckoning ahead",
-     "source": "MIT Tech Review",
-     "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-     "published": "2026-12-21T19:26+00:00",
-     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven h…"
     }
    ],
    "failed_feeds": []
@@ -255,46 +261,46 @@
   "labs": {
    "items": [
     {
-     "title": "Scoop: Anthropic's AI pause isn't actually slowing it down",
-     "source": "Axios",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ea2RpRFR2cnFKaGJhaWI0T1lGTmpxQjhaVWQzdnpTWEE0MklyNGxvdl9iVktBUzVnZ1R3V1gxTy1NMGVpTFA0dFBjLWhoU013UEppeHJxejdSNnpTZEl1SDFYcEJELXpRaGZXRmt0MV9BNUFGTnc?oc=5",
-     "published": "2026-12-22T10:10+00:00",
-     "summary": "Scoop: Anthropic's AI pause isn't actually slowing it down Axios"
+     "title": "Claude Opus 5.6 Posts 73.0% Coding Score; Older Claude Models Answered 15.2% of Test Requests",
+     "source": "Tech Times",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRldrd0RVb1Y1NE5nVkVUelJPM0JlZ0Fza1NXYWN6eHE3Y09PRVNjYmN0MHFoNk0wT1hDZHIwb1NWMWE1Mzhka040VEV2UmdBYnlNamlzYmhfZmUtNG14UUtSbTU4RGdiLWx1blUxMWxBMWVzUDZRREJ0SWVfZDJLUklXZUtzLS1nOUIwWXlaNEN6Qy02S25wbFdzbzRRVk1XemdSVGRQRVhkdEJ6RWIyS2JzUEd0U295eUppYTEzRm5EdEJQWWtSZ3YwN3RCYmZ4ZjVuYUl3?oc=5",
+     "published": "2026-12-22T12:42+00:00",
+     "summary": "Claude Opus 5.6 Posts 73.0% Coding Score; Older Claude Models Answered 15.2% of Test Requests Tech Times"
     },
     {
-     "title": "ChatGPT Go vs Plus: What $12 More a Month Gets You",
-     "source": "Digital Boom",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tblFreHIzLUNLNlFzeXpJNTNEWVR4YnBFYVF5WmtQUld6ZFNwOUhFVkZfWlhIM205ZnZRNEtnczd4OG5UZVhjNFhVeUtKUnBGR2hhaVpNSVczanphZE1SUWFZcw?oc=5",
-     "published": "2026-12-22T10:06+00:00",
-     "summary": "ChatGPT Go vs Plus: What $12 More a Month Gets You Digital Boom"
+     "title": "Bruce Burke: Anthropic Just Industrialized Biological Discovery For $100 Million",
+     "source": "Oncodaily",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zdTJ6Y2gzRUZHQ1l2Nnp6M0VKMzU5VlNKZlJicXYtRm1ZRl9GUzFWc2dTdEcwT190M2hTZUR0dkpLVGRoRDQyWktkZVZqRURyOG05YjFaYzZzcmM?oc=5",
+     "published": "2026-12-22T12:40+00:00",
+     "summary": "Bruce Burke: Anthropic Just Industrialized Biological Discovery For $100 Million Oncodaily"
     },
     {
-     "title": "OpenAI’s Turbulent Week: Rogue Agent Experiment Halted as It Opens GPT-Ada to Partners and Adds Live Video, Cyber and Pacing Tools",
-     "source": "AI Insider",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSlZGTW5rbDBzbGJXZDA0R0RuSjhDVzFsOVNZaFFHZWVFMy1iUkF6NFlJTThNX1Y5bGlkT1h1VnMzX0hJN1ZQMGt5Rk9pV0tRY2I2dnhPUzJ6ZVR6enlxWVNfM0poMS1DWnlyaGxyNUF6VngzY3FDOVJPWDg0UzVsYWhndWVBTUJqQVlvNEx1LXJSaFpNZ0V6eDN6a0pzcnJWVG91YlF4aGtDblM5SGdtTThTRndaX3BYYkZIMXIydGpZWDFRT1puQXl4T2t5ekFhbVdNbXY3UENEMW1wODFKcFdQM2E3bmRGckJlZ3NsdHZwbXd4ZHpIaw?oc=5",
-     "published": "2026-12-22T10:04+00:00",
-     "summary": "OpenAI’s Turbulent Week: Rogue Agent Experiment Halted as It Opens GPT-Ada to Partners and Adds Live Video, Cyber and Pacing Tools AI Insider"
+     "title": "Nvidia, Broadcom, AMD, Anthropic, and More Stocks That Explain Today’s Market",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5",
+     "published": "2026-12-22T12:35+00:00",
+     "summary": "Nvidia, Broadcom, AMD, Anthropic, and More Stocks That Explain Today’s Market Barron's"
     },
     {
-     "title": "OpenAI's GPT-6.2 Cyber can find software flaws and try to break its own fixes",
-     "source": "YourStory.com",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZFZONzVWaGhiUTdWcmpMaXE0cEVicjhUcXBJTS1ldWgzVGFGaDhyVGluREFZOHBzSE1Oczh6ZEN0RUVqdDlUczBKZVM0ZmU5NkZoTVliWnV6TG41VkhuMkkwZnVCLXlKc21nd193c3RTNmZfSVgyRmNqY1ZKTUV4cG92Z0h5a2tkVlkyaVFqZUZoSE5hMFJlWklLTEhsdW5GUU5QOTY3eUVkQQ?oc=5",
-     "published": "2026-12-22T10:02+00:00",
-     "summary": "OpenAI's GPT-6.2 Cyber can find software flaws and try to break its own fixes YourStory.com"
+     "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+     "source": "The Hacker News",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
+     "published": "2026-12-22T12:01+00:00",
+     "summary": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities The Hacker News"
     },
     {
-     "title": "SAP Eyes AI Planning Platform Used by Anthropic and Uber",
-     "source": "Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM1hPM0gtLWYxM3FKdmpCc1pMcTg1OWJFbl9OaDhYWmhVTnhMYmgyWHJwUFFJVG9vbm1kWEhKM1E1SnpneGNpLUZUbDRhSk5YbmJzNTFxOTBqMk5xRkliLTBHZFRqZnBtS19wSkFVOW81WFhQR2dtX1pfbFQyVGJ5LWlSOXZIM3h5UFU5ZnNIRHRWdHU3ZF95UHBnOHZTOVRLZFE?oc=5",
-     "published": "2026-12-22T09:57+00:00",
-     "summary": "SAP Eyes AI Planning Platform Used by Anthropic and Uber Benzinga"
+     "title": "OpenAI’s Voyager plan offers early access to GPT-Ada, amid AI agent safety concerns",
+     "source": "The Financial Express",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQzI5V0ZZTEJucWJtVFdxM3lWQ2lTMFFoVjFmaTdubm8yVUJ6QWg5OFpmUW9CbHNNWnRxRFJqVG12MGY5MjFvTlc2dE5hSEhzeXBZVDUxZ3BxTWdPTGJnX1phcm9VNWNjeVgyLTVYeGVaX2dlamlLeGIwblVUTHNvd2xQVmdia3J1aWQyX2RQMmI3OVdWeXlFTmVqdmlZNnNWbHpMaEJDM1BzUXlTcEcxVXFsOS1RQjcxY2doQzUzM2dBdTRKTlo0NzhYdW9MbEQ0enJPTmFR0gHcAUFVX3lxTE1KQ3l6bVMzNFZqZlpxXzEwNTlodHFZbm1fOTA1RjJJUVlNYTNSOE54X0lSLU5waENuUkk5NEdlTE5RUGg5N2kwekJmaG9ha3JQYVpXTWVoZmFEZG5NUm9icGotS0psVFhCZXpGVVJ2QWlBUXd6YjdFc3VzZF9NSHUtRDROUVNGWXNadndmRVlzQXhQRVIyaHZuQ0RKaU5tTHNoLVd5eUFVZ2Vla3JtYkhOUFpDWkE2RmpfU0RHeUdwSjVVdV9UYnlkc2JnVUlYQmplRVVIZHlINmp2VGo?oc=5",
+     "published": "2026-12-22T11:26+00:00",
+     "summary": "OpenAI’s Voyager plan offers early access to GPT-Ada, amid AI agent safety concerns The Financial Express"
     },
     {
-     "title": "Anthropic Tests a 14-Day Speed Limit on AI Self-Improvement",
-     "source": "Technology Org",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR1NqekRGV1hNQjd3MXNXbk56ZDVxRzVWWG1xM1Bxa1ljcDZKNUlQWUYwQ1dwX1NRRmI3OGdqZm5nWHlQMkFWMUZ0cnRVeDJjSTFha0lTd3hQT2pud2tOT3pFZnFPM0tPdUhDc3JTUzFDYWlqQlQxNGFPNDZ0TnJBazlhc2NQZ2MyRmJqLWgzaTY3TndfNkVjNm0tU1cwNWZodjJqb2VObU1CaW8?oc=5",
-     "published": "2026-12-22T09:52+00:00",
-     "summary": "Anthropic Tests a 14-Day Speed Limit on AI Self-Improvement Technology Org"
+     "title": "ChatGPT’s Skydive Offers a Futuristic Way of Computing, With Trade-Offs",
+     "source": "Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd3ZjODRkUktyVUxBaDJ1NGhfenlHNTVha1U0a054Y2dYZi0zS3V0QW5GSkJpMUlseENUYnBSQlQ5MzVzR1F3QnpCTHFmcXRWNDVsUDJmMXBOTGZFSURvT2ZCNnBxc1JTUVV4b0RXRXduanQwMEFZbWdGa2pSS2lFQ29qMFE2RENxOGJMV2JTZ3ZSYzVDSC1aU0t0WHNHQnhnZ3JSbnJMaHBkT2JMbWpQYTRZa0hZekxZcjI0TA?oc=5",
+     "published": "2026-12-22T11:00+00:00",
+     "summary": "ChatGPT’s Skydive Offers a Futuristic Way of Computing, With Trade-Offs Bloomberg.com"
     }
    ],
    "failed_feeds": []
