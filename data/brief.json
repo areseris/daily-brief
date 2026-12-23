@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-23",
  "weekday": "Wednesday",
- "generated_at_lisbon": "2026-12-23T06:22:55+00:00",
+ "generated_at_lisbon": "2026-12-23T07:14:56+00:00",
  "blocks_failed": [
   "markets"
  ],
@@ -17,14 +17,53 @@
  "html": {
   "markets": "",
   "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 9–16°C, rain 0%, wind 12 km/h N (gusts 24). Sun 07:53–17:18.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 8–16°C, rain 0%, wind 11 km/h E (gusts 20). Sun 07:53–17:19.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": "<div class=\"mv\"><b>BTC</b> <span class=\"up\">+5.01%</span> $47,159.00 — <!--CAUSE:BTC--></div>"
+  "movers": "<div class=\"mv\"><b>BTC</b> <span class=\"up\">+5.56%</span> $47,260.00 — <!--CAUSE:BTC--> <a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNYWg4am8xeDdvQWlKWFBnQTVBNE1kRjNNczZfUXdUWUtFNGVsSUN6UmcwSUFIYUZVLUVkcVlwaW9GT2ROamNOYzlhV0QxcWs0VHUzWTM2LU96ZHFkU1pyeExyMHJpaS1ySDYya1dFeVUzVkNucGtoYmJ2aFRGelFGSVZEZ1QzSVBRRDQyb051RGNqVUZxZ0M3TVNYdkozMWdXNVhuTzFINmZWWnZiNXZJWkowNXJrZw?oc=5\">Robinhood</a></div><div class=\"mv\"><b>ETH</b> <span class=\"up\">+5.05%</span> $1,522.19 — <!--CAUSE:ETH--> <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjdlZ3lPcUtFQlUwbkxFZzdKN2J4a2daQV82cElTRFhxRUxQN1RsMGpyV29tbmZMZnRGbDFoR0RuUVNJSUwyVEZuSGVHM0pZd0V0LWN5SWdobEJzSV9SYmdVelcwTjI4OEdvdnB3SHhqSTNSdHVxc2JzVTQybnV5eXZVN3RvVFhabnVzOEVqaHRfVGc?oc=5\">PrimeXBT</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-22",
   "threshold_pct": 4.0,
   "no_movers": false,
   "mover_headlines": {
-   "BTC": []
+   "BTC": [
+    {
+     "title": "BTC price range on Dec 23, 2026 at 3am EST Crypto Prediction Market",
+     "source": "Robinhood",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYWg4am8xeDdvQWlKWFBnQTVBNE1kRjNNczZfUXdUWUtFNGVsSUN6UmcwSUFIYUZVLUVkcVlwaW9GT2ROamNOYzlhV0QxcWs0VHUzWTM2LU96ZHFkU1pyeExyMHJpaS1ySDYya1dFeVUzVkNucGtoYmJ2aFRGelFGSVZEZ1QzSVBRRDQyb051RGNqVUZxZ0M3TVNYdkozMWdXNVhuTzFINmZWWnZiNXZJWkowNXJrZw?oc=5",
+     "published": "2026-12-23T07:03+00:00"
+    },
+    {
+     "title": "Bitcoin fell over a week in which buyers led on Binance all seven days",
+     "source": "PrimeXBT",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORFdCaVRwcjdvS2VlODVWQUZHZHRKN1Rnb2FPSjdwS1BXNkFwbzl2SGdEaDRnMjNxS000TFUzdmRRZm1KX3pnVkxfMktDUkR4X0RtUnRWSS1XUGZZMmNvUExheThYRXJ2TXZDOVRfVmZ3bmN4TFZleS1yWnVTalFxRkU5anA0cGM5VElweFJmVUpzb1Q5RXF0UnloNzFnQQ?oc=5",
+     "published": "2026-12-23T07:02+00:00"
+    },
+    {
+     "title": "Cryptocurrencies Price Prediction: Dogecoin, Ethereum & Bitcoin – Asian Wrap 23 December",
+     "source": "FXStreet",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ29sY2hyQlRFQXhyWm5JMU5Mc3pfeTgxM29UQmtLdVBsLVA3WUhaRUtnQktLXzBXS0xidkVDanZSY1hsRHlxRWNPbkcwcmZVd3pva0Y2T1VWTUVkcnpuU1d4cG9FemNBa1ROUDdtRHROTkNBRlBJd0V5Z2ZPUlAySmJrYmNRWUp6a0FaeS1MNWZmTl9tRDZKY1VycGV3dnpkRUJyTnQ0Mjd0WlVBbHUyOXZIT3FtWkc4SXBZOFFNYkE4dzE4X3duem9RdGtpd21mbE9kNU94N0hNZw?oc=5",
+     "published": "2026-12-23T06:33+00:00"
+    }
+   ],
+   "ETH": [
+    {
+     "title": "Ethereum developers pick pq-orbit to headline the Izar upgrade",
+     "source": "PrimeXBT",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjdlZ3lPcUtFQlUwbkxFZzdKN2J4a2daQV82cElTRFhxRUxQN1RsMGpyV29tbmZMZnRGbDFoR0RuUVNJSUwyVEZuSGVHM0pZd0V0LWN5SWdobEJzSV9SYmdVelcwTjI4OEdvdnB3SHhqSTNSdHVxc2JzVTQybnV5eXZVN3RvVFhabnVzOEVqaHRfVGc?oc=5",
+     "published": "2026-12-23T07:02+00:00"
+    },
+    {
+     "title": "Dogecoin says hacked third-party bridge was not an official link to Ethereum",
+     "source": "PrimeXBT",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRVhHejVuY3JJbktrbGx4dHVfTXVNcDlCWnFiNXBTU1J0S201RnRMYU5VcEw4cEU4ZW5Tb2lrdDVPVmNxZzRpcWNsYnVRakdlU09LR2NBeVhVZUtjYUZra3FidjA3enZnaXhxamZlczhRUlJ5c2dwMXY2enRQQ1VyTXJ6UlNhc1F3amRLZU93YUNkZlZmNl94b0tNdkdxZFJQbUpZZk9R?oc=5",
+     "published": "2026-12-23T07:02+00:00"
+    },
+    {
+     "title": "Cryptocurrencies Price Prediction: Dogecoin, Ethereum & Bitcoin – Asian Wrap 23 December",
+     "source": "FXStreet",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ29sY2hyQlRFQXhyWm5JMU5Mc3pfeTgxM29UQmtLdVBsLVA3WUhaRUtnQktLXzBXS0xidkVDanZSY1hsRHlxRWNPbkcwcmZVd3pva0Y2T1VWTUVkcnpuU1d4cG9FemNBa1ROUDdtRHROTkNBRlBJd0V5Z2ZPUlAySmJrYmNRWUp6a0FaeS1MNWZmTl9tRDZKY1VycGV3dnpkRUJyTnQ0Mjd0WlVBbHUyOXZIT3FtWkc4SXBZOFFNYkE4dzE4X3duem9RdGtpd21mbE9kNU94N0hNZw?oc=5",
+     "published": "2026-12-23T06:33+00:00"
+    }
+   ]
   }
  },
  "earnings_next_7_days": [],
@@ -97,46 +136,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "As notícias das 6h",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2590/",
-     "published": "2026-12-23T06:14+00:00",
-     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
-    },
-    {
-     "title": "5h Concorrência multa hospitais privados por acordo de preços com ADSE",
+     "title": "Ataques paquistaneses causam 12 civis mortos e 20 feridos no Afeganistão",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/5h-concorrencia-multa-hospitais-privados-por-acordo-de-precos-com-adse_a1_1787400",
-     "published": "2026-12-23T06:12+00:00",
-     "summary": ""
+     "link": "https://www.rtp.pt/noticias/mundo/ataques-paquistaneses-causam-12-civis-mortos-e-20-feridos-no-afeganistao_n1787403",
+     "published": "2026-12-23T06:54+00:00",
+     "summary": "Pelo menos 12 civis morreram, a maioria mulheres e crianças, e cerca de 20 ficaram feridos num ataque aéreo paquistanês contra a província de Paktika, no sudeste do Afeganistão, informou hoje o Governo dos talibãs."
     },
     {
-     "title": "IA? Detalhes de moda que são hoje o verdadeiro luxo",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/do-avesso/ia-detalhes-de-moda-que-sao-hoje-o-verdadeiro-luxo/",
-     "published": "2026-12-23T06:02+00:00",
-     "summary": "Anúncios de Natal desenhados à mão, atendimento personalizado, o simples facto de não termos que pagar por um saco bonito, ou um serviço pós-venda irrepreensível. A que chamamos luxo?"
-    },
-    {
-     "title": "O Museu de Arte Sacra da Sé de Viseu",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/a-historia-das-historias/o-museu-de-arte-sacra-da-se-de-viseu/",
-     "published": "2026-12-23T06:01+00:00",
-     "summary": "Alguns destaques deste Museu criado em 1932 dentro da Sé: a imagem articulada da Virgem, as arquetas-relicários roubadas e recuperadas e a caixa civil trecentista e o órgão de tubos positivo"
-    },
-    {
-     "title": "4h Pordata. Portugal tem famílias cada vez mais pequenas e com menos crianças",
+     "title": "Seis distritos do continente sob aviso amarelo quinta-feira devido à agitação marítima",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/4h-pordata-portugal-tem-familias-cada-vez-mais-pequenas-e-com-menos-criancas_a1_1787396",
-     "published": "2026-12-23T05:17+00:00",
-     "summary": ""
+     "link": "https://www.rtp.pt/noticias/pais/seis-distritos-do-continente-sob-aviso-amarelo-quinta-feira-devido-a-agitacao-maritima_n1787404",
+     "published": "2026-12-23T06:54+00:00",
+     "summary": "Os distritos do Porto, Viana do Castelo, Leiria, Aveiro, Coimbra e Braga vão estar na quinta-feira sob aviso amarelo devido à previsão de agitação marítima, segundo o Instituto Português do Mar e da Atmosfera (IPMA)."
     },
     {
-     "title": "3h Rússia ataca cidades da Ucrânia. Há pelo menos sete mortos",
+     "title": "Novo balanço aponta para 31 mortos devido a enxurrada de lama no Peru",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/3h-russia-ataca-cidades-da-ucrania-ha-pelo-menos-sete-mortos_a1_1787390",
-     "published": "2026-12-23T03:48+00:00",
-     "summary": ""
+     "link": "https://www.rtp.pt/noticias/mundo/novo-balanco-aponta-para-31-mortos-devido-a-enxurrada-de-lama-no-peru_n1787394",
+     "published": "2026-12-23T06:53+00:00",
+     "summary": "Pelo menos 31 pessoas morreram e mais de uma centena ficaram feridas num enxurrada de lama que soterrou vários veículos no sudeste do Peru, de acordo com um novo balanço do Governo."
+    },
+    {
+     "title": "SCP - EST. \"É Natal. Vamos deixar a arbitragem de lado\"",
+     "source": "Observador",
+     "link": "https://observador.pt/programas/vamos-a-bola/scp-est-e-natal-vamos-deixar-a-arbitragem-de-lado/",
+     "published": "2026-12-23T06:42+00:00",
+     "summary": "Paulo Fonseca recusa comentar os três golos anulados ao Sporting diante do Estoril. Treinador dos leões vê uma equipa preparada para ir à Luz. Ainda, Lazio quebra jejum de sete anos sem títulos."
+    },
+    {
+     "title": "26% dos agregados portugueses constituídos por uma só pessoa",
+     "source": "Observador",
+     "link": "https://observador.pt/programas/conferencia-de-imprensa/26-dos-agregados-portugueses-constituidos-por-uma-so-pessoa/",
+     "published": "2026-12-23T06:38+00:00",
+     "summary": "O DN faz manchete com os dados da Pordata divulgados hoje pela Fundação Francisco Manuel dos Santos. Em Espanha, o início da XVI legislatura espanhola está em destaque no El Mundo e no El País."
+    },
+    {
+     "title": "A crónica verbosa e insípida de um confinamento privilegiado",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/23/tempo-suspenso-a-cronica-verbosa-e-insossa-de-um-confinamento-privilegiado/",
+     "published": "2026-12-23T06:30+00:00",
+     "summary": "Olivier Assayas evoca, em \"Tempo Suspenso\", o período da pandemia em que esteve confinado com o irmão, e as respectivas namoradas, na casa da família no campo. Eurico de Barros dá-lhe duas estrelas."
     }
    ],
    "failed_feeds": []
@@ -197,52 +236,49 @@
   "labs": {
    "items": [
     {
-     "title": "v2.1.357",
-     "source": "Claude Code releases",
-     "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
-     "published": "2026-12-23T03:05+00:00",
-     "summary": "What's changed Bug fixes and reliability improvements"
+     "title": "OpenAI Unveils New Model Enabling Robots to Unlock Doors and Retrieve Vases Autonomously",
+     "source": "Gasgoo",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQjRIRjlramtTY09zbC01M0RtcWx2MHJSTE1IS0Ytb29jeUtKYnUxWDRuZURGelphd1J0OGE3aDRRWWROOVdMaGFxZVBlS0RFNFpjazUwY3ExdzU3aVVVNW1aS19TWWxGLWdDaGlyLTEwRjBkcGFsNVF1WkNDVl9pQ1ljRDAtMm1rOElLaFhyMVJTaWt3akMyRWt6c3NYQ1ppeWdEUENZV3Byd2lwdkdjcDJQNFBRQkt3SGxVZ0JOS2g4NW1kcHhLWnItanp2WjJMVWtLMWdReUpHVTh5NWRxYV9aLW0?oc=5",
+     "published": "2026-12-23T06:47+00:00",
+     "summary": "OpenAI Unveils New Model Enabling Robots to Unlock Doors and Retrieve Vases Autonomously Gasgoo"
     },
     {
-     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/chatgpt-financial-services-updates",
-     "published": "2026-12-22T19:00+00:00",
-     "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+     "title": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan",
+     "source": "CoinDesk",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelZ0VmdDR2EzNUFDTGw4N1RuUzVqb2U1a2QzWDdLZnRCTzVkVzlpZXFRU3YzOWtwSmxMVE1aeEtPN3Y3cGYteU5qMDJDdWM4YlROV1VQdUp2emgyUi1YLVdSRjZtTFo5bjBsRmpLTUtOdW81d3czczN2V0VnWTBibmpObjJsV2R1NTh5NDhqZVFRN2pnbGtDR3B4dDBaTTlMVGt0a091cmNlOF9zbU1hT19veDRyaDMyVUh0emdYOGw?oc=5",
+     "published": "2026-12-23T06:43+00:00",
+     "summary": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan CoinDesk"
     },
     {
-     "title": "v2.1.356",
-     "source": "Claude Code releases",
-     "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
-     "published": "2026-12-22T18:45+00:00",
-     "summary": "What's changed Bug fixes and reliability improvements"
+     "title": "OpenAI's GPT-6.3 Astra just blew away Claude and 17 other AI rivals in a business experiment — turning $5,550 into $73K while 4 models went bankrupt",
+     "source": "Tom's Guide",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSGZZZTdsNWpxYWpDZGctV0xkamxRRldnMmxZUDlhZHIyZFhzanFzdno5Mk1heTRSVTlNTUdVUnp1aU85Z0d3YkRlUkhJdFdQaTcxd0dkSWl3MXN3TlRhRi04ZEI4ZlFTdkFuYlFqbGxwaU9LR0VIZkoyVGlMTWxxMUw5NFVwUUY0bl95U2JRRVQxRlYwZ0dleGVaSzlpajNBblhPbUFkaVNoS3V5NnBfYlhDOEhST1A5bEtfd0lzV3o3UUFqTmxSWGQ4dXcwS0w4TkF1ejlsWmRxTEVKQ3JzY3Fsc3ZhLVNK?oc=5",
+     "published": "2026-12-23T06:37+00:00",
+     "summary": "OpenAI's GPT-6.3 Astra just blew away Claude and 17 other AI rivals in a business experiment — turning $5,550 into $73K while 4 models went bankrupt Tom's Guide"
     },
     {
-     "title": "An update on OpenAI’s approach to safety cases",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/openai-safety-cases-update",
-     "published": "2026-12-22T12:00+00:00",
-     "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+     "title": "Voice-controlled ChatGPT in action. We tested Skydive in Korea",
+     "source": "The Korea Herald",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4VkdvZ3MwMmZJZWRVR0VyUFVqVVBUUjk5VHBWR1YzcXNDbHhDUTdHREdVeHNoUUJBdE9IWklQYmFkNzlrX192djdhSHJPcWRSeFZzSmpfbw?oc=5",
+     "published": "2026-12-23T06:21+00:00",
+     "summary": "Voice-controlled ChatGPT in action. We tested Skydive in Korea The Korea Herald"
     },
     {
-     "title": "v2.1.355",
-     "source": "Claude Code releases",
-     "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
-     "published": "2026-12-22T05:55+00:00",
-     "summary": "What's changed Bug fixes and reliability improvements"
+     "title": "Bitcoin Tops $49,000 After Anthropic Posts Claude’s Crypto Notes",
+     "source": "ClashReport",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQzc1WlRZWVB0UmVJWXh5Yk42X3d5TG56NUF4cUpoNndpWHo3ai1IUUd3eFdRZGI0dnJackJEYWVYNHA3NXlrTm9aNy1VUjJWSjdfNV8wQ3EyaFlhdFdydFQzMmt6OUlNUFloZ1d0OUdGSmVsMmlUYkhELWxTYlFVWlpvU3QwYndLN01zazV4ZXNIbjMwXy1OaWQ3SWFweEFzU3lWcFpmRWZJUlo0WEZNdHJmUmdJM25CNjZWYjV3QnE5R3BvZ0E?oc=5",
+     "published": "2026-12-23T06:18+00:00",
+     "summary": "Bitcoin Tops $49,000 After Anthropic Posts Claude’s Crypto Notes ClashReport"
     },
     {
-     "title": "Opening an OpenAI Office in Canada",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-     "published": "2026-12-22T00:00+00:00",
-     "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+     "title": "Anthropic’s AI agents could evade human oversight, independent study finds",
+     "source": "PRESS Insider",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EbHQ3eGlkbUNFZGthVVVfY0JZc2c0SkVDVmJveUNsQ08wVk4xU1pBWTlnbWt3SHNvbnA5T2JFSDN4QXV5djVtaFlJNWZmcnFzQ3Z1czBQc2c2czdiNmgtaU9rTUstbWQyUDFFVzVEQ0VkUlhmanlpQUpwWQ?oc=5",
+     "published": "2026-12-23T06:10+00:00",
+     "summary": "Anthropic’s AI agents could evade human oversight, independent study finds PRESS Insider"
     }
    ],
-   "failed_feeds": [
-    "Google News: Anthropic: RetryError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Anthropic+OR+%22Claude+Code%22+OR+%22Claude+Opus%22+OR+%22Claude+Sonnet%22+when%3A2d&hl=en-US&gl=US&ceid=US:en (Caused by ResponseError('too many 503 error responses'))",
-    "Google News: OpenAI: RetryError: HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=OpenAI+GPT+OR+ChatGPT+when%3A2d&hl=en-US&gl=US&ceid=US:en (Caused by ResponseError('too many 503 error responses'))"
-   ]
+   "failed_feeds": []
   },
   "software": {
    "items": [
