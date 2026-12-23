@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-23",
  "weekday": "Wednesday",
- "generated_at_lisbon": "2026-12-23T10:49:52+00:00",
+ "generated_at_lisbon": "2026-12-23T12:30:34+00:00",
  "blocks_failed": [
   "markets"
  ],
@@ -16,14 +16,35 @@
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
   "markets": "",
-  "weather": "<div class=\"mv\"><b>Today</b>: Partly cloudy, 8–16°C, rain 0%, wind 14 km/h N (gusts 28). Sun 07:53–17:18.</div><div class=\"mv\"><b>Tomorrow</b>: Mostly clear, 8–16°C, rain 0%, wind 11 km/h E (gusts 21). Sun 07:53–17:19.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": ""
+  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 8–16°C, rain 0%, wind 12 km/h N (gusts 24). Sun 07:53–17:18.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 8–16°C, rain 0%, wind 11 km/h E (gusts 21). Sun 07:53–17:19.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
+  "movers": "<div class=\"mv\"><b>BTC</b> <span class=\"up\">+4.21%</span> $47,346.00 — <!--CAUSE:BTC--> <a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR1Z2dGNWRXJneE9YcVpwNmhSdjE4N3ZhLVlBMkJzQWZIMG5fVjZzUDUzMHFjcWlNQVpuUTFCUWRMa0dNUmIwYkxyZnIzbG5ERDgtUkt2eGhtWS1aOVVlQWdsal9PN0ZsSDRWTkZUdktMWVN4MjhvYmw0d2V4QWJxMzhZT1A2TVpycl9vWXYzMHgzclBZQjdtbTU0endoMmpRTHpvbFZBR3pMTGM?oc=5\">PrimeXBT</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-22",
   "threshold_pct": 4.0,
-  "no_movers": true,
-  "mover_headlines": {}
+  "no_movers": false,
+  "mover_headlines": {
+   "BTC": [
+    {
+     "title": "Strategy’s bitcoin holdings gained $3.5 billion at peak after CEO voiced frustration",
+     "source": "PrimeXBT",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR1Z2dGNWRXJneE9YcVpwNmhSdjE4N3ZhLVlBMkJzQWZIMG5fVjZzUDUzMHFjcWlNQVpuUTFCUWRMa0dNUmIwYkxyZnIzbG5ERDgtUkt2eGhtWS1aOVVlQWdsal9PN0ZsSDRWTkZUdktMWVN4MjhvYmw0d2V4QWJxMzhZT1A2TVpycl9vWXYzMHgzclBZQjdtbTU0endoMmpRTHpvbFZBR3pMTGM?oc=5",
+     "published": "2026-12-23T12:02+00:00"
+    },
+    {
+     "title": "Cryptocurrencies Price Prediction: Ethereum, Bitcoin & Crypto – European Wrap 23 December",
+     "source": "FXStreet",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb0NkaXQzX2lOcmhYR3ExNWRRMy1TcGNGMG00X2xDWW5LeFpFY1Q5ZHZTdUxtZ2JNd3ZMa296YWtiY3Y5TUZEZm4xSFZzRWdST2tzZUZudFl1RXRDazI0eDNSYTVfTTJhcFhGN21jSzlGdlhad0hRYVBuckl3YVo3X3cweDZCOHVHVEY4QWdwZDBrUXhmc2pTRlFEdm1RZzdzaE1tWnNJb1VsMTVERkRCOTFNSnlXclFINW9TTFpEVEw4VnNhU01ZempVVl9JYWRoTFBkNTYtR2lkS2s?oc=5",
+     "published": "2026-12-23T11:56+00:00"
+    },
+    {
+     "title": "Bitcoin price surges after Anthropic offers post-quantum upgrade for crypto",
+     "source": "The Independent",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDdYWkJOdm9Uc1BHWi1vRlNBTHB2aWhmRld0RTNBVkhaMkJfakVTMVFUcVVDYWRBZ05OLWh2LWNJZzhadnpRbFI5MU9TZzJfZ0VEYzVQNUk1al9YZmxGaUV3ZnBSNGlxTFNZbTFXeEQ1M0xVNnVNYV8wUGJXNTM5ZXNPZ1p6X0VIUHpRRXNQeEpQMzZ6SzNJ?oc=5",
+     "published": "2026-12-23T11:48+00:00"
+    }
+   ]
+  }
  },
  "earnings_next_7_days": [],
  "dividends_next_14_days": [
@@ -95,46 +116,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "Frederico Francisco: \"Tratar o orçamento como moção de co...",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/comissao-de-inquerito/frederico-francisco-tratar-o-orcamento-como-mocao-de-confianca-nao-faz-sentido/",
-     "published": "2026-12-23T10:44+00:00",
-     "summary": "Frederico Francisco critica politização do orçamento como teste ao governo. O deputado do PS assume que gerir TAP é o pesadelo de qualquer governante. Ainda explica dificuldades da ferrovia nacional."
-    },
-    {
-     "title": "RTVE volta a boicotar Eurovisão em 2027",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/23/televisao-espanhola-volta-a-boicotar-eurovisao-em-2027-administracao-da-rtve-votou-contra-a-participacao/",
-     "published": "2026-12-23T10:44+00:00",
-     "summary": "Espanha junta-se a Islândia, Irlanda, Eslovénia e Países Baixos e volta a ficar de fora. Países opõem-se à participação de Israel, que veem como um branqueamento da ofensiva israelita em Gaza."
-    },
-    {
-     "title": "Câmara apreendida à CMTV pode violar sigilo, diz sindicato",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/23/sindicato-dos-jornalistas-diz-que-apreensao-de-camara-a-jornalista-detido-levanta-duvidas-sobre-violacao-de-sigilo/",
-     "published": "2026-12-23T10:40+00:00",
-     "summary": "Sindicato dos Jornalistas aponta que não houve mandado judicial e que câmara podia ter informação confidencial sobre fontes, podendo a apreensão configurar violação do sigilo profissional."
-    },
-    {
-     "title": "Decretados serviços mínimos para greves da higiene urbana em Lisboa",
+     "title": "Académico de Viseu diz-se \"lesado gravemente\" pela arbitragem",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/pais/decretados-servicos-minimos-para-greves-da-higiene-urbana-em-lisboa_n1787426",
-     "published": "2026-12-23T10:25+00:00",
-     "summary": "O tribunal arbitral decidiu decretar serviços mínimos para a greve dos trabalhadores da higiene urbana da Câmara de Lisboa."
+     "link": "https://www.rtp.pt/noticias/1a-liga/academico-de-viseu-diz-se-lesado-gravemente-pela-arbitragem_d1787440",
+     "published": "2026-12-23T12:29+00:00",
+     "summary": "O Académico Viseu formalizou um pedido de audiência junto do Conselho de Arbitragem da Federação Portuguesa de Futebol devido à “sucessão de decisões de arbitragem que têm lesado gravemente” a equipa, anunciou o emblema…"
     },
     {
-     "title": "10h Cortes de milhares nos apoios da Segurança Social",
+     "title": "12h Portugal com excedente orçamental de 2.1% até setembro",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/10h-cortes-de-milhares-nos-apoios-da-seguranca-social_a1_1787427",
-     "published": "2026-12-23T10:21+00:00",
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/12h-portugal-com-excedente-orcamental-de-2-1-ate-setembro_a1_1787441",
+     "published": "2026-12-23T12:24+00:00",
      "summary": ""
     },
     {
-     "title": "Ensino Superior. Cerca de 35 mil candidaturas a bolsas escolares ainda não tiveram resposta",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/pais/ensino-superior-cerca-de-35-mil-candidaturas-a-bolsas-escolares-ainda-nao-tiveram-resposta_n1787415",
-     "published": "2026-12-23T10:17+00:00",
-     "summary": "Três meses depois do arranque do ano letivo, ainda há alunos à espera de uma desfecho na atribuição de bolsa de ação social. Cerca de 35 mil requerimentos aguardam uma resposta num total de 108 mil submetidos. Embora ex…"
+     "title": "Austríaco multado em 150 euros por causa do despertador",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/23/austriaco-multado-em-150-euros-por-despertador-que-acordava-os-vizinhos/",
+     "published": "2026-12-23T12:23+00:00",
+     "summary": "O despertador de Christoph Bacher ecoava pelos corredores de um prédio às cinco da manhã. Vizinhos chamaram a polícia, mas depois uniram-se em sua defesa, criticando a multa por \"falta de bom senso\"."
+    },
+    {
+     "title": "Algarve accounts for nearly 5% of Portugal’s economy",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/algarve-accounts-nearly-five-percent-portugal-economy/",
+     "published": "2026-12-23T12:18+00:00",
+     "summary": "The Algarve’s contribution to the Portuguese economy grew slightly in 2025, with the region accounting for 4.93% of the country’s gross domestic product (GDP), up from 4.90% the previous year. The post Algarve accounts…"
+    },
+    {
+     "title": "Lisboa. Decretados serviços mínimos de higiene urbana",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/23/decretados-servicos-minimos-para-greves-da-higiene-urbana-em-lisboa/",
+     "published": "2026-12-23T12:18+00:00",
+     "summary": "Paralisação nos dias 28 e 30 é cumprida pelos motoristas das viaturas pesadas de remoção e nos dias 29 e 31 pelos cantoneiros e fiscais, tendo sido decretados serviços mínimos pelo colégio arbitral."
+    },
+    {
+     "title": "As notícias das 12h",
+     "source": "Observador",
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2534/",
+     "published": "2026-12-23T12:17+00:00",
+     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
     }
    ],
    "failed_feeds": []
@@ -148,18 +169,25 @@
   "ai": {
    "items": [
     {
-     "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+     "title": "Meta is glasslighting me on smart glasses privacy",
      "source": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-     "published": "2026-12-22T17:54-05:00",
-     "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. J…"
+     "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+     "published": "2026-12-23T07:30-05:00",
+     "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from…"
     },
     {
-     "title": "Mathematicians challenge OpenAI to show its receipts",
+     "title": "No human in the loop",
      "source": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-     "published": "2026-12-22T14:43-05:00",
-     "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner…"
+     "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+     "published": "2026-12-23T07:00-05:00",
+     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so…"
+    },
+    {
+     "title": "This $99 phone has a vibe-codable OS",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+     "published": "2026-12-23T05:39-05:00",
+     "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to…"
     },
     {
      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
@@ -167,13 +195,6 @@
      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
      "published": "2026-12-22T17:20+00:00",
      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\""
-    },
-    {
-     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-     "published": "2026-12-22T08:27-05:00",
-     "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spo…"
     },
     {
      "title": "AI in science: 5 existential questions, answered",
@@ -188,46 +209,46 @@
   "labs": {
    "items": [
     {
-     "title": "Claude Sonnet 5.6 and Opus 5.6 are now on GitLab Duo Agent Platform",
-     "source": "GitLab",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GTjdFMnByOXZ2dG05cXJNMllUU1pQdUo0Z2dPSGp3NjBkVVBCQXljVXZEcmpOeWx1bDZmUXhyOElWRUFod3RmeGstdGNwOVJJVU9GdU51SHJnSFZsMU0tZGpVWXIzS0RFVU42R0E0SGRVck0xa0E?oc=5",
-     "published": "2026-12-23T10:41+00:00",
-     "summary": "Claude Sonnet 5.6 and Opus 5.6 are now on GitLab Duo Agent Platform GitLab"
+     "title": "Anthropic Updates Claude’s Constitution, Explicitly Asking AI To Not Kill The Human Species",
+     "source": "IFLScience",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmgwZE9od29mRWtvaEplcXZ1aVdiaDVWS245azB4OE56VFRETkplYlpGWFVrZjRpbWdVRlNJUkQ1Q25zLWF0ZGlJUTdMQ3BXN3E3Mjh2aG9NNlhHOGphZXdoVXBWR25BN3JTM2lVcFkydjQtVFlWLXZYRmxndXpxM1gtV1lBWThWc3VLSGZJY05DZXpYXzIyN2VaMHR1ZkVBUVRnLTVoalE3ZWZ3M25tTWR1cUlfdHlFTW82eE0yRQ?oc=5",
+     "published": "2026-12-23T12:20+00:00",
+     "summary": "Anthropic Updates Claude’s Constitution, Explicitly Asking AI To Not Kill The Human Species IFLScience"
     },
     {
-     "title": "Claude Code Creator Declares \"Software Singularity\" Has Arrived: Can Anthropic Bootstrap Success by Modifying Its Own Code?",
-     "source": "36Kr",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LanU2a2Z4bnczOGZVV193YXZUcXlrNWlDb0h3c1o1Z2tDVmo1a3pKajM3NGQ3akNGaWNnMTgtOXFELUl0WTVKTHhrMllyb1NTS0NF?oc=5",
-     "published": "2026-12-23T10:41+00:00",
-     "summary": "Claude Code Creator Declares \"Software Singularity\" Has Arrived: Can Anthropic Bootstrap Success by Modifying Its Own Code? 36Kr"
+     "title": "OpenAI’s GPT-6.3-Astra Raises Concerns Over Document Reconstruction, Phone Security",
+     "source": "Tech Times",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWGtxcFY1LURsLWRRQ25KcXNHLUlWYm1pSS1Qc1FiTEJsWnd4X09qeEJZenI4amlmcGZZRDY0X0dKeWVCMnpycDJQaFhsdFVleVRiYU9yZ3U2bzVtNnFtNEs1UzRrWlhScmgyYmN0dV9KckRFSGlwa0hZVlcxMUlHOE45MGprblNXenJSeWt1Y0wxSGo2TzFjUWVtMjZxMHQxdldWYWNoYmxLVjVSbWdZVUJDcW5NQ1RKdHVxT0ZrY0hIcGkwcW1lNUlYNHAyajM2?oc=5",
+     "published": "2026-12-23T12:15+00:00",
+     "summary": "OpenAI’s GPT-6.3-Astra Raises Concerns Over Document Reconstruction, Phone Security Tech Times"
     },
     {
-     "title": "Calm Down: GPT-Ada Has Actually Boosted the Valuation of These Leading Embodied AI Companies",
-     "source": "36Kr",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HVzd6NV9RZUhNWnVBalRza3ZsY2NUUVJQYTF0djBFRDktSDltYk5GbGNhMEdUcUVWbTVfZ1hSc2hXYkM2Z0JFSF9ZT2NsZDZST3ZN?oc=5",
-     "published": "2026-12-23T10:41+00:00",
-     "summary": "Calm Down: GPT-Ada Has Actually Boosted the Valuation of These Leading Embodied AI Companies 36Kr"
+     "title": "Anthropic Stock Can Gain Another 30%, According to Citi",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN082SWs1OXdlNkZhMEVrTnhFakx0TnRKR25ZQ19rRlVVV2VkaktKY2VrbXBFZEFFamo4SU5MLU5Eek1fM09XcUlpczdNTzJYbi0xTWxMWEtOdVNtTldxd0dRdHJDZFNoMnE2ZzFFODAtYjBNYTI1OUFxTTFTZU4yNE1scHVjUQ?oc=5",
+     "published": "2026-12-23T12:09+00:00",
+     "summary": "Anthropic Stock Can Gain Another 30%, According to Citi Barron's"
     },
     {
-     "title": "Oracle's $300 billion OpenAI deal faces fresh scrutiny as ChatGPT maker struggles with cash burn and revenue growth",
-     "source": "Livemint",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUHRvMnh1MEdmcWZlM0JsR1k1bjJLaEFLWGFvZVpwa1dseHpqbndHTzZ6bFVMdVExMHh1Q0FCaWI4WkxIQy1ocE1ZdmZpZUF6bzlVUTlRYUlVanp2MW90dHNlVFliMGF2SnY0Y1J2ZE1wYXNzNEZfNnFSV1BtT3lnbmRBX2lXeVFLVjJlTXJUSElqTHNDSkFNRV9sU2ZIZldJUm42THJxMjk5cTBzdTFGUUtUTTh6ZS15d0tPZkx6d3VOS3N4YWlNLTVkcVp2MFZyem14dHJDSDRuYlBpUWU4Vlc2WHZpc0hFVWVVWkVOQ2VBQjVSOUpHeUJmRnFNRTFBRDBF?oc=5",
-     "published": "2026-12-23T10:41+00:00",
-     "summary": "Oracle's $300 billion OpenAI deal faces fresh scrutiny as ChatGPT maker struggles with cash burn and revenue growth Livemint"
+     "title": "OpenAI releases GPT-6.3 Astra with improved financial reasoning, judgment",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2loRkZHcXZ2Y192R3VnNlZpU2VpVnJJMFZHODNpUjdTcnNiNmo5d1djLUpRSnZ3a084V1lmanZnVUtJak00c3VuUk1fWW5HOTlnam9KOHlqSEdxNnY4SXNPNWxTUnMxQ0pyMEtJLVYxT0hIMUVLUGtoZTlDZjZvNWpteHFVY3ZyWVpWaHk0SFM1cVNyQmVXQ3MzbTAyZmozejJHTmxVeXE2Ul96SEJmLXE2S2VTdw?oc=5",
+     "published": "2026-12-23T12:05+00:00",
+     "summary": "OpenAI releases GPT-6.3 Astra with improved financial reasoning, judgment Seeking Alpha"
     },
     {
-     "title": "GPT-Ada Physics Preprints Disclose AI’s Role",
-     "source": "CASRAI",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZldUZF8zQlVhOHcxbjhqWm9GZXR4dHRyYUlUbkJtWG9jX2lsWlFVcWRhNkFTQ1p5alZ1b1laaFhSUUR1b29KVTU5ZENWNTNuNmF5eDFuQkxPbko2dWxNTEx6RjdmeHFzQVNyX29BZDBiMWJFb3Fab1MyVVZaVHpTWDduODBseXA4WkdjSjNQU08?oc=5",
-     "published": "2026-12-23T10:31+00:00",
-     "summary": "GPT-Ada Physics Preprints Disclose AI’s Role CASRAI"
+     "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjJiT2V0U1NYYjIxdmgzejZnRndVLW9Ha3BRQnI2TW44cTdJM1N3WnhsbjI0YnVFWUJyeFY1eEpiRHNjclgxY2dkR0pjOFdBTkNmWmZUNmpaUF9yQmZld2JDSnlPTFN5NDYwejBvSmVXUzhqcUJvWHFsamYwdktydkhLYUNNOXfSAYwBQVVfeXFMTm9zRzZhWTBTUUNEZm43WHhzLWd5Z2o1Uy1CVmtrTHRnT1Z3ajRFVUxCNnhJWjkwVEMwYVJoRm1qd3VLUFlvOGs4VVdIV1ppZFNJYUJkQ0xFY0d0RHFSZHdYOXNaNHpjbFhBZVlTLUFCRVpEMVNYYXQtcW1OOHp4NmZnRUlHM1hIN01mYTY?oc=5",
+     "published": "2026-12-23T12:00+00:00",
+     "summary": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users CNBC"
     },
     {
-     "title": "Zcash Tops $840 as Bitcoin and Crypto Rally After Anthropic Posts Cryptography Notes",
-     "source": "unchainedcrypto.com",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjFDWnpVN1VtR0xEWHg2R1lXM2tYaVVjVHV6N2FoY210TzhwV1hGdzdQZjYzQ2xkLXNfZjZ1TnNFODNwdFZHdEt5YV9YU0VLcnZscXBFQlJXdDJUYk1wS0d3NDRDX3oxdWg4ajZUd3A5ZTBiUmViUktCME00ZE9RUHRGS2hYcmRuUGtLbjJIb0Vubk93YjlfVXJXT2NtNlFmUy1mSnkyaEIyWEVwR3NQZ2ln?oc=5",
-     "published": "2026-12-23T10:30+00:00",
-     "summary": "Zcash Tops $840 as Bitcoin and Crypto Rally After Anthropic Posts Cryptography Notes unchainedcrypto.com"
+     "title": "OpenAI Launches Watch Version of ChatGPT as Personal Agents Rewrite the Wearable Entry Point",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EUW83b0U2dEp5YmE4QVBqandtOHVaYlNVakd3ZFlJblNjaFFUT0JuWGVqU1I2WnFzQzZQWDlER2wxaW9SMTVjWmJWRk5heUJTN01Vd1JPNVAzZWxvWEdvMnU0RzlsZ09RLW9NdjFCcDBKLXJBVkE?oc=5",
+     "published": "2026-12-23T11:35+00:00",
+     "summary": "OpenAI Launches Watch Version of ChatGPT as Personal Agents Rewrite the Wearable Entry Point BigGo Finance"
     }
    ],
    "failed_feeds": []
