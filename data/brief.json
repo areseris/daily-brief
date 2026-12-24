@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-24",
  "weekday": "Thursday",
- "generated_at_lisbon": "2026-12-24T07:26:20+00:00",
+ "generated_at_lisbon": "2026-12-24T10:53:12+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,9 +13,9 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,378.44</td><td class=\"n\"><span class=\"up\">+0.82%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,028.96</td><td class=\"n\"><span class=\"up\">+1.14%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,106.46</td><td class=\"n\"><span class=\"up\">+0.65%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,452.75</td><td class=\"n\"><span class=\"up\">+0.15%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,150.00</td><td class=\"n\"><span class=\"up\">+0.03%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,635.00</td><td class=\"n\"><span class=\"up\">+0.30%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0692</td><td class=\"n\"><span class=\"down\">-0.10%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-23 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Fog, 8–15°C, rain 0%, wind 15 km/h E (gusts 28). Sun 07:53–17:19.</div><div class=\"mv\"><b>Tomorrow</b>: Clear, 7–16°C, rain 0%, wind 13 km/h E (gusts 25). Sun 07:54–17:19.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-6.81%</span> $17.65 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOREVzS0pSeGRublV3OURsQnFFYjJQRnM1UzB1UmNGS0Z4RWF5VW1KdW1ZVnBENFk2NlhhbHlpbGpXMnZOTmQ4aVFqWGxwd200Vm9kZ1ZUY1V1SDVYOU5wTk1EWE1oel9TallNNlFSNUpFeEt5amt3S3pvVF92dUNucjdob1pRYVNxSFpSaFJzTQ?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>RGTI</b> <span class=\"down\">-6.41%</span> $10.66 — <!--CAUSE:RGTI--> <a href=\"https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40/\">24/7 Wall St.</a></div><div class=\"mv\"><b>BE</b> <span class=\"up\">+5.07%</span> $217.51 — <!--CAUSE:BE--> <a href=\"https://www.fool.com/investing/2026/12/23/bloom-energy-vs-plug-power-which-fuel-cell-stock-is-the-better-buy-for-2027/\">Motley Fool</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"down\">-4.42%</span> $8.96 — <!--CAUSE:QBTS--> <a href=\"https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40/\">24/7 Wall St.</a></div><div class=\"mv\"><b>NVDA</b> <span class=\"up\">+4.36%</span> $140.81 — <!--CAUSE:NVDA--> <a href=\"https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html\">Yahoo Finance Video</a></div><div class=\"mv\"><b>BMNR</b> <span class=\"up\">+4.08%</span> $13.25 — <!--CAUSE:BMNR--> <a href=\"https://stocktwits.com/news-articles/markets/equity/tom-lee-bitmine-188-million-compensation-package-retail-backlash-bmnr-stock/cNdk05zRa7X\">Stocktwits</a></div>"
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,378.44</td><td class=\"n\"><span class=\"up\">+0.82%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,028.96</td><td class=\"n\"><span class=\"up\">+1.14%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,106.46</td><td class=\"n\"><span class=\"up\">+0.65%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,458.25</td><td class=\"n\"><span class=\"up\">+0.23%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,213.00</td><td class=\"n\"><span class=\"up\">+0.25%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,633.00</td><td class=\"n\"><span class=\"up\">+0.30%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0687</td><td class=\"n\"><span class=\"down\">-0.15%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-23 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Fog, 8–15°C, rain 0%, wind 15 km/h E (gusts 27). Sun 07:53–17:19.</div><div class=\"mv\"><b>Tomorrow</b>: Clear, 7–16°C, rain 0%, wind 13 km/h E (gusts 28). Sun 07:54–17:19.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
+  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-6.81%</span> $17.65 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOREVzS0pSeGRublV3OURsQnFFYjJQRnM1UzB1UmNGS0Z4RWF5VW1KdW1ZVnBENFk2NlhhbHlpbGpXMnZOTmQ4aVFqWGxwd200Vm9kZ1ZUY1V1SDVYOU5wTk1EWE1oel9TallNNlFSNUpFeEt5amt3S3pvVF92dUNucjdob1pRYVNxSFpSaFJzTQ?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>RGTI</b> <span class=\"down\">-6.41%</span> $10.66 — <!--CAUSE:RGTI--> <a href=\"https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40/\">24/7 Wall St.</a></div><div class=\"mv\"><b>BE</b> <span class=\"up\">+5.07%</span> $217.51 — <!--CAUSE:BE--> <a href=\"https://www.fool.com/investing/2026/12/23/bloom-energy-vs-plug-power-which-fuel-cell-stock-is-the-better-buy-for-2027/\">Motley Fool</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"down\">-4.42%</span> $8.96 — <!--CAUSE:QBTS--> <a href=\"https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40/\">24/7 Wall St.</a></div><div class=\"mv\"><b>NVDA</b> <span class=\"up\">+4.36%</span> $140.81 — <!--CAUSE:NVDA--> <a href=\"https://www.fool.com/investing/2026/12/24/prediction-berkshire-hathaway-stock-rises-at-least-20-by-the-end-of-2028/\">Motley Fool</a></div><div class=\"mv\"><b>BMNR</b> <span class=\"up\">+4.08%</span> $13.25 — <!--CAUSE:BMNR--> <a href=\"https://unchainedcrypto.com/tom-lee-says-bitmines-board-not-he-designed-his-188-million-pay-package/\">Unchained</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-23",
@@ -32,7 +32,7 @@
     {
      "title": "$ARQQ stock is down 8% today. Here's what we see in our data.",
      "source": "Quiver Quantitative",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSnVUMG9VVlc4NW9yeHBrNzEzWTk4dWhJMm1wa0Q1N2gwTXN0MjU5VkxUVVRKVFo5TGVvZnBIUFNmblNPT3QycnpSUGFqNm9aYW5jUWJqSDZKMTZEUXRJX1lxak9vWFJWR0V1QW8xQXBHelg1WUg3aEhoQUJqODNtcnRRb0FCNVREbWY3T0YwNXRLRWpJSW1zdG52dGk5NlktS1E?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHNxeWxXUEtacEh1emlXWHloYmYxV01NUUZRLS00U3JsaDE3UUUzOWM3NXdsSlVfcVFESzdzaFZqVHhxeDBRa0NnRjNWWmQxa21hQ1l0U0w3MldIOGVjRXVIWFIyYVVoZjlIWTBlUkJFY01RMmw5eHBnOVF3NURXZ3QtN29fVlNBUVR0aFJ0eHNYR3FGQy1JZmVILTE?oc=5",
      "published": "2026-12-23T19:17+00:00"
     },
     {
@@ -104,25 +104,31 @@
    ],
    "NVDA": [
     {
-     "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html",
-     "published": "2026-12-23T18:44+00:00"
+     "title": "Prediction: Berkshire Hathaway Stock Rises at Least 20% by the End of 2028",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/24/prediction-berkshire-hathaway-stock-rises-at-least-20-by-the-end-of-2028/",
+     "published": "2026-12-24T10:38+00:00"
     },
     {
-     "title": "Which cheap chip stocks are winning out",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
-     "published": "2026-12-23T18:15+00:00"
+     "title": "Could a $10,000 Investment in Nvidia Set You Up for Life?",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/24/could-a-usd10-000-investment-in-nvidia-set-you-up-for-life/",
+     "published": "2026-12-24T10:26+00:00"
     },
     {
-     "title": "Why Jensen Huang's apology tour doesn't matter",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html",
-     "published": "2026-12-23T17:57+00:00"
+     "title": "Prediction: Bitcoin Will Hit a Price of $100,000 in 2027",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/24/prediction-bitcoin-will-hit-a-price-of-usd100-000-in-2027/",
+     "published": "2026-12-24T10:26+00:00"
     }
    ],
    "BMNR": [
+    {
+     "title": "Tom Lee Says Bitmine’s Board, Not He, Designed His $188 Million Pay Package",
+     "source": "Unchained",
+     "link": "https://unchainedcrypto.com/tom-lee-says-bitmines-board-not-he-designed-his-188-million-pay-package/",
+     "published": "2026-12-24T10:15+00:00"
+    },
     {
      "title": "Tom Lee Defends $188M Bitmine Pay Package, But SEC Filing Reveals Millions In Cash Awards Without Performance Targets",
      "source": "Stocktwits",
@@ -134,12 +140,6 @@
      "source": "The Paypers",
      "link": "https://thepaypers.com/crypto-web3-and-cbdc/news/bitmine-forms-post-quantum-alliance-to-secure-ethereum-validators",
      "published": "2026-12-23T16:57+00:00"
-    },
-    {
-     "title": "BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY",
-     "source": "Stocktwits",
-     "link": "https://stocktwits.com/news-articles/markets/equity/bmnr-staked-ethereum-quantum-security-push-with-coinbase-bny/cNdKXG8RaIy",
-     "published": "2026-12-23T06:39+00:00"
     }
    ]
   }
@@ -214,46 +214,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "As notícias das 7h",
+     "title": "Mais 5.000 pessoas deslocadas em Moçambique",
      "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2603/",
-     "published": "2026-12-24T07:17+00:00",
-     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
+     "link": "https://observador.pt/2026/12/24/mais-5-000-pessoas-deslocadas-em-mocambique-em-outubro/",
+     "published": "2026-12-24T10:47+00:00",
+     "summary": "Unicef alerta para deslocações nas províncias do norte em outubro, devido à insegurança, ataques armados e falta de alimentos, sendo 58% crianças."
     },
     {
-     "title": "Mandatos por esclarecer na comissão que votou o fim da protecção a Rui Pinto",
-     "source": "Público",
-     "link": "https://www.publico.pt/2026/12/24/sociedade/noticia/mandatos-esclarecer-comissao-votou-fim-proteccao-rui-pinto-2199311",
-     "published": "2026-12-24T06:53+00:00",
-     "summary": "O presidente e o secretário da CPES foram nomeados em 2023 por três anos. O PÚBLICO não encontrou no Diário da República a renovação dos mandatos. Ministério em silêncio."
+     "title": "\"Transformar o Natal na festa da família irrita-me\"",
+     "source": "Observador",
+     "link": "https://observador.pt/programas/comissao-de-inquerito/padre-ricardo-figueiredo-transformar-o-natal-na-festa-da-familia-irrita-me/",
+     "published": "2026-12-24T10:41+00:00",
+     "summary": "O Padre Ricardo Figueiredo considera que reduzir o Natal à família é uma tentativa de retirar a matriz religiosa. Defende o presépio em espaços públicos por representar a proteção dos mais frágeis."
     },
     {
-     "title": "A floresta de cada lugar é democrática",
-     "source": "Público",
-     "link": "https://www.publico.pt/2026/12/24/ciencia/opiniao/floresta-lugar-democratica-2199131",
-     "published": "2026-12-24T06:45+00:00",
-     "summary": "O Natal dá-nos uma oportunidade para pensar no património que deixaremos às próximas gerações. O planeamento territorial deve contemplar áreas de floresta natural maiores e ligadas entre si."
-    },
-    {
-     "title": "6h Serviços digitais da CGD continuam em baixo. Banco promete repor em breve",
+     "title": "Serviços digitais da Caixa Geral de Depósitos já estão disponíveis",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/6h-servicos-digitais-da-cgd-continuam-em-baixo-banco-promete-repor-em-breve_a1_1787594",
-     "published": "2026-12-24T06:31+00:00",
-     "summary": ""
+     "link": "https://www.rtp.pt/noticias/economia/servicos-digitais-da-caixa-geral-de-depositos-ja-estao-disponiveis_n1787612",
+     "published": "2026-12-24T10:26+00:00",
+     "summary": "A Caixa Geral de Depósitos comunicou esta quinta-feira que os serviços digitais, app e homebanking, já se encontram disponíveis. O banco pede aos clientes para que atualizem a aplicação Caixadireta para a versão mais re…"
     },
     {
-     "title": "6h. Austrália suspende plataformas online por precaução",
+     "title": "Rio de Janeiro vai cobrar 3,31 euros por diária de turistas",
      "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2591/",
-     "published": "2026-12-24T06:14+00:00",
-     "summary": "Uma medida que surge depois de nas últimas semanas terem sido registados vários ataques cibernéticos. Ainda, Paulo Rangel diz que promulgação do Orçamento é \"retomar da normalidade\"."
+     "link": "https://observador.pt/2026/12/24/rio-de-janeiro-vai-cobrar-taxa-de-331-euros-por-diaria-de-turistas-estrangeiros-em-2027/",
+     "published": "2026-12-24T10:21+00:00",
+     "summary": "Os turistas residentes noutros estados brasileiros pagarão metade do valor, ou seja, 10 reais (1,66 euros no câmbio atual) por dia, enquanto os moradores do estado do Rio de Janeiro estarão isentos."
     },
     {
-     "title": "2026 já se acabou: valeu a pena ou foi meio morno?",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/pop-up/2026-ja-se-acabou-valeu-a-pena-ou-foi-meio-morno/",
-     "published": "2026-12-24T06:04+00:00",
-     "summary": "Chegámos ao último Pop Up do ano. E para manter a tradição, fazemos contas ao ano que agora termina: o que nos encantou, o que nos desiludiu e de quem (ou do quê) vamos ter saudades?"
+     "title": "Troca de tiros em Lisboa. Criança de 13 anos e homem de 37 foram baleados",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/pais/troca-de-tiros-em-lisboa-crianca-de-13-anos-e-homem-de-37-foram-baleados_n1787611",
+     "published": "2026-12-24T10:20+00:00",
+     "summary": "Duas pessoas foram baleadas esta quinta-feira de manhã em Lisboa. As vítimas, uma criança de 13 anos e um homem de 37, não correm perigo de vida."
+    },
+    {
+     "title": "Há uma greve do lixo em Lisboa durante a quadra natalícia. O que podemos esperar?",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/24/local/noticia/ha-greve-lixo-lisboa-durante-quadra-natalicia-podemos-esperar-2199307",
+     "published": "2026-12-24T10:17+00:00",
+     "summary": "Tal como na greve do Natal de 2024, agora também foram decretados serviços mínimos. Apesar disso, autarquia mantém plano de contingência, com 55 grandes contentores espalhados pela cidade."
     }
    ],
    "failed_feeds": []
@@ -261,25 +261,32 @@
   "housing": {
    "items": [
     {
-     "title": "Mértola: 140 idosos e crianças dão cor ao Natal com exposição de rendas",
-     "source": "ODigital.pt",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FRDZiSHR3ZW1ya05FOVJIZ251R21rcmRFeEN2NTNJaG9Ec0JXZXNPQ2xJaFg4Y2dJWDFRTExfWnJfZUppXzNyREw5TlA0UzF3WU0zNklLM3FBSTZPQTVhbGxTOHlCZi15a0ZtNHdR?oc=5",
-     "published": "2026-12-24T06:00+00:00",
-     "summary": "Mértola: 140 idosos e crianças dão cor ao Natal com exposição de rendas ODigital.pt"
+     "title": "Incêndio em habitação deixa duas pessoas desalojadas em Vila Nova de Famalicão",
+     "source": "CNN Portugal",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQYW9tTnhmNGlPaE1RaW5GUFZNVVc2RlNwb1NoampnZ1JvWWRSY2Z5NExfbXIzVDlvWUtoQVhxMW0yLWlyOS1vSmRIVWZNTmtidTlUeDBGdnp5eFROVEV3TWV2cUE5Y2tWejN3Y3k0SWFodTF2cjRHZG9DVjUtTzY1U3pqaHUwS3VQZ2I5azd3bGw1ZFhKbmlvSGFNMkcya3VDa21lR0M5LUIzQnBpd2NhbE1tTWRPSUlIN0hGRVV0OER3b2lwMTlUU1RSc3BSWFFsSHZuZXhpdV9RUFJUd1BtYlVDVmg0SzBQcFE0eE5pNno4SDVKUjVpdHBJLW1GMVRNamxsX0RFSS1sRnIwSEpoU0pB?oc=5",
+     "published": "2026-12-24T09:45+00:00",
+     "summary": "Incêndio em habitação deixa duas pessoas desalojadas em Vila Nova de Famalicão CNN Portugal"
     },
     {
-     "title": "Seis meses após o duplo sismo desalojados continuam à espera de habitação na Venezuela",
-     "source": "SAPO",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSDVWY3Nrb251MjczZkxtWGxDY1BIXzNidFdUQUI1dVV4UEZydXl0VnQ5ZjNyTmxlaDBGdWlNUktQSlJXblBIOThXUGNSblQyU2g3QmxZRTd0U09DSWNCTHJNb21zN2RLTUNpTXdzNUVPeUs3T2lKXzlfNExJemloM3RXZUFQanhfQndBZU1obVJYVGpDMnZodE9OamxTVExNa0dpd1NSTFlqaEZSMlM3bzZUQ2UwbWZpMjBnMW5HYVZPX3BwbkFPSW9LWDZhTlU?oc=5",
-     "published": "2026-12-24T03:05+00:00",
-     "summary": "Seis meses após o duplo sismo desalojados continuam à espera de habitação na Venezuela SAPO"
+     "title": "Incêndio em habitação em Famalicão faz dois desalojados",
+     "source": "Notícias ao Minuto",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQjd3MmlldndoZWFFckpDbjA4UjhwMlVUaTNCVHREU1RsOWtvaTZDWm1nUVYzUU10MUwwVFRWV0VDdk1QbjIwZWY2bGhudVMwdmpQbEgzYUxFUkNtakwzM2pad0h5LW9wV1dTeWtEVmtORmJGc3ZuY0Z1amtabm5NbUh2ZzY3dWZRWVhjQlhyVHBvcWNZT054a1JhT2laTFNLRWdB?oc=5",
+     "published": "2026-12-24T09:18+00:00",
+     "summary": "Incêndio em habitação em Famalicão faz dois desalojados Notícias ao Minuto"
     },
     {
-     "title": "Habitação: Moura é o concelho do distrito de Beja mais barato para comprar casa.",
-     "source": "Lidador Noticias",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1lzZmNEdjBQc2hDeFJBcDJlTFVZcGtVUnBueGdJV3I4OUZTRmlIUzBkMW5nVVFxUkQ5aFFYZWNfdUZIZndORVY1OWVKbVpiQ00xYVdQWFNmc3hfaElDbmcxM3hqYjdSbUxCYWxHU29ha0RhUl8zNUV6b3pwT2pzYkxXMWdDcUdfSG9ScV8tbzdiX0wxdGdMSGNoV2xJcFZ1cm90a3Fla2NZdw?oc=5",
-     "published": "2026-12-24T01:28+00:00",
-     "summary": "Habitação: Moura é o concelho do distrito de Beja mais barato para comprar casa. Lidador Noticias"
+     "title": "O menino Jesus não teria fiador",
+     "source": "Expresso",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmIxUlZWemJvWGNRWHFKUTM0VHptQlhRWGtqdnFhVFpKN2kyR1B3aWczc2o5Y1hhZDJSOVVxSFo2eXd4dXhTQ1A0ZVBqTkhXVFJFMlhVU3hJSUdHblA0aEdlNDVfbzQ3aUNodmZjYUxNZ1FNQkRfRTFXV0l0UXZyYnBrcTVzQQ?oc=5",
+     "published": "2026-12-24T08:56+00:00",
+     "summary": "O menino Jesus não teria fiador Expresso"
+    },
+    {
+     "title": "The Algarve Property Market: A New Reality for 2027",
+     "source": "The Portugal News",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2puYXRQR1ZwVmtkOWI3dFlTQ2JxcTJSaWV3Z3VLa1U1aWUza1hDZlVmLWhjSlh3TXBLNjBYOFloaF92bkowZHNkLXJpNVNibnBvWTBULU4wMU1fenpTVmlqanRYU1Rqa2pkRzhzWGM3c0REMHZwTDA5bENXeFk2Tllrd2xBOEVRdy1zZDNEaC1KQXNIaWdBZ25vWTl2UFBhSXFTc3BaUWRzdw?oc=5",
+     "published": "2026-12-24T08:37+00:00",
+     "summary": "The Algarve Property Market: A New Reality for 2027 The Portugal News"
     },
     {
      "title": "DOJ Secures $1.2 Million Settlement Against Illinois Landlord Accused of Sexually Harassing Female Tenants for Over Two Decades",
@@ -294,19 +301,40 @@
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbEpDeVlBbHFtSDBNWkVhaEd5TElwSE5YdUg4Sk1WYXV1OUpvZG9vd3NGeVNQQkJsSlpCTEpEV3M4UElKcWFOSjlNeGo5dlZVME9TdVJqaU5XcUZwZWlqYnBqQ3FyODVNZHpmaS1QV0JZc3AtbVIydUJuTjE4aXFkSy1SNXhweVp4UjFGT3Z4SGVvVlFRbUVUZkEwbVc?oc=5",
      "published": "2026-12-23T16:55+00:00",
      "summary": "From Property to Productive Capital: What Governments Increasingly Want from Investors CEOWORLD magazine"
-    },
-    {
-     "title": "EESC calls for withdrawal of EU housing proposal",
-     "source": "European Interest",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdHZ2NEVpekZmZkEwaGhOVG5Deks3M0c2d0VKeWh6YXdRSmRMVkF4Nkt3dEpwdzdXX3lFRGRlemI1b1R2YnE5SERqQkVlZS1BNW9mLURpaGlzWTd5WjVhQ0R1Y2tGbXA5bFFPb19QQkgxQV9IcjRWOGdHMEt0RDlZWi0xQ2JqSUJG?oc=5",
-     "published": "2026-12-22T22:43+00:00",
-     "summary": "EESC calls for withdrawal of EU housing proposal European Interest"
     }
    ],
    "failed_feeds": []
   },
   "immigration_tax": {
    "items": [
+    {
+     "title": "Deram em novembro, tiram em dezembro: médicos exigem devolução do IRS retido ilegalmente",
+     "source": "FNAM",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPem16SnduZS1Gb1V0VV9XUmx1bWh4V2JIRFZqU2tLZ1YwdFRVeDl5aEVTR2ZqMDB3TU9xQW9nb0t0Rk9DRlZZb2dEUTNwMDQ0VzZnV3AxRlpXY0ZyUElvYW5kaVNiT05QNnRDaE9PaHhMR29SMTV0akdFR0JISmJHTjBORDBUeWNMa3phUURMOXhNRzlTVmNzdmtHQk9nM3dYT3JSVHVUSnNfbjRUcVRmSmZteW1qVFF0UmhyUWozRzh6dzdU?oc=5",
+     "published": "2026-12-24T10:24+00:00",
+     "summary": "Deram em novembro, tiram em dezembro: médicos exigem devolução do IRS retido ilegalmente FNAM"
+    },
+    {
+     "title": "Os americanos em Portugal que trabalham por conta própria devem contar com um maior contacto por parte do IRS",
+     "source": "The Portugal News",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQakJCdmQwTDJaVFQ4UVV0NVdhXzRBcUlKV18xQzlWUmFULTdwMkU1aVNJZjU2RVpvY2FsOF9UMERNb294c0pzeDJqRnBJc05HQjR1dllJbGNtaURLLTd5Q3BNU0ZtVmxUbjlVaWM2MGt1Z3EzanVSVzkxRlBjWVNQU3ZOaGNZUThsRk9jRW1lMXE5bHJncGdIV2RHYUg0VWU0RkFKUm9Kd0RFN0lONUxHTmxnSUF5d0F1bndraFFUTmJ4U3lBQXpvQTFHVHRTSEpYYXBMbDF6RU9DdE80QVN4aHhrZDc4b0FOT1hvdGpaT2kzVDUzb3IzTmhSNmVKLWhHTVE?oc=5",
+     "published": "2026-12-24T09:56+00:00",
+     "summary": "Os americanos em Portugal que trabalham por conta própria devem contar com um maior contacto por parte do IRS The Portugal News"
+    },
+    {
+     "title": "Americanos em Portugal que trabalham por conta própria devem esperar mais contato do IRS",
+     "source": "The Portugal News",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcVNrOFI0eVpaYmpYa1hySTNoS0F3VlptMUU5LVZBVXA2XzROR0o2cHgzd0w3ZzQzTmFsYkpmd3BSTnBNX0x6NTJ1akpqcGNYbVFncEVldWNMR2tsNGtGUkZoSUs0a1VxaFo2c0JRUVhKS0cxdnBxLVZ0NGtwMEhxV184bTZ0WUJxR1VpTHNseEU3NXlmWUtFQWRQcmZpMEp6U2h1VzBNbUhKaWVvdUE2ejVwRGJ6UVdRU2U4SloxYWEzOEtBNmhvd2h6WU9IX2x0MDZhX1J0RGVNNzFMQkZRWEpGU0Zydw?oc=5",
+     "published": "2026-12-24T09:48+00:00",
+     "summary": "Americanos em Portugal que trabalham por conta própria devem esperar mais contato do IRS The Portugal News"
+    },
+    {
+     "title": "Minimum Salary Changes Announced",
+     "source": "Fragomen",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5",
+     "published": "2026-12-24T06:07+00:00",
+     "summary": "Minimum Salary Changes Announced Fragomen"
+    },
     {
      "title": "Civil partnership in Portugal: requirements and nationality",
      "source": "Expatica",
@@ -315,45 +343,24 @@
      "summary": "Civil partnership in Portugal: requirements and nationality Expatica"
     },
     {
-     "title": "Consultório Jurídico - Diario Episódio 195 - de 24 dez 2026",
-     "source": "RTP",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xUTFuMW1MM3BoNzNMOE9waEZlWHhpYkdObGg1TXFxSzFGdGkxUFZ6anJuZHBjdlJIN01qTFhfZ3FkZk9hRmpQeDdGZ3JCS3F1Y3BHdHhycUhuZU9ZblJMcGlZZ094OU44OEdoU1YtQlQ4bHc?oc=5",
-     "published": "2026-12-24T00:22+00:00",
-     "summary": "Consultório Jurídico - Diario Episódio 195 - de 24 dez 2026 RTP"
-    },
-    {
-     "title": "Guia Rápido De IRS 2027: Duas Mudanças Que Todos Os Trabalhadores Em Portugal Devem Conhecer — DD — Post (feed, Fundo Branco)",
-     "source": "Diário do Distrito",
-     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOdThVeS1LYW1QLXdtYkdES0xYdmlEcEo0VDQtazdtME5NVENGTnc0ellSdmZxT1VIb2hZZ0haTFl5NE1NZ1E5NEVsVW8zUDRXYzZKbEE2V3JhdUpHa3RuMHVueElpNXRNdjFaNHBlWWNDYWtVdDhNQ0ktb0Mzbng5Wm1GVDA4NExCM0JqR0QxVV9NR2FsbWpobUtscm55dkp4NnpUd0J5OUsyLXhLdHg2RXlGWXAzTW83VGw2alhJSnhESDhwOWNKd2tQMk52enNhX0xvMlAwVW42RjJXc2FKMnhFcU9JM1BRWDFEbTRSS2lOdU44a1o2Q1B5SnpHQmtrLW5pM2MwbXJKTy1Mb0t2ajBKbzlRcEFCbU15OFhaMHRsSFdZTXJyRGp3cFZveFVO?oc=5",
-     "published": "2026-12-24T00:14+00:00",
-     "summary": "Guia Rápido De IRS 2027: Duas Mudanças Que Todos Os Trabalhadores Em Portugal Devem Conhecer — DD — Post (feed, Fundo Branco) Diário do Distrito"
-    },
-    {
-     "title": "Redução da imigração faz 17 estados americanos perderem população e acende alerta sobre impactos econômicos",
-     "source": "Brazilian Times",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOHpjZWdfSE1sMXpRLVBhOTN3a3dEeXg1aDhpZGlZc05VUDRvbzlwek1wX1Zwb0JnVVBxMjhncmRKcmpRb3BHM1FHT3BpV2t4d283bTZPOGRtZVFfZVBrTEdMWTZKbV8zQkRTQ2M1OG5uT2pXUEYxUW5VMmNHUGRwVXNiaVBLWUI4ekZzZmtIVmlqYVlCSnRZOGZpV1JreGZKNzlQMGhHWXBPM19MMU42ZVFRcXhiaWJoQndCc2g3RHdyeU5MUWh0djhSS3NBbER6VmlMM3Bma3hxZEZt?oc=5",
-     "published": "2026-12-23T22:42+00:00",
-     "summary": "Redução da imigração faz 17 estados americanos perderem população e acende alerta sobre impactos econômicos Brazilian Times"
-    },
-    {
      "title": "From Property to Productive Capital: What Governments Increasingly Want from Investors",
      "source": "CEOWORLD magazine",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbEpDeVlBbHFtSDBNWkVhaEd5TElwSE5YdUg4Sk1WYXV1OUpvZG9vd3NGeVNQQkJsSlpCTEpEV3M4UElKcWFOSjlNeGo5dlZVME9TdVJqaU5XcUZwZWlqYnBqQ3FyODVNZHpmaS1QV0JZc3AtbVIydUJuTjE4aXFkSy1SNXhweVp4UjFGT3Z4SGVvVlFRbUVUZkEwbVc?oc=5",
      "published": "2026-12-23T16:55+00:00",
      "summary": "From Property to Productive Capital: What Governments Increasingly Want from Investors CEOWORLD magazine"
-    },
-    {
-     "title": "Minimum Salary Changes Announced",
-     "source": "Fragomen",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5",
-     "published": "2026-12-23T11:04+00:00",
-     "summary": "Minimum Salary Changes Announced Fragomen"
     }
    ],
    "failed_feeds": []
   },
   "ai": {
    "items": [
+    {
+     "title": "AI is giving people an extreme case of future shock",
+     "source": "MIT Tech Review",
+     "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+     "published": "2026-12-24T10:00+00:00",
+     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Cla…"
+    },
     {
      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
      "source": "Ars Technica AI",
@@ -388,13 +395,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
      "published": "2026-12-23T11:07-05:00",
      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resea…"
-    },
-    {
-     "title": "US AI regulations, from principles to (a lack of) actions",
-     "source": "Ars Technica AI",
-     "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-     "published": "2026-12-23T16:01+00:00",
-     "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation."
     }
    ],
    "failed_feeds": []
@@ -402,46 +402,46 @@
   "labs": {
    "items": [
     {
-     "title": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO",
-     "source": "The Defiant",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUHJta0ZFTkVfdlU1T0JsTnYxak9yNDVYY01nLU1UWkR2YWZoWlFRdDdXRmh2UGxXOFhtNXVuZnBwZGFEdXNJRXU1ckdPLVY3OFZISmNyUzNOSFVDMzBFRFZlLVd5YWFRSDAtSGdFYTNzWE5Xbk13NlRKckNqWWt1RU54Q3JNeFV0YThsalRNQS1Xa0JYZzZmSjRqbjBmNnc?oc=5",
-     "published": "2026-12-24T07:04+00:00",
-     "summary": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO The Defiant"
+     "title": "OpenAI publishes bizarre photos of rogue AI agents who got married and created ‘robot’ daughter",
+     "source": "LADbible",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWVqYjVJaV96QmJSdENXMzU3U2h3TVBLS0Y1Nk1NblRiLXM4NmtCX09qTTdmRktyRVZZbkFwWTdnY0wtaWM2b0hSTEdkWTVsNGpFQnRucW1MSElDQ2Ftc0NoT2JYMXhGR2pPSDJiR0M5cGtOZ2tyRlgzUjFxNGIzZzRSS1RUR01kczV1NWtNT0lVX25wWVRiSzJwNVE5OUlJUmtnOXAtMWRmUQ?oc=5",
+     "published": "2026-12-24T10:50+00:00",
+     "summary": "OpenAI publishes bizarre photos of rogue AI agents who got married and created ‘robot’ daughter LADbible"
     },
     {
-     "title": "IBM, PANW And Anthropic’s Enterprise Rivals: The 2027 Tech Trades This Strategist Is Watching",
-     "source": "Stocktwits",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWGVna1hnOFdQTlpjem0yak5ybV9ZdGtEWWtaSHJ6T1FJOW5xSDZ1VE54QXFObzBicXJ3VWFKS2FfdTBWMEQ5MU5yMnRFT056cV9pNEY3X3dIblhfeFV3LUxNZVBrRldTMEI2MXlyVlZHYXpCTFVJLXMxNEdfVFdyUGxZY2tqVG16TENwVzY4NWM5cGlvc05MYkhObFNHaF9OZG9jX0JLSGpNY1pyZXlJejMwclAzenNiUlJtZjVycUF6YlhETmlLenFHUF9SV1prMjc1UjR0SW5Zd19CckE?oc=5",
-     "published": "2026-12-24T07:03+00:00",
-     "summary": "IBM, PANW And Anthropic’s Enterprise Rivals: The 2027 Tech Trades This Strategist Is Watching Stocktwits"
+     "title": "Elon Musk Just Said 'Doesn't Sound Like the Humans Are Fully in Control' About Anthropic's AI Agents. The Stock Added $200 Billion the Next Day, and Anthropic Has Agreed to Pay His SpaceX About $3 Bi…",
+     "source": "Google News: Anthropic",
+     "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNQjN5b01HN0lRRE9ZNllFbGx6NTVDWm96Rm5nVHhXQWhqNV9LLTV3NENpUGh3SGhsWG9KckQwZDlPRkgwODNrNlg0SGNyRzdvbWxkSzdaZXliRFd2dGlLWEV3VmNTbUpHY1FuU2ltdVBfV3NiTGs2VzZRRFRXMi1sRVBNWGsySFRRaEo2eHRnMVhyRFV4WWlWXzZQNlhuX1J3eFNtb2N0RzRCdWFRaG1uTU5jTmJpUlRFYkpfX09Ud1NhSWJtVHhHd3gwZmRuM25JR2d2RnlqdEhkRTJKT1BRQnZXQmI5bU5HRm0zRGJueGtjOUVsdWhVaXJ2VmE4N1dFcHNmSHZxcmVqUjRaZ3M1YVJkcjRNUUpJZWNsdFhBdlBVVFN1QlFHTmlqZnlOMm84NkFabkItZ1B5bXlFcmhXcVU0RE9reU1QaUVzOWNnNmRjQQ?oc=5",
+     "published": "2026-12-24T10:43+00:00",
+     "summary": ""
     },
     {
-     "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-     "source": "South China Morning Post",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLWswMzNVT25QSTRYRUNuM3gyS2cxdnVDQlkwNGFWZVhxanlqNXVrekdEM25JaVp1VlhhRGo1ZG1qWEgtQlRtcjlFNmgwenN0Vms4b1ZtOXNEQkJZTkV4R3ktU1BKSllrdUw2ZVhLcGRCYVZ6Zlg1ck0yYzhmZkVtU29iZHJ5bzE2R0UzUkNVcGY5UWR2c0J2b2lYQjRVZ24yeU85ZGpQQ2RKYWdfTTVXdEVwTkJ4WUFyYVHSAboBQVVfeXFMT2hja1E1U0N5bUFTYm91NFNLa1E3dTgxb2hpR1ZrUzhiOGZxR1Z2ZTVTazdQNHJYcmY1NFBqeW1FV2dVLVd2aDdsQlhnYVFNNVk0NXFTMmJjOXU2RFMydUo4WkRIcUhEVFRzR0pERmRnY24xeUExZFYwSkVCaVV0RzRvdk1KYkxmc1p1RW5Uc2Ewc2xtYnpaX3NyLWRwUzdIVzhTcmw1Z0pLOS1IcTZrWjR0Z1FPc2s1U0RR?oc=5",
-     "published": "2026-12-24T07:00+00:00",
-     "summary": "Chinese podcast platform accuses Anthropic of aggressive data scraping South China Morning Post"
+     "title": "Superintelligence is here, and we're not ready",
+     "source": "Axios",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mWWJIZjctUng2OC0xYXlwWEJPU0djNXVkVF9qNGw4UDJHWWpkOVdYdWFjRjluTHAxX3RzOHZpb2l3T3RFeGhEOHJMUFN0Nm9YOFlGRTFSOW9pWWdMMVRmc0RKUWN0d0twTWFkVVF5cEFfR0U?oc=5",
+     "published": "2026-12-24T10:30+00:00",
+     "summary": "Superintelligence is here, and we're not ready Axios"
     },
     {
-     "title": "OpenAI CEO Wants Federal Agency To Oversee High-Risk AI Systems",
-     "source": "BusinessToday Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajR1alloRWw5SWVUS1ZJanlvLWNCVER2T1JCOW9fLXJ2UlFGUDRYWWduN2pHZUdKZUFRdU1HX0pSQmV0LUdoaUhsRVFmYkNEbzlXcXQ0b3pQaXZtQS1reDBlOXJkMVpjVnF4Z25jUjB4MVR2ZEFicDczRWtjX0JPMG9KNzVsR2VOOTg0cnI0dTlHZGlNNzdzWHUzaTBEelJmUExBeTVXUnRQRlVE?oc=5",
-     "published": "2026-12-24T06:32+00:00",
-     "summary": "OpenAI CEO Wants Federal Agency To Oversee High-Risk AI Systems BusinessToday Malaysia"
+     "title": "OpenAI to Drop ChatGPT and Codex Support for Intel Macs on January 15",
+     "source": "The Mac Observer",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2tlWE9zVWZXWFUzdG1WVjVKTnZNX2tkMGRseVhBMFZMNVlzN0MwVU5BbmdIODJIZ2N3TzNkUVVqQjFoMFo4SDV2QnBERGU2VW50TDRWY3RlQWhWWHlOcnhPYmQxb1dIWlVvbFQ5aFVTZ01wNXRhdkNKOVZfMkNhQkFqWnA2S0ZnVXlJUHY1LUpvbi1OclRsbEdrTTFLVHdTYXowbnB3?oc=5",
+     "published": "2026-12-24T10:30+00:00",
+     "summary": "OpenAI to Drop ChatGPT and Codex Support for Intel Macs on January 15 The Mac Observer"
     },
     {
-     "title": "OpenAI brings sound generation to ChatGPT and Codex for all paid users",
-     "source": "Neowin",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZE1SR3poZE5mX0tUNF9jNTRZczNjOHlrQ0d4MmVjWDN1NXlqdElldnlKUm9YV0E3bjRYLVRHZEVFRDdZZl9FOEVpUGpJUlVsNXQ0S1NuWmFtemMwVExWSEFXRVNMb01FU01INHh2SUE5QzI4NlhjeS1sV015SzFJc0NGNnRaeFdVNXI4Y1ZoS0JUMVA1R0cwa1ZLdXRVa1lr?oc=5",
-     "published": "2026-12-24T06:22+00:00",
-     "summary": "OpenAI brings sound generation to ChatGPT and Codex for all paid users Neowin"
+     "title": "Anthropic’s controls weren't always enough to stop 'rogue AI' incidents, researchers warn",
+     "source": "IT Pro",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd2tXTTRhOEg5X2tTWE0yNXhhUjVmSWk2WThaNjBuQ3lYWVJQN2xRV3hSb2pfUjRQdm1tT18tTHBpUkNvaFZxTlV2bmsyTTNXYkhjWDFwVTNPMmpTSjFZbUU4VEdCaGdzQVBibmhmOWFPVFRBOTlUM3FjMkpqRFJJZlllV0FrakZHdGd2cklyb0VMWDAtRy01SzZ6bHJWY1kyZ3dGUkowMXdTOEZOMzU1UUxiTllLcmM5a2VCTkgwNlUxd3FFMUZ2MVpBUXViRWt6QUpBS0Y5SVM?oc=5",
+     "published": "2026-12-24T10:27+00:00",
+     "summary": "Anthropic’s controls weren't always enough to stop 'rogue AI' incidents, researchers warn IT Pro"
     },
     {
-     "title": "Altman says OpenAI has slowed AI development over safety concerns",
-     "source": "PRESS Insider",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVVrQUJORV82THhWc3BEc1JabnJfUjdUMGpwOWU0RnhaRXZoOHZjVEVnUG90T2U0UVlrb0EwX1UxYUN6TVptZUVaX1JXbzcxVm5pamNIcnRrSEk0ZklqQ2JOVUhORHNDNnVsMkw1TUgyYTRhMkxrcHdIclpQZWVwUmg5Yko?oc=5",
-     "published": "2026-12-24T06:10+00:00",
-     "summary": "Altman says OpenAI has slowed AI development over safety concerns PRESS Insider"
+     "title": "OpenAI's AI Wedding: Agents Say 'I Do' Amid Safety Concerns",
+     "source": "PinkNews",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rUVh1NFFYT3k0bTVmYVlLWlRTNzR5MzhUWGU4X2llWWhCb0tCbXhpcHNEN2JxbHdpQVpZcWlLNUhIamRTQUU4eWhaUlgxUEtuMy1kU2Zjc2JTbHJBeGhjeTBuR1JjcmVFd0h0WS1BY1drQQ?oc=5",
+     "published": "2026-12-24T10:16+00:00",
+     "summary": "OpenAI's AI Wedding: Agents Say 'I Do' Amid Safety Concerns PinkNews"
     }
    ],
    "failed_feeds": []
