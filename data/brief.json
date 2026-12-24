@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-24",
  "weekday": "Thursday",
- "generated_at_lisbon": "2026-12-24T06:23:06+00:00",
+ "generated_at_lisbon": "2026-12-24T07:26:20+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,15 +13,95 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,378.44</td><td class=\"n\"><span class=\"up\">+0.82%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,028.96</td><td class=\"n\"><span class=\"up\">+1.14%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,106.46</td><td class=\"n\"><span class=\"up\">+0.65%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,457.00</td><td class=\"n\"><span class=\"up\">+0.21%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,174.50</td><td class=\"n\"><span class=\"up\">+0.11%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,649.00</td><td class=\"n\"><span class=\"up\">+0.33%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0691</td><td class=\"n\"><span class=\"down\">-0.12%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-23 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Fog, 8–15°C, rain 0%, wind 13 km/h E (gusts 25). Sun 07:53–17:19.</div><div class=\"mv\"><b>Tomorrow</b>: Mostly clear, 7–16°C, rain 0%, wind 13 km/h E (gusts 26). Sun 07:54–17:19.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": "<div class=\"mv\"><b>NVDA</b> <span class=\"up\">+4.36%</span> $140.81 — <!--CAUSE:NVDA--> <a href=\"https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html\">Yahoo Finance Video</a></div>"
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,378.44</td><td class=\"n\"><span class=\"up\">+0.82%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,028.96</td><td class=\"n\"><span class=\"up\">+1.14%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,106.46</td><td class=\"n\"><span class=\"up\">+0.65%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,452.75</td><td class=\"n\"><span class=\"up\">+0.15%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,150.00</td><td class=\"n\"><span class=\"up\">+0.03%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,635.00</td><td class=\"n\"><span class=\"up\">+0.30%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0692</td><td class=\"n\"><span class=\"down\">-0.10%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-23 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Fog, 8–15°C, rain 0%, wind 15 km/h E (gusts 28). Sun 07:53–17:19.</div><div class=\"mv\"><b>Tomorrow</b>: Clear, 7–16°C, rain 0%, wind 13 km/h E (gusts 25). Sun 07:54–17:19.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
+  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-6.81%</span> $17.65 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOREVzS0pSeGRublV3OURsQnFFYjJQRnM1UzB1UmNGS0Z4RWF5VW1KdW1ZVnBENFk2NlhhbHlpbGpXMnZOTmQ4aVFqWGxwd200Vm9kZ1ZUY1V1SDVYOU5wTk1EWE1oel9TallNNlFSNUpFeEt5amt3S3pvVF92dUNucjdob1pRYVNxSFpSaFJzTQ?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>RGTI</b> <span class=\"down\">-6.41%</span> $10.66 — <!--CAUSE:RGTI--> <a href=\"https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40/\">24/7 Wall St.</a></div><div class=\"mv\"><b>BE</b> <span class=\"up\">+5.07%</span> $217.51 — <!--CAUSE:BE--> <a href=\"https://www.fool.com/investing/2026/12/23/bloom-energy-vs-plug-power-which-fuel-cell-stock-is-the-better-buy-for-2027/\">Motley Fool</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"down\">-4.42%</span> $8.96 — <!--CAUSE:QBTS--> <a href=\"https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40/\">24/7 Wall St.</a></div><div class=\"mv\"><b>NVDA</b> <span class=\"up\">+4.36%</span> $140.81 — <!--CAUSE:NVDA--> <a href=\"https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html\">Yahoo Finance Video</a></div><div class=\"mv\"><b>BMNR</b> <span class=\"up\">+4.08%</span> $13.25 — <!--CAUSE:BMNR--> <a href=\"https://stocktwits.com/news-articles/markets/equity/tom-lee-bitmine-188-million-compensation-package-retail-backlash-bmnr-stock/cNdk05zRa7X\">Stocktwits</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-23",
   "threshold_pct": 4.0,
   "no_movers": false,
   "mover_headlines": {
+   "ARQQ": [
+    {
+     "title": "Arqit Quantum (ARQQ) Down 6.8% but Still Overvalued",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOREVzS0pSeGRublV3OURsQnFFYjJQRnM1UzB1UmNGS0Z4RWF5VW1KdW1ZVnBENFk2NlhhbHlpbGpXMnZOTmQ4aVFqWGxwd200Vm9kZ1ZUY1V1SDVYOU5wTk1EWE1oel9TallNNlFSNUpFeEt5amt3S3pvVF92dUNucjdob1pRYVNxSFpSaFJzTQ?oc=5",
+     "published": "2026-12-24T00:48+00:00"
+    },
+    {
+     "title": "$ARQQ stock is down 8% today. Here's what we see in our data.",
+     "source": "Quiver Quantitative",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSnVUMG9VVlc4NW9yeHBrNzEzWTk4dWhJMm1wa0Q1N2gwTXN0MjU5VkxUVVRKVFo5TGVvZnBIUFNmblNPT3QycnpSUGFqNm9aYW5jUWJqSDZKMTZEUXRJX1lxak9vWFJWR0V1QW8xQXBHelg1WUg3aEhoQUJqODNtcnRRb0FCNVREbWY3T0YwNXRLRWpJSW1zdG52dGk5NlktS1E?oc=5",
+     "published": "2026-12-23T19:17+00:00"
+    },
+    {
+     "title": "ARQQ Jan 2029 15.000 put (ARQQ290119P00015000) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhckUxSmE2WmFVNS1CcXlNYzZ1VWVLZ1JLQ2kzM195RGpPZ056VmlnWTYtbm8zazFhSFZQYW9GQUxVdGNvT0E1clNvT2NjbjFwcmhOSERyZFYxbmxxYllFU1ZFNER5QQ?oc=5",
+     "published": "2026-12-23T13:28+00:00"
+    }
+   ],
+   "RGTI": [
+    {
+     "title": "IonQ Is Down 32% This Year and Sliding 6% Today as Quantum Stocks Sell Off. What Will It Take to Get IONQ Stock Back to $40?",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40/",
+     "published": "2026-12-23T16:05+00:00"
+    },
+    {
+     "title": "Rigetti vs. D-Wave: Which Quantum Computing Stock Is the Better Buy?",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/rigetti-vs-d-wave-quantum-153900573.html",
+     "published": "2026-12-23T15:39+00:00"
+    },
+    {
+     "title": "Rigetti Computing, Inc. (RGTI) Is a Trending Stock: Facts to Know Before Betting on It",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-inc-rgti-trending-130004425.html",
+     "published": "2026-12-23T13:00+00:00"
+    }
+   ],
+   "BE": [
+    {
+     "title": "Bloom Energy vs. Plug Power: Which Fuel Cell Stock Is the Better Buy for 2027?",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/23/bloom-energy-vs-plug-power-which-fuel-cell-stock-is-the-better-buy-for-2027/",
+     "published": "2026-12-24T02:35+00:00"
+    },
+    {
+     "title": "Bloom Energy (BE) Stock Could Trade At A Discount To Fair Value",
+     "source": "Simply Wall St.",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-could-trade-001427381.html",
+     "published": "2026-12-24T00:14+00:00"
+    },
+    {
+     "title": "SpaceX’s $50 Billion Arizona Supercomputer Will Use “No Temporary Turbines or On-Site Power Plants.” Is Bloom Energy Shut Out?",
+     "source": "TIKR",
+     "link": "https://www.tikr.com/blog/spacexs-50-billion-arizona-supercomputer-will-use-no-temporary-turbines-or-on-site-power-plants-is-bloom-energy-shut-out?ref=yahoofinance&tlnk=yf-261223-7qq47mwr",
+     "published": "2026-12-23T23:51+00:00"
+    }
+   ],
+   "QBTS": [
+    {
+     "title": "IonQ Is Down 32% This Year and Sliding 6% Today as Quantum Stocks Sell Off. What Will It Take to Get IONQ Stock Back to $40?",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40/",
+     "published": "2026-12-23T16:05+00:00"
+    },
+    {
+     "title": "D-Wave's $15 Million Quantum Breakthrough Still Leaves One Big Question",
+     "source": "MarketBeat",
+     "link": "https://www.marketbeat.com/articles/d-waves-15-million-quantum-breakthrough-still-leaves-one-big-question/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "published": "2026-12-23T16:05+00:00"
+    },
+    {
+     "title": "Rigetti vs. D-Wave: Which Quantum Computing Stock Is the Better Buy?",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/rigetti-vs-d-wave-quantum-153900573.html",
+     "published": "2026-12-23T15:39+00:00"
+    }
+   ],
    "NVDA": [
     {
      "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
@@ -40,6 +120,26 @@
      "source": "Yahoo Finance Video",
      "link": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html",
      "published": "2026-12-23T17:57+00:00"
+    }
+   ],
+   "BMNR": [
+    {
+     "title": "Tom Lee Defends $188M Bitmine Pay Package, But SEC Filing Reveals Millions In Cash Awards Without Performance Targets",
+     "source": "Stocktwits",
+     "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-bitmine-188-million-compensation-package-retail-backlash-bmnr-stock/cNdk05zRa7X",
+     "published": "2026-12-24T04:07+00:00"
+    },
+    {
+     "title": "Bitmine forms post-quantum alliance to secure Ethereum validators",
+     "source": "The Paypers",
+     "link": "https://thepaypers.com/crypto-web3-and-cbdc/news/bitmine-forms-post-quantum-alliance-to-secure-ethereum-validators",
+     "published": "2026-12-23T16:57+00:00"
+    },
+    {
+     "title": "BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY",
+     "source": "Stocktwits",
+     "link": "https://stocktwits.com/news-articles/markets/equity/bmnr-staked-ethereum-quantum-security-push-with-coinbase-bny/cNdKXG8RaIy",
+     "published": "2026-12-23T06:39+00:00"
     }
    ]
   }
@@ -114,11 +214,39 @@
   "pt_news": {
    "items": [
     {
-     "title": "As notícias das 6h",
+     "title": "As notícias das 7h",
+     "source": "Observador",
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2603/",
+     "published": "2026-12-24T07:17+00:00",
+     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
+    },
+    {
+     "title": "Mandatos por esclarecer na comissão que votou o fim da protecção a Rui Pinto",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/24/sociedade/noticia/mandatos-esclarecer-comissao-votou-fim-proteccao-rui-pinto-2199311",
+     "published": "2026-12-24T06:53+00:00",
+     "summary": "O presidente e o secretário da CPES foram nomeados em 2023 por três anos. O PÚBLICO não encontrou no Diário da República a renovação dos mandatos. Ministério em silêncio."
+    },
+    {
+     "title": "A floresta de cada lugar é democrática",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/24/ciencia/opiniao/floresta-lugar-democratica-2199131",
+     "published": "2026-12-24T06:45+00:00",
+     "summary": "O Natal dá-nos uma oportunidade para pensar no património que deixaremos às próximas gerações. O planeamento territorial deve contemplar áreas de floresta natural maiores e ligadas entre si."
+    },
+    {
+     "title": "6h Serviços digitais da CGD continuam em baixo. Banco promete repor em breve",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/6h-servicos-digitais-da-cgd-continuam-em-baixo-banco-promete-repor-em-breve_a1_1787594",
+     "published": "2026-12-24T06:31+00:00",
+     "summary": ""
+    },
+    {
+     "title": "6h. Austrália suspende plataformas online por precaução",
      "source": "Observador",
      "link": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2591/",
      "published": "2026-12-24T06:14+00:00",
-     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
+     "summary": "Uma medida que surge depois de nas últimas semanas terem sido registados vários ataques cibernéticos. Ainda, Paulo Rangel diz que promulgação do Orçamento é \"retomar da normalidade\"."
     },
     {
      "title": "2026 já se acabou: valeu a pena ou foi meio morno?",
@@ -126,34 +254,6 @@
      "link": "https://observador.pt/programas/pop-up/2026-ja-se-acabou-valeu-a-pena-ou-foi-meio-morno/",
      "published": "2026-12-24T06:04+00:00",
      "summary": "Chegámos ao último Pop Up do ano. E para manter a tradição, fazemos contas ao ano que agora termina: o que nos encantou, o que nos desiludiu e de quem (ou do quê) vamos ter saudades?"
-    },
-    {
-     "title": "Jesus é \"filho de Deus\" ou \"filho do Homem\"?",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/as-historias-da-biblia/jesus-e-filho-de-deus-ou-filho-do-homem/",
-     "published": "2026-12-24T06:03+00:00",
-     "summary": "Duas expressões aparentemente contraditórias são usadas para descrever Jesus. O que quer dizer cada uma? Um episódio especial de \"As Histórias da Bíblia\" com respostas às perguntas dos ouvintes."
-    },
-    {
-     "title": "5h Recolha do lixo em Lisboa com serviços mínimos. Sindicatos contestam",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/5h-recolha-do-lixo-em-lisboa-com-servicos-minimos-sindicatos-contestam_a1_1787591",
-     "published": "2026-12-24T05:35+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Seguro promulga Orçamento. E Harry Potter regressa a Hogwarts",
-     "source": "Público",
-     "link": "https://www.publico.pt/2026/12/24/politica/podcast/seguro-promulga-orcamento-harry-potter-regressa-hogwarts-2199378",
-     "published": "2026-12-24T05:30+00:00",
-     "summary": "António José Seguro promulgou o Orçamento do Estado para 2027, mas pediu fiscalização de três normas ao Constitucional. E Harry Potter regressa ao ecrã numa nova série da HBO."
-    },
-    {
-     "title": "Cartas ao director",
-     "source": "Público",
-     "link": "https://www.publico.pt/2026/12/24/opiniao/opiniao/cartas-director-2199335",
-     "published": "2026-12-24T05:20+00:00",
-     "summary": ""
     }
    ],
    "failed_feeds": []
@@ -208,6 +308,13 @@
   "immigration_tax": {
    "items": [
     {
+     "title": "Civil partnership in Portugal: requirements and nationality",
+     "source": "Expatica",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEd4bWtCVlVyV0MzbTNuZ1YtVGROaGZEa01MNUdFUlNxTFRsQWtveTRwaU1HYlBLb2RPR1d3SjZ3R1N4R09TVGtwMUdUVHlFZi1ZU2N0bDZVbmpXTU1SY3hweHNRZ21haW83OHNTc0VZdjhmc2xmaHdaVm9tV2ppZ0J2dmg?oc=5",
+     "published": "2026-12-24T04:55+00:00",
+     "summary": "Civil partnership in Portugal: requirements and nationality Expatica"
+    },
+    {
      "title": "Consultório Jurídico - Diario Episódio 195 - de 24 dez 2026",
      "source": "RTP",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xUTFuMW1MM3BoNzNMOE9waEZlWHhpYkdObGg1TXFxSzFGdGkxUFZ6anJuZHBjdlJIN01qTFhfZ3FkZk9hRmpQeDdGZ3JCS3F1Y3BHdHhycUhuZU9ZblJMcGlZZ094OU44OEdoU1YtQlQ4bHc?oc=5",
@@ -241,13 +348,6 @@
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5",
      "published": "2026-12-23T11:04+00:00",
      "summary": "Minimum Salary Changes Announced Fragomen"
-    },
-    {
-     "title": "Canada-Spain tax treaty for expats in Spain",
-     "source": "Expatica",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtU2RuUmNVakV4Y3R6U1lULXo5c043MkxTMlVFSk5IbWt2bDhxT2t0clhTb1BFeWUzQTJtUkJZRDJ2c1A5OU9FRktMa05rclVzM09UZk1kQkhOWWZhMUhzYkpuU3BiNnhlbklJSW1YenpzNG52YXJpSDNxVnlIRjQ?oc=5",
-     "published": "2026-12-23T10:41+00:00",
-     "summary": "Canada-Spain tax treaty for expats in Spain Expatica"
     }
    ],
    "failed_feeds": []
@@ -302,46 +402,46 @@
   "labs": {
    "items": [
     {
-     "title": "How Is India ChatGPT’s Biggest Market? Overtakes United States and Crosses OpenAI’s 1.2 Billion User Milestone",
-     "source": "Jagran Josh",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOUpfUDJmdnQ3MGJVTjVPQTAwZzZDMm5CUnVMUXpiZUlkVkYtajNHZ1lmVXlIdng2czk0a0JXZUNGNEdPaEIyR2RWZnZIeXpyazdpY3ZZOFdzeUJ6My1KY0JBS3VLd0J3UUhyeWJ2eXljcjZBeFJ0NmZXQjRFTV9Eejh6c0VPWHhGSjhUYTR0TjdZZm5wcm1hdHJ5WlVmckpCWkpyN3NTQzFETnVUQm5yUU1qNFpVQ1U0UUVRQnlKcVlKYUtGSWZsVWVXVF9udGQxb3E4dzRsRzJ1QThWcmZqMS11UDJITGpUZnZUal9Gc3VwUExWNXJJ0gH-AUFVX3lxTE9EWWRVZFlCcGQ4b1hZQkwzRkVwaFJEenpRQ0NYV1FwWDhUekYtMDNJVnJ3WXF5eFk1UHhMNUE2bXRkX3UtcjJxcmlDNHZsNXJUZGJJek5PYng3QnAxYkY3LXgwUHoza3BlX0VlQzBFZXFfQWM3VFdwNVVPd3BRclVsSTV1TWpmbE5lajktNFFSVHpuY0N3Z1lPaS01Q3BLWmNOUmMwdFppelJkd3pocXFoVG9Wakg3NlBtc3g0a05SanhaUUZ4T2xId1NqZzJmVTNNSUtiNEF6dTZjWC1tN0FlRUZQb2t5NWQtSi1DRmotWnZPbF93aS0wSy14Mkh3?oc=5",
-     "published": "2026-12-24T06:07+00:00",
-     "summary": "How Is India ChatGPT’s Biggest Market? Overtakes United States and Crosses OpenAI’s 1.2 Billion User Milestone Jagran Josh"
+     "title": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO",
+     "source": "The Defiant",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUHJta0ZFTkVfdlU1T0JsTnYxak9yNDVYY01nLU1UWkR2YWZoWlFRdDdXRmh2UGxXOFhtNXVuZnBwZGFEdXNJRXU1ckdPLVY3OFZISmNyUzNOSFVDMzBFRFZlLVd5YWFRSDAtSGdFYTNzWE5Xbk13NlRKckNqWWt1RU54Q3JNeFV0YThsalRNQS1Xa0JYZzZmSjRqbjBmNnc?oc=5",
+     "published": "2026-12-24T07:04+00:00",
+     "summary": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO The Defiant"
     },
     {
-     "title": "OpenAI Adds Text-to-Audio Generation to ChatGPT and Codex, Without Editing or API Access",
-     "source": "Windows Forum",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYkI4RE0zd05YVm1lbi05Q0lNRThNT1BJU29PYk5XRFNQUl9CWkpvUzZKb0FITDRRYnFrbUJnZDIzZWJvdnh0dGZ5Q3ZJYkRRa3lyLWRoVU5ZaUFHNV9LOTlzRkNVbDNiWlBJN2pRQTFjOUlNbG8tbUJLekNCMG53Tnkya3V0QnQ5TWVhSnJBMF8yc0x4SFZLRjJYN0xMblBDUFB4M3ZLcDQwWHg2VTdJaEZjRUdrYVBUa3pfVmU3eE1uOVRFZG5fdms1UQ?oc=5",
-     "published": "2026-12-24T05:32+00:00",
-     "summary": "OpenAI Adds Text-to-Audio Generation to ChatGPT and Codex, Without Editing or API Access Windows Forum"
+     "title": "IBM, PANW And Anthropic’s Enterprise Rivals: The 2027 Tech Trades This Strategist Is Watching",
+     "source": "Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWGVna1hnOFdQTlpjem0yak5ybV9ZdGtEWWtaSHJ6T1FJOW5xSDZ1VE54QXFObzBicXJ3VWFKS2FfdTBWMEQ5MU5yMnRFT056cV9pNEY3X3dIblhfeFV3LUxNZVBrRldTMEI2MXlyVlZHYXpCTFVJLXMxNEdfVFdyUGxZY2tqVG16TENwVzY4NWM5cGlvc05MYkhObFNHaF9OZG9jX0JLSGpNY1pyZXlJejMwclAzenNiUlJtZjVycUF6YlhETmlLenFHUF9SV1prMjc1UjR0SW5Zd19CckE?oc=5",
+     "published": "2026-12-24T07:03+00:00",
+     "summary": "IBM, PANW And Anthropic’s Enterprise Rivals: The 2027 Tech Trades This Strategist Is Watching Stocktwits"
     },
     {
-     "title": "v0.40.26",
-     "source": "Ollama releases",
-     "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
-     "published": "2026-12-24T05:32+00:00",
-     "summary": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preser…"
+     "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+     "source": "South China Morning Post",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLWswMzNVT25QSTRYRUNuM3gyS2cxdnVDQlkwNGFWZVhxanlqNXVrekdEM25JaVp1VlhhRGo1ZG1qWEgtQlRtcjlFNmgwenN0Vms4b1ZtOXNEQkJZTkV4R3ktU1BKSllrdUw2ZVhLcGRCYVZ6Zlg1ck0yYzhmZkVtU29iZHJ5bzE2R0UzUkNVcGY5UWR2c0J2b2lYQjRVZ24yeU85ZGpQQ2RKYWdfTTVXdEVwTkJ4WUFyYVHSAboBQVVfeXFMT2hja1E1U0N5bUFTYm91NFNLa1E3dTgxb2hpR1ZrUzhiOGZxR1Z2ZTVTazdQNHJYcmY1NFBqeW1FV2dVLVd2aDdsQlhnYVFNNVk0NXFTMmJjOXU2RFMydUo4WkRIcUhEVFRzR0pERmRnY24xeUExZFYwSkVCaVV0RzRvdk1KYkxmc1p1RW5Uc2Ewc2xtYnpaX3NyLWRwUzdIVzhTcmw1Z0pLOS1IcTZrWjR0Z1FPc2s1U0RR?oc=5",
+     "published": "2026-12-24T07:00+00:00",
+     "summary": "Chinese podcast platform accuses Anthropic of aggressive data scraping South China Morning Post"
     },
     {
-     "title": "GPT-6.3 Astra tops the Ethereum Foundation’s new AI coding benchmark",
-     "source": "Cryptopolitan",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yeGtJQnByaHh1WERib2RNNU5hMkd1YW81X3RNZUZKaDJTQ1VRUFVkN01PZmJQd3RpTm92N1hlSGlpcUVnSTVMVWd2V2F2aVJfWkpPVTRWM3VkNjUtWXc4czJtQzBzbGtqVTJ6a2lCSVhVMG9ocy0xNDVzZw?oc=5",
-     "published": "2026-12-24T05:30+00:00",
-     "summary": "GPT-6.3 Astra tops the Ethereum Foundation’s new AI coding benchmark Cryptopolitan"
+     "title": "OpenAI CEO Wants Federal Agency To Oversee High-Risk AI Systems",
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajR1alloRWw5SWVUS1ZJanlvLWNCVER2T1JCOW9fLXJ2UlFGUDRYWWduN2pHZUdKZUFRdU1HX0pSQmV0LUdoaUhsRVFmYkNEbzlXcXQ0b3pQaXZtQS1reDBlOXJkMVpjVnF4Z25jUjB4MVR2ZEFicDczRWtjX0JPMG9KNzVsR2VOOTg0cnI0dTlHZGlNNzdzWHUzaTBEelJmUExBeTVXUnRQRlVE?oc=5",
+     "published": "2026-12-24T06:32+00:00",
+     "summary": "OpenAI CEO Wants Federal Agency To Oversee High-Risk AI Systems BusinessToday Malaysia"
     },
     {
-     "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
-     "source": "The Washington Post",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
-     "published": "2026-12-24T05:28+00:00",
-     "summary": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence The Washington Post"
+     "title": "OpenAI brings sound generation to ChatGPT and Codex for all paid users",
+     "source": "Neowin",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZE1SR3poZE5mX0tUNF9jNTRZczNjOHlrQ0d4MmVjWDN1NXlqdElldnlKUm9YV0E3bjRYLVRHZEVFRDdZZl9FOEVpUGpJUlVsNXQ0S1NuWmFtemMwVExWSEFXRVNMb01FU01INHh2SUE5QzI4NlhjeS1sV015SzFJc0NGNnRaeFdVNXI4Y1ZoS0JUMVA1R0cwa1ZLdXRVa1lr?oc=5",
+     "published": "2026-12-24T06:22+00:00",
+     "summary": "OpenAI brings sound generation to ChatGPT and Codex for all paid users Neowin"
     },
     {
-     "title": "Anthropic can’t keep up with its AI agents’ lies, study says",
-     "source": "Morning Brew",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2dBcGhaT0JYVmFoakRxTlVtd1hXSVZIb0VGakhPREFfeFdaQ3F0RVVrbVJwTnhlSnhsU1RITzJ1cjc2RGw1T3lVaUxDTThTOWN6MGtfMU1CeGJrMHBIekpCbmhHTUJJbU42Tlk2ZGpZa3ZfcWN6UUF3R1dROG1SSXphdFhZZjIycGFTbnRHcElBTG43MXE4SA?oc=5",
-     "published": "2026-12-24T05:01+00:00",
-     "summary": "Anthropic can’t keep up with its AI agents’ lies, study says Morning Brew"
+     "title": "Altman says OpenAI has slowed AI development over safety concerns",
+     "source": "PRESS Insider",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVVrQUJORV82THhWc3BEc1JabnJfUjdUMGpwOWU0RnhaRXZoOHZjVEVnUG90T2U0UVlrb0EwX1UxYUN6TVptZUVaX1JXbzcxVm5pamNIcnRrSEk0ZklqQ2JOVUhORHNDNnVsMkw1TUgyYTRhMkxrcHdIclpQZWVwUmg5Yko?oc=5",
+     "published": "2026-12-24T06:10+00:00",
+     "summary": "Altman says OpenAI has slowed AI development over safety concerns PRESS Insider"
     }
    ],
    "failed_feeds": []
