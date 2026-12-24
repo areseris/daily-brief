@@ -1,47 +1,45 @@
 {
- "brief_date": "2026-12-23",
- "weekday": "Wednesday",
- "generated_at_lisbon": "2026-12-23T12:30:34+00:00",
- "blocks_failed": [
-  "markets"
- ],
+ "brief_date": "2026-12-24",
+ "weekday": "Thursday",
+ "generated_at_lisbon": "2026-12-24T06:23:06+00:00",
+ "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
-  "housing": false,
-  "immigration_tax": false,
+  "housing": true,
+  "immigration_tax": true,
   "ai": true,
   "labs": true,
   "software": true
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "",
-  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 8–16°C, rain 0%, wind 12 km/h N (gusts 24). Sun 07:53–17:18.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 8–16°C, rain 0%, wind 11 km/h E (gusts 21). Sun 07:53–17:19.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": "<div class=\"mv\"><b>BTC</b> <span class=\"up\">+4.21%</span> $47,346.00 — <!--CAUSE:BTC--> <a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR1Z2dGNWRXJneE9YcVpwNmhSdjE4N3ZhLVlBMkJzQWZIMG5fVjZzUDUzMHFjcWlNQVpuUTFCUWRMa0dNUmIwYkxyZnIzbG5ERDgtUkt2eGhtWS1aOVVlQWdsal9PN0ZsSDRWTkZUdktMWVN4MjhvYmw0d2V4QWJxMzhZT1A2TVpycl9vWXYzMHgzclBZQjdtbTU0endoMmpRTHpvbFZBR3pMTGM?oc=5\">PrimeXBT</a></div>"
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,378.44</td><td class=\"n\"><span class=\"up\">+0.82%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,028.96</td><td class=\"n\"><span class=\"up\">+1.14%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,106.46</td><td class=\"n\"><span class=\"up\">+0.65%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,457.00</td><td class=\"n\"><span class=\"up\">+0.21%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,174.50</td><td class=\"n\"><span class=\"up\">+0.11%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,649.00</td><td class=\"n\"><span class=\"up\">+0.33%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0691</td><td class=\"n\"><span class=\"down\">-0.12%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-23 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Fog, 8–15°C, rain 0%, wind 13 km/h E (gusts 25). Sun 07:53–17:19.</div><div class=\"mv\"><b>Tomorrow</b>: Mostly clear, 7–16°C, rain 0%, wind 13 km/h E (gusts 26). Sun 07:54–17:19.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
+  "movers": "<div class=\"mv\"><b>NVDA</b> <span class=\"up\">+4.36%</span> $140.81 — <!--CAUSE:NVDA--> <a href=\"https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html\">Yahoo Finance Video</a></div>"
  },
  "watchlist": {
-  "session_date": "2026-12-22",
+  "session_date": "2026-12-23",
   "threshold_pct": 4.0,
   "no_movers": false,
   "mover_headlines": {
-   "BTC": [
+   "NVDA": [
     {
-     "title": "Strategy’s bitcoin holdings gained $3.5 billion at peak after CEO voiced frustration",
-     "source": "PrimeXBT",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR1Z2dGNWRXJneE9YcVpwNmhSdjE4N3ZhLVlBMkJzQWZIMG5fVjZzUDUzMHFjcWlNQVpuUTFCUWRMa0dNUmIwYkxyZnIzbG5ERDgtUkt2eGhtWS1aOVVlQWdsal9PN0ZsSDRWTkZUdktMWVN4MjhvYmw0d2V4QWJxMzhZT1A2TVpycl9vWXYzMHgzclBZQjdtbTU0endoMmpRTHpvbFZBR3pMTGM?oc=5",
-     "published": "2026-12-23T12:02+00:00"
+     "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html",
+     "published": "2026-12-23T18:44+00:00"
     },
     {
-     "title": "Cryptocurrencies Price Prediction: Ethereum, Bitcoin & Crypto – European Wrap 23 December",
-     "source": "FXStreet",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb0NkaXQzX2lOcmhYR3ExNWRRMy1TcGNGMG00X2xDWW5LeFpFY1Q5ZHZTdUxtZ2JNd3ZMa296YWtiY3Y5TUZEZm4xSFZzRWdST2tzZUZudFl1RXRDazI0eDNSYTVfTTJhcFhGN21jSzlGdlhad0hRYVBuckl3YVo3X3cweDZCOHVHVEY4QWdwZDBrUXhmc2pTRlFEdm1RZzdzaE1tWnNJb1VsMTVERkRCOTFNSnlXclFINW9TTFpEVEw4VnNhU01ZempVVl9JYWRoTFBkNTYtR2lkS2s?oc=5",
-     "published": "2026-12-23T11:56+00:00"
+     "title": "Which cheap chip stocks are winning out",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
+     "published": "2026-12-23T18:15+00:00"
     },
     {
-     "title": "Bitcoin price surges after Anthropic offers post-quantum upgrade for crypto",
-     "source": "The Independent",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDdYWkJOdm9Uc1BHWi1vRlNBTHB2aWhmRld0RTNBVkhaMkJfakVTMVFUcVVDYWRBZ05OLWh2LWNJZzhadnpRbFI5MU9TZzJfZ0VEYzVQNUk1al9YZmxGaUV3ZnBSNGlxTFNZbTFXeEQ1M0xVNnVNYV8wUGJXNTM5ZXNPZ1p6X0VIUHpRRXNQeEpQMzZ6SzNJ?oc=5",
-     "published": "2026-12-23T11:48+00:00"
+     "title": "Why Jensen Huang's apology tour doesn't matter",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html",
+     "published": "2026-12-23T17:57+00:00"
     }
    ]
   }
@@ -67,13 +65,6 @@
    "ex_date": "2026-12-02",
    "pay_date": "2026-12-30",
    "amount": 5.0,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "NVDA",
-   "ex_date": "2026-12-02",
-   "pay_date": "2026-12-23",
-   "amount": 0.25,
    "amount_is_last": true
   },
   {
@@ -110,98 +101,200 @@
    "pay_date": "2027-01-13",
    "amount": 0.11,
    "amount_is_last": true
+  },
+  {
+   "ticker": "PGR",
+   "ex_date": "2027-01-07",
+   "pay_date": "2027-01-14",
+   "amount": 0.1,
+   "amount_is_last": true
   }
  ],
  "news": {
   "pt_news": {
    "items": [
     {
-     "title": "Académico de Viseu diz-se \"lesado gravemente\" pela arbitragem",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/1a-liga/academico-de-viseu-diz-se-lesado-gravemente-pela-arbitragem_d1787440",
-     "published": "2026-12-23T12:29+00:00",
-     "summary": "O Académico Viseu formalizou um pedido de audiência junto do Conselho de Arbitragem da Federação Portuguesa de Futebol devido à “sucessão de decisões de arbitragem que têm lesado gravemente” a equipa, anunciou o emblema…"
+     "title": "As notícias das 6h",
+     "source": "Observador",
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2591/",
+     "published": "2026-12-24T06:14+00:00",
+     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
     },
     {
-     "title": "12h Portugal com excedente orçamental de 2.1% até setembro",
+     "title": "2026 já se acabou: valeu a pena ou foi meio morno?",
+     "source": "Observador",
+     "link": "https://observador.pt/programas/pop-up/2026-ja-se-acabou-valeu-a-pena-ou-foi-meio-morno/",
+     "published": "2026-12-24T06:04+00:00",
+     "summary": "Chegámos ao último Pop Up do ano. E para manter a tradição, fazemos contas ao ano que agora termina: o que nos encantou, o que nos desiludiu e de quem (ou do quê) vamos ter saudades?"
+    },
+    {
+     "title": "Jesus é \"filho de Deus\" ou \"filho do Homem\"?",
+     "source": "Observador",
+     "link": "https://observador.pt/programas/as-historias-da-biblia/jesus-e-filho-de-deus-ou-filho-do-homem/",
+     "published": "2026-12-24T06:03+00:00",
+     "summary": "Duas expressões aparentemente contraditórias são usadas para descrever Jesus. O que quer dizer cada uma? Um episódio especial de \"As Histórias da Bíblia\" com respostas às perguntas dos ouvintes."
+    },
+    {
+     "title": "5h Recolha do lixo em Lisboa com serviços mínimos. Sindicatos contestam",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/12h-portugal-com-excedente-orcamental-de-2-1-ate-setembro_a1_1787441",
-     "published": "2026-12-23T12:24+00:00",
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/5h-recolha-do-lixo-em-lisboa-com-servicos-minimos-sindicatos-contestam_a1_1787591",
+     "published": "2026-12-24T05:35+00:00",
      "summary": ""
     },
     {
-     "title": "Austríaco multado em 150 euros por causa do despertador",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/23/austriaco-multado-em-150-euros-por-despertador-que-acordava-os-vizinhos/",
-     "published": "2026-12-23T12:23+00:00",
-     "summary": "O despertador de Christoph Bacher ecoava pelos corredores de um prédio às cinco da manhã. Vizinhos chamaram a polícia, mas depois uniram-se em sua defesa, criticando a multa por \"falta de bom senso\"."
+     "title": "Seguro promulga Orçamento. E Harry Potter regressa a Hogwarts",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/24/politica/podcast/seguro-promulga-orcamento-harry-potter-regressa-hogwarts-2199378",
+     "published": "2026-12-24T05:30+00:00",
+     "summary": "António José Seguro promulgou o Orçamento do Estado para 2027, mas pediu fiscalização de três normas ao Constitucional. E Harry Potter regressa ao ecrã numa nova série da HBO."
     },
     {
-     "title": "Algarve accounts for nearly 5% of Portugal’s economy",
-     "source": "Portugal Resident",
-     "link": "https://www.portugalresident.com/algarve-accounts-nearly-five-percent-portugal-economy/",
-     "published": "2026-12-23T12:18+00:00",
-     "summary": "The Algarve’s contribution to the Portuguese economy grew slightly in 2025, with the region accounting for 4.93% of the country’s gross domestic product (GDP), up from 4.90% the previous year. The post Algarve accounts…"
-    },
-    {
-     "title": "Lisboa. Decretados serviços mínimos de higiene urbana",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/23/decretados-servicos-minimos-para-greves-da-higiene-urbana-em-lisboa/",
-     "published": "2026-12-23T12:18+00:00",
-     "summary": "Paralisação nos dias 28 e 30 é cumprida pelos motoristas das viaturas pesadas de remoção e nos dias 29 e 31 pelos cantoneiros e fiscais, tendo sido decretados serviços mínimos pelo colégio arbitral."
-    },
-    {
-     "title": "As notícias das 12h",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2534/",
-     "published": "2026-12-23T12:17+00:00",
-     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
+     "title": "Cartas ao director",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/24/opiniao/opiniao/cartas-director-2199335",
+     "published": "2026-12-24T05:20+00:00",
+     "summary": ""
     }
    ],
    "failed_feeds": []
   },
   "housing": {
-   "skipped": true
+   "items": [
+    {
+     "title": "Mértola: 140 idosos e crianças dão cor ao Natal com exposição de rendas",
+     "source": "ODigital.pt",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FRDZiSHR3ZW1ya05FOVJIZ251R21rcmRFeEN2NTNJaG9Ec0JXZXNPQ2xJaFg4Y2dJWDFRTExfWnJfZUppXzNyREw5TlA0UzF3WU0zNklLM3FBSTZPQTVhbGxTOHlCZi15a0ZtNHdR?oc=5",
+     "published": "2026-12-24T06:00+00:00",
+     "summary": "Mértola: 140 idosos e crianças dão cor ao Natal com exposição de rendas ODigital.pt"
+    },
+    {
+     "title": "Seis meses após o duplo sismo desalojados continuam à espera de habitação na Venezuela",
+     "source": "SAPO",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSDVWY3Nrb251MjczZkxtWGxDY1BIXzNidFdUQUI1dVV4UEZydXl0VnQ5ZjNyTmxlaDBGdWlNUktQSlJXblBIOThXUGNSblQyU2g3QmxZRTd0U09DSWNCTHJNb21zN2RLTUNpTXdzNUVPeUs3T2lKXzlfNExJemloM3RXZUFQanhfQndBZU1obVJYVGpDMnZodE9OamxTVExNa0dpd1NSTFlqaEZSMlM3bzZUQ2UwbWZpMjBnMW5HYVZPX3BwbkFPSW9LWDZhTlU?oc=5",
+     "published": "2026-12-24T03:05+00:00",
+     "summary": "Seis meses após o duplo sismo desalojados continuam à espera de habitação na Venezuela SAPO"
+    },
+    {
+     "title": "Habitação: Moura é o concelho do distrito de Beja mais barato para comprar casa.",
+     "source": "Lidador Noticias",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1lzZmNEdjBQc2hDeFJBcDJlTFVZcGtVUnBueGdJV3I4OUZTRmlIUzBkMW5nVVFxUkQ5aFFYZWNfdUZIZndORVY1OWVKbVpiQ00xYVdQWFNmc3hfaElDbmcxM3hqYjdSbUxCYWxHU29ha0RhUl8zNUV6b3pwT2pzYkxXMWdDcUdfSG9ScV8tbzdiX0wxdGdMSGNoV2xJcFZ1cm90a3Fla2NZdw?oc=5",
+     "published": "2026-12-24T01:28+00:00",
+     "summary": "Habitação: Moura é o concelho do distrito de Beja mais barato para comprar casa. Lidador Noticias"
+    },
+    {
+     "title": "DOJ Secures $1.2 Million Settlement Against Illinois Landlord Accused of Sexually Harassing Female Tenants for Over Two Decades",
+     "source": "Big News Network.com",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWnhUQ1lpaGprTVh0UDBIa3EwTTJhUFlCejVDWE5tbUVZWHAtWDNIWmxZeTNrbGhqc0JsX2Rfc1I4T2R5c0tCZnZUNGI5Q3FoSzZYNEp6c1YwMUwtV19iT3B3YVhUeGpxek1WT2JSc1BPMkxtMERPSlNzVGFkNWVVQVJIVVN1ZXNxa3Z6eW1NQnM1SUtTUWZjdFpvQzU1Rm1ZLTdyRHdzS2tFdmVCR3NjcGJ2UkdScFhQdWVPQi1NWTVKek13VmlyRFhkcVNBMjloSm9kNWY0aFRYVUY1T0JuNnNaQTU4WVF0VnN2ZDlsSXNKUThuOWJUWjBRQURHano5?oc=5",
+     "published": "2026-12-23T17:42+00:00",
+     "summary": "DOJ Secures $1.2 Million Settlement Against Illinois Landlord Accused of Sexually Harassing Female Tenants for Over Two Decades Big News Network.com"
+    },
+    {
+     "title": "From Property to Productive Capital: What Governments Increasingly Want from Investors",
+     "source": "CEOWORLD magazine",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbEpDeVlBbHFtSDBNWkVhaEd5TElwSE5YdUg4Sk1WYXV1OUpvZG9vd3NGeVNQQkJsSlpCTEpEV3M4UElKcWFOSjlNeGo5dlZVME9TdVJqaU5XcUZwZWlqYnBqQ3FyODVNZHpmaS1QV0JZc3AtbVIydUJuTjE4aXFkSy1SNXhweVp4UjFGT3Z4SGVvVlFRbUVUZkEwbVc?oc=5",
+     "published": "2026-12-23T16:55+00:00",
+     "summary": "From Property to Productive Capital: What Governments Increasingly Want from Investors CEOWORLD magazine"
+    },
+    {
+     "title": "EESC calls for withdrawal of EU housing proposal",
+     "source": "European Interest",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdHZ2NEVpekZmZkEwaGhOVG5Deks3M0c2d0VKeWh6YXdRSmRMVkF4Nkt3dEpwdzdXX3lFRGRlemI1b1R2YnE5SERqQkVlZS1BNW9mLURpaGlzWTd5WjVhQ0R1Y2tGbXA5bFFPb19QQkgxQV9IcjRWOGdHMEt0RDlZWi0xQ2JqSUJG?oc=5",
+     "published": "2026-12-22T22:43+00:00",
+     "summary": "EESC calls for withdrawal of EU housing proposal European Interest"
+    }
+   ],
+   "failed_feeds": []
   },
   "immigration_tax": {
-   "skipped": true
+   "items": [
+    {
+     "title": "Consultório Jurídico - Diario Episódio 195 - de 24 dez 2026",
+     "source": "RTP",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xUTFuMW1MM3BoNzNMOE9waEZlWHhpYkdObGg1TXFxSzFGdGkxUFZ6anJuZHBjdlJIN01qTFhfZ3FkZk9hRmpQeDdGZ3JCS3F1Y3BHdHhycUhuZU9ZblJMcGlZZ094OU44OEdoU1YtQlQ4bHc?oc=5",
+     "published": "2026-12-24T00:22+00:00",
+     "summary": "Consultório Jurídico - Diario Episódio 195 - de 24 dez 2026 RTP"
+    },
+    {
+     "title": "Guia Rápido De IRS 2027: Duas Mudanças Que Todos Os Trabalhadores Em Portugal Devem Conhecer — DD — Post (feed, Fundo Branco)",
+     "source": "Diário do Distrito",
+     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOdThVeS1LYW1QLXdtYkdES0xYdmlEcEo0VDQtazdtME5NVENGTnc0ellSdmZxT1VIb2hZZ0haTFl5NE1NZ1E5NEVsVW8zUDRXYzZKbEE2V3JhdUpHa3RuMHVueElpNXRNdjFaNHBlWWNDYWtVdDhNQ0ktb0Mzbng5Wm1GVDA4NExCM0JqR0QxVV9NR2FsbWpobUtscm55dkp4NnpUd0J5OUsyLXhLdHg2RXlGWXAzTW83VGw2alhJSnhESDhwOWNKd2tQMk52enNhX0xvMlAwVW42RjJXc2FKMnhFcU9JM1BRWDFEbTRSS2lOdU44a1o2Q1B5SnpHQmtrLW5pM2MwbXJKTy1Mb0t2ajBKbzlRcEFCbU15OFhaMHRsSFdZTXJyRGp3cFZveFVO?oc=5",
+     "published": "2026-12-24T00:14+00:00",
+     "summary": "Guia Rápido De IRS 2027: Duas Mudanças Que Todos Os Trabalhadores Em Portugal Devem Conhecer — DD — Post (feed, Fundo Branco) Diário do Distrito"
+    },
+    {
+     "title": "Redução da imigração faz 17 estados americanos perderem população e acende alerta sobre impactos econômicos",
+     "source": "Brazilian Times",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOHpjZWdfSE1sMXpRLVBhOTN3a3dEeXg1aDhpZGlZc05VUDRvbzlwek1wX1Zwb0JnVVBxMjhncmRKcmpRb3BHM1FHT3BpV2t4d283bTZPOGRtZVFfZVBrTEdMWTZKbV8zQkRTQ2M1OG5uT2pXUEYxUW5VMmNHUGRwVXNiaVBLWUI4ekZzZmtIVmlqYVlCSnRZOGZpV1JreGZKNzlQMGhHWXBPM19MMU42ZVFRcXhiaWJoQndCc2g3RHdyeU5MUWh0djhSS3NBbER6VmlMM3Bma3hxZEZt?oc=5",
+     "published": "2026-12-23T22:42+00:00",
+     "summary": "Redução da imigração faz 17 estados americanos perderem população e acende alerta sobre impactos econômicos Brazilian Times"
+    },
+    {
+     "title": "From Property to Productive Capital: What Governments Increasingly Want from Investors",
+     "source": "CEOWORLD magazine",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbEpDeVlBbHFtSDBNWkVhaEd5TElwSE5YdUg4Sk1WYXV1OUpvZG9vd3NGeVNQQkJsSlpCTEpEV3M4UElKcWFOSjlNeGo5dlZVME9TdVJqaU5XcUZwZWlqYnBqQ3FyODVNZHpmaS1QV0JZc3AtbVIydUJuTjE4aXFkSy1SNXhweVp4UjFGT3Z4SGVvVlFRbUVUZkEwbVc?oc=5",
+     "published": "2026-12-23T16:55+00:00",
+     "summary": "From Property to Productive Capital: What Governments Increasingly Want from Investors CEOWORLD magazine"
+    },
+    {
+     "title": "Minimum Salary Changes Announced",
+     "source": "Fragomen",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5",
+     "published": "2026-12-23T11:04+00:00",
+     "summary": "Minimum Salary Changes Announced Fragomen"
+    },
+    {
+     "title": "Canada-Spain tax treaty for expats in Spain",
+     "source": "Expatica",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtU2RuUmNVakV4Y3R6U1lULXo5c043MkxTMlVFSk5IbWt2bDhxT2t0clhTb1BFeWUzQTJtUkJZRDJ2c1A5OU9FRktMa05rclVzM09UZk1kQkhOWWZhMUhzYkpuU3BiNnhlbklJSW1YenpzNG52YXJpSDNxVnlIRjQ?oc=5",
+     "published": "2026-12-23T10:41+00:00",
+     "summary": "Canada-Spain tax treaty for expats in Spain Expatica"
+    }
+   ],
+   "failed_feeds": []
   },
   "ai": {
    "items": [
     {
-     "title": "Meta is glasslighting me on smart glasses privacy",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-     "published": "2026-12-23T07:30-05:00",
-     "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from…"
-    },
-    {
-     "title": "No human in the loop",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-     "published": "2026-12-23T07:00-05:00",
-     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so…"
-    },
-    {
-     "title": "This $99 phone has a vibe-codable OS",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-     "published": "2026-12-23T05:39-05:00",
-     "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to…"
-    },
-    {
-     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+     "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
      "source": "Ars Technica AI",
-     "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-     "published": "2026-12-22T17:20+00:00",
-     "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\""
+     "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+     "published": "2026-12-23T18:30+00:00",
+     "summary": "Without good prompts, AI writes too many words too quickly."
     },
     {
-     "title": "AI in science: 5 existential questions, answered",
+     "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+     "source": "Ars Technica AI",
+     "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+     "published": "2026-12-23T17:22+00:00",
+     "summary": "Feared China crackdown on rare earths could slow chip production globally."
+    },
+    {
+     "title": "See the data behind our investigation of deaths at the border",
      "source": "MIT Tech Review",
-     "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-     "published": "2026-12-22T10:00+00:00",
-     "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. B…"
+     "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+     "published": "2026-12-23T17:00+00:00",
+     "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that dat…"
+    },
+    {
+     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+     "source": "MIT Tech Review",
+     "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+     "published": "2026-12-23T17:00+00:00",
+     "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had…"
+    },
+    {
+     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "published": "2026-12-23T11:07-05:00",
+     "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resea…"
+    },
+    {
+     "title": "US AI regulations, from principles to (a lack of) actions",
+     "source": "Ars Technica AI",
+     "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+     "published": "2026-12-23T16:01+00:00",
+     "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation."
     }
    ],
    "failed_feeds": []
@@ -209,67 +302,52 @@
   "labs": {
    "items": [
     {
-     "title": "Anthropic Updates Claude’s Constitution, Explicitly Asking AI To Not Kill The Human Species",
-     "source": "IFLScience",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmgwZE9od29mRWtvaEplcXZ1aVdiaDVWS245azB4OE56VFRETkplYlpGWFVrZjRpbWdVRlNJUkQ1Q25zLWF0ZGlJUTdMQ3BXN3E3Mjh2aG9NNlhHOGphZXdoVXBWR25BN3JTM2lVcFkydjQtVFlWLXZYRmxndXpxM1gtV1lBWThWc3VLSGZJY05DZXpYXzIyN2VaMHR1ZkVBUVRnLTVoalE3ZWZ3M25tTWR1cUlfdHlFTW82eE0yRQ?oc=5",
-     "published": "2026-12-23T12:20+00:00",
-     "summary": "Anthropic Updates Claude’s Constitution, Explicitly Asking AI To Not Kill The Human Species IFLScience"
+     "title": "How Is India ChatGPT’s Biggest Market? Overtakes United States and Crosses OpenAI’s 1.2 Billion User Milestone",
+     "source": "Jagran Josh",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOUpfUDJmdnQ3MGJVTjVPQTAwZzZDMm5CUnVMUXpiZUlkVkYtajNHZ1lmVXlIdng2czk0a0JXZUNGNEdPaEIyR2RWZnZIeXpyazdpY3ZZOFdzeUJ6My1KY0JBS3VLd0J3UUhyeWJ2eXljcjZBeFJ0NmZXQjRFTV9Eejh6c0VPWHhGSjhUYTR0TjdZZm5wcm1hdHJ5WlVmckpCWkpyN3NTQzFETnVUQm5yUU1qNFpVQ1U0UUVRQnlKcVlKYUtGSWZsVWVXVF9udGQxb3E4dzRsRzJ1QThWcmZqMS11UDJITGpUZnZUal9Gc3VwUExWNXJJ0gH-AUFVX3lxTE9EWWRVZFlCcGQ4b1hZQkwzRkVwaFJEenpRQ0NYV1FwWDhUekYtMDNJVnJ3WXF5eFk1UHhMNUE2bXRkX3UtcjJxcmlDNHZsNXJUZGJJek5PYng3QnAxYkY3LXgwUHoza3BlX0VlQzBFZXFfQWM3VFdwNVVPd3BRclVsSTV1TWpmbE5lajktNFFSVHpuY0N3Z1lPaS01Q3BLWmNOUmMwdFppelJkd3pocXFoVG9Wakg3NlBtc3g0a05SanhaUUZ4T2xId1NqZzJmVTNNSUtiNEF6dTZjWC1tN0FlRUZQb2t5NWQtSi1DRmotWnZPbF93aS0wSy14Mkh3?oc=5",
+     "published": "2026-12-24T06:07+00:00",
+     "summary": "How Is India ChatGPT’s Biggest Market? Overtakes United States and Crosses OpenAI’s 1.2 Billion User Milestone Jagran Josh"
     },
     {
-     "title": "OpenAI’s GPT-6.3-Astra Raises Concerns Over Document Reconstruction, Phone Security",
-     "source": "Tech Times",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWGtxcFY1LURsLWRRQ25KcXNHLUlWYm1pSS1Qc1FiTEJsWnd4X09qeEJZenI4amlmcGZZRDY0X0dKeWVCMnpycDJQaFhsdFVleVRiYU9yZ3U2bzVtNnFtNEs1UzRrWlhScmgyYmN0dV9KckRFSGlwa0hZVlcxMUlHOE45MGprblNXenJSeWt1Y0wxSGo2TzFjUWVtMjZxMHQxdldWYWNoYmxLVjVSbWdZVUJDcW5NQ1RKdHVxT0ZrY0hIcGkwcW1lNUlYNHAyajM2?oc=5",
-     "published": "2026-12-23T12:15+00:00",
-     "summary": "OpenAI’s GPT-6.3-Astra Raises Concerns Over Document Reconstruction, Phone Security Tech Times"
+     "title": "OpenAI Adds Text-to-Audio Generation to ChatGPT and Codex, Without Editing or API Access",
+     "source": "Windows Forum",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYkI4RE0zd05YVm1lbi05Q0lNRThNT1BJU29PYk5XRFNQUl9CWkpvUzZKb0FITDRRYnFrbUJnZDIzZWJvdnh0dGZ5Q3ZJYkRRa3lyLWRoVU5ZaUFHNV9LOTlzRkNVbDNiWlBJN2pRQTFjOUlNbG8tbUJLekNCMG53Tnkya3V0QnQ5TWVhSnJBMF8yc0x4SFZLRjJYN0xMblBDUFB4M3ZLcDQwWHg2VTdJaEZjRUdrYVBUa3pfVmU3eE1uOVRFZG5fdms1UQ?oc=5",
+     "published": "2026-12-24T05:32+00:00",
+     "summary": "OpenAI Adds Text-to-Audio Generation to ChatGPT and Codex, Without Editing or API Access Windows Forum"
     },
     {
-     "title": "Anthropic Stock Can Gain Another 30%, According to Citi",
-     "source": "Barron's",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN082SWs1OXdlNkZhMEVrTnhFakx0TnRKR25ZQ19rRlVVV2VkaktKY2VrbXBFZEFFamo4SU5MLU5Eek1fM09XcUlpczdNTzJYbi0xTWxMWEtOdVNtTldxd0dRdHJDZFNoMnE2ZzFFODAtYjBNYTI1OUFxTTFTZU4yNE1scHVjUQ?oc=5",
-     "published": "2026-12-23T12:09+00:00",
-     "summary": "Anthropic Stock Can Gain Another 30%, According to Citi Barron's"
+     "title": "v0.40.26",
+     "source": "Ollama releases",
+     "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+     "published": "2026-12-24T05:32+00:00",
+     "summary": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preser…"
     },
     {
-     "title": "OpenAI releases GPT-6.3 Astra with improved financial reasoning, judgment",
-     "source": "Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2loRkZHcXZ2Y192R3VnNlZpU2VpVnJJMFZHODNpUjdTcnNiNmo5d1djLUpRSnZ3a084V1lmanZnVUtJak00c3VuUk1fWW5HOTlnam9KOHlqSEdxNnY4SXNPNWxTUnMxQ0pyMEtJLVYxT0hIMUVLUGtoZTlDZjZvNWpteHFVY3ZyWVpWaHk0SFM1cVNyQmVXQ3MzbTAyZmozejJHTmxVeXE2Ul96SEJmLXE2S2VTdw?oc=5",
-     "published": "2026-12-23T12:05+00:00",
-     "summary": "OpenAI releases GPT-6.3 Astra with improved financial reasoning, judgment Seeking Alpha"
+     "title": "GPT-6.3 Astra tops the Ethereum Foundation’s new AI coding benchmark",
+     "source": "Cryptopolitan",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yeGtJQnByaHh1WERib2RNNU5hMkd1YW81X3RNZUZKaDJTQ1VRUFVkN01PZmJQd3RpTm92N1hlSGlpcUVnSTVMVWd2V2F2aVJfWkpPVTRWM3VkNjUtWXc4czJtQzBzbGtqVTJ6a2lCSVhVMG9ocy0xNDVzZw?oc=5",
+     "published": "2026-12-24T05:30+00:00",
+     "summary": "GPT-6.3 Astra tops the Ethereum Foundation’s new AI coding benchmark Cryptopolitan"
     },
     {
-     "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-     "source": "CNBC",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjJiT2V0U1NYYjIxdmgzejZnRndVLW9Ha3BRQnI2TW44cTdJM1N3WnhsbjI0YnVFWUJyeFY1eEpiRHNjclgxY2dkR0pjOFdBTkNmWmZUNmpaUF9yQmZld2JDSnlPTFN5NDYwejBvSmVXUzhqcUJvWHFsamYwdktydkhLYUNNOXfSAYwBQVVfeXFMTm9zRzZhWTBTUUNEZm43WHhzLWd5Z2o1Uy1CVmtrTHRnT1Z3ajRFVUxCNnhJWjkwVEMwYVJoRm1qd3VLUFlvOGs4VVdIV1ppZFNJYUJkQ0xFY0d0RHFSZHdYOXNaNHpjbFhBZVlTLUFCRVpEMVNYYXQtcW1OOHp4NmZnRUlHM1hIN01mYTY?oc=5",
-     "published": "2026-12-23T12:00+00:00",
-     "summary": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users CNBC"
+     "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
+     "source": "The Washington Post",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
+     "published": "2026-12-24T05:28+00:00",
+     "summary": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence The Washington Post"
     },
     {
-     "title": "OpenAI Launches Watch Version of ChatGPT as Personal Agents Rewrite the Wearable Entry Point",
-     "source": "BigGo Finance",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EUW83b0U2dEp5YmE4QVBqandtOHVaYlNVakd3ZFlJblNjaFFUT0JuWGVqU1I2WnFzQzZQWDlER2wxaW9SMTVjWmJWRk5heUJTN01Vd1JPNVAzZWxvWEdvMnU0RzlsZ09RLW9NdjFCcDBKLXJBVkE?oc=5",
-     "published": "2026-12-23T11:35+00:00",
-     "summary": "OpenAI Launches Watch Version of ChatGPT as Personal Agents Rewrite the Wearable Entry Point BigGo Finance"
+     "title": "Anthropic can’t keep up with its AI agents’ lies, study says",
+     "source": "Morning Brew",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2dBcGhaT0JYVmFoakRxTlVtd1hXSVZIb0VGakhPREFfeFdaQ3F0RVVrbVJwTnhlSnhsU1RITzJ1cjc2RGw1T3lVaUxDTThTOWN6MGtfMU1CeGJrMHBIekpCbmhHTUJJbU42Tlk2ZGpZa3ZfcWN6UUF3R1dROG1SSXphdFhZZjIycGFTbnRHcElBTG43MXE4SA?oc=5",
+     "published": "2026-12-24T05:01+00:00",
+     "summary": "Anthropic can’t keep up with its AI agents’ lies, study says Morning Brew"
     }
    ],
    "failed_feeds": []
   },
   "software": {
-   "items": [
-    {
-     "title": "3.14.5",
-     "source": "Dart",
-     "link": "https://github.com/dart-lang/sdk/releases/tag/3.14.5",
-     "published": "2026-12-22T08:37+00:00",
-     "summary": "3.14.5"
-    },
-    {
-     "title": "v2.98.0",
-     "source": "Git",
-     "link": "https://github.com/git/git/releases/tag/v2.98.0",
-     "published": "2026-12-21T14:03+00:00",
-     "summary": ""
-    }
-   ],
+   "items": [],
    "failed_feeds": []
   }
  }
