@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-25T06:23:08+00:00",
-  "generated_at_lisbon": "2026-12-25T06:23:08+00:00",
+  "generated_at_utc": "2026-12-25T07:39:59+00:00",
+  "generated_at_lisbon": "2026-12-25T07:39:59+00:00",
   "brief_date": "2026-12-25",
   "markets": {
     "indices": {
@@ -794,21 +794,21 @@
     "all": [
       {
         "ticker": "BTC",
-        "price_usd": 49671,
-        "change_24h_pct": 3.75,
-        "as_of_utc": "2026-12-25T06:23:16+00:00"
+        "price_usd": 49589,
+        "change_24h_pct": 3.76,
+        "as_of_utc": "2026-12-25T07:39:22+00:00"
       },
       {
         "ticker": "ETH",
-        "price_usd": 1571.07,
-        "change_24h_pct": 1.48,
-        "as_of_utc": "2026-12-25T06:23:16+00:00"
+        "price_usd": 1569.82,
+        "change_24h_pct": 1.26,
+        "as_of_utc": "2026-12-25T07:39:22+00:00"
       },
       {
         "ticker": "SOL",
-        "price_usd": 61.64,
-        "change_24h_pct": 3.3,
-        "as_of_utc": "2026-12-25T06:23:07+00:00"
+        "price_usd": 61.53,
+        "change_24h_pct": 3.14,
+        "as_of_utc": "2026-12-25T07:39:15+00:00"
       }
     ],
     "source": "CoinGecko"

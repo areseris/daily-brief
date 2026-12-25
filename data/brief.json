@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-25",
  "weekday": "Friday",
- "generated_at_lisbon": "2026-12-25T06:23:08+00:00",
+ "generated_at_lisbon": "2026-12-25T07:39:59+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -176,6 +176,34 @@
   "pt_news": {
    "items": [
     {
+     "title": "7h O Papa lamenta as tensões que assolam o mundo",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/7h-o-papa-lamenta-as-tensoes-que-assolam-o-mundo_a1_1787703",
+     "published": "2026-12-25T07:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Farewell 2026",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/25/culturaipsilon/cronica/farewell-2026-2199198",
+     "published": "2026-12-25T07:11+00:00",
+     "summary": "“O ano de todos os perigos” nunca deixou de servir de título mais ou menos preguiçoso para balanços de final de ano. Haverá um momento em que a expressão se irá mostrar inequivocamente apropriada? Crónica de Ana Cristin…"
+    },
+    {
+     "title": "Radie Peat: “Queremos algo humano, orgânico e real, que soe a uma pessoa verdadeira”",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/25/culturaipsilon/entrevista/radie-peat-queremos-algo-humano-organico-real-soe-pessoa-verdadeira-2199090",
+     "published": "2026-12-25T07:00+00:00",
+     "summary": "No Human Tongue Can Tell , nove canções do cancioneiro folk, mulheres no centro, que nos conduzem ao coração das emoções humanas mais intensas. É o 2.º melhor álbum de 2026 para o Ípsilon."
+    },
+    {
+     "title": "Fim do ano, época de balanços",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/25/culturaipsilon/opiniao/fim-ano-epoca-balancos-2199267",
+     "published": "2026-12-25T06:44+00:00",
+     "summary": "Este investimento nas listas e balanços do fim do ano é a mais eloquente confirmação de que vivemos sob o regime do presentismo, do triunfo da categoria do presente. Opinião de António Guerreiro"
+    },
+    {
      "title": "6h Depois dos livros e do cinema, Harry Potter chega hoje à televisão",
      "source": "RTP Notícias",
      "link": "https://www.rtp.pt/noticias/noticiario-antena1/6h-depois-dos-livros-e-do-cinema-harry-potter-chega-hoje-a-televisao_a1_1787698",
@@ -187,34 +215,6 @@
      "source": "RTP Notícias",
      "link": "https://www.rtp.pt/noticias/noticiario-antena1/5h-papa-leao-xiv-lamenta-estado-da-geopolitica-mundial_a1_1787697",
      "published": "2026-12-25T06:18+00:00",
-     "summary": ""
-    },
-    {
-     "title": "6h. Trump vai tomar decisão sobre Cuba nas pr",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2592/",
-     "published": "2026-12-25T06:11+00:00",
-     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
-    },
-    {
-     "title": "2026: ano feio e deprimente serviu de travão ao Chega?",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/fora-do-baralho/2026-ano-feio-e-deprimente-serviu-de-travao-ao-chega/",
-     "published": "2026-12-25T06:03+00:00",
-     "summary": "Com o Natal à porta, os ases fazem um balanço de 2026, ano em que António José Seguro foi eleito Presidente da República e em que o Chega não descolou das sondagens."
-    },
-    {
-     "title": "Vasco Fernandes e o Retábulo da Sé de Lamego",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/a-historia-das-historias/vasco-fernandes-e-o-retabulo-da-se-de-lamego/",
-     "published": "2026-12-25T06:02+00:00",
-     "summary": "Restam 5 dos 20 painéis contratados a Grão Vasco para o altar-mor da Sé de Lamego. Vale a pena vê-los no Museu de Lamego, com destaque para “A criação dos Animais”, onde não falta um unicórnio."
-    },
-    {
-     "title": "4h Operação Natal. Ministro da Administração Interna apela ao civismo ao volante",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/4h-operacao-natal-ministro-da-administracao-interna-apela-ao-civismo-ao-volante_a1_1787692",
-     "published": "2026-12-25T04:15+00:00",
      "summary": ""
     }
    ],
@@ -255,19 +255,26 @@
      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
      "published": "2026-12-24T10:00+00:00",
      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Cla…"
-    },
-    {
-     "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-     "source": "Ars Technica AI",
-     "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-     "published": "2026-12-23T18:30+00:00",
-     "summary": "Without good prompts, AI writes too many words too quickly."
     }
    ],
    "failed_feeds": []
   },
   "labs": {
    "items": [
+    {
+     "title": "Hugging Face CEO on how he found out ChatGPT maker OpenAI's AI agents were behind a cyberattack on his co",
+     "source": "The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOUnBWTXM5UnQyZGM3bnFFeFRENkF4Ym1LNHgzbGcxQ0kySkxCWEI4Y0dWNGF5eGMzNEFHTHZGLWhfYVNyWkNwQzdEdnhSeFZ2aGNXTVg1eC1venJlZ2dCOTJUYVd6eXRnUGx5NDFUNllpRmtuNHpIMUZzUmJwUEdFS01QbGJmUWdoTG96S3Nnd2JDZ3REYVhfWlJrZHNudDhRbkdPSmVRUm03cmxIeV9na0R6WllPUW9ONWtLOWJxSUVzajVjbmZpd1AzbkhhSVJyaTZaY0RtV2hhTVRXR3JHRURTZEJvM2pHMGN3Y2lJREtRMnVsREJUSEUzbk8xeU1iMEx6RktFYm56Z1JjTjRaU0lmR1p4akxRdDNMVlhWbjY4YnU4NU9RWnRydHdwYm10OThCNnNBYzNRV3JvdmF2cTBKajdOSzAwRVRrRdIB0gJBVV95cUxNTExoOC1IaEVIYjJLdUZ2ZlBQRkNYVmJmZWpkRkcta2h0LTVNV19nRGRCdnBhZWtQT0tfZklpUElhU3RmcWR2YWZPUlJEM1dRVHRKOGxqcWhDR1pGQndlZlZYS1hwVllwaWdoajBrSDhuX2dHVFFrXzE1dkN0anYzVHlzTDlpZFlGVXlteUZ1SUdOakc5Y2lEMFdMN0ZwYUdSN3haUkMycXhYVUIzVXM3MHM1YUZzS1NUYVhHZlFDQndLMDNnTDltd3ZBSzItNEZqWVcxQ0pMV3JBckdUdmh6X1M0WFgzbzNwaTh2S3ZUNkdQS3NiSGtSVVFiajdSMXZNXzJkdVVsVm54Y0FXeWFtal9sdHJKSHFkMEh3UHBkR0RSSzZNNVE2VVhMWkZ0bXR3MVZ2SXkxeUVkRmFSd3VWS0lSTWlJRUtndENwYktQNHBGQQ?oc=5",
+     "published": "2026-12-25T07:07+00:00",
+     "summary": "Hugging Face CEO on how he found out ChatGPT maker OpenAI's AI agents were behind a cyberattack on his co The Times of India"
+    },
+    {
+     "title": "Why Is Anthropic Stock Up Today? AI Buyers Drive a Record",
+     "source": "FinanceFeeds",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oUk5TRGNCUm5fbUhuOHQwZ0N5RlNYem1zOFpRQ1VYakRfTDEzV0o1Yi1GWXJQLXBVSTZMaXg4MnB2ZjZtTW1oOWFxeWJiZTBBQVNSR19VZXR2aHl6Wnp0eFlZNVRnbVlLN29COThObUhXUnV0?oc=5",
+     "published": "2026-12-25T06:53+00:00",
+     "summary": "Why Is Anthropic Stock Up Today? AI Buyers Drive a Record FinanceFeeds"
+    },
     {
      "title": "OpenAI drops Intel Mac support for ChatGPT, Codex from Jan 15: What changes",
      "source": "Business Standard",
@@ -295,20 +302,6 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpOE1HeE56UjNUdzVZVlQtODhDTmI4UnloTWZJcEp4MUE2Smt1Mml2ekZJSXI0SUlhWFRUd0RSRllzQ0JJNlczbGRoNHpIM0RRMkFGV3pLa0ZlWWdYSjE5aXlhZEswN2V5MHNRYmNPR1VqVkhyX2c?oc=5",
      "published": "2026-12-25T05:25+00:00",
      "summary": "OpenAI: AI Agents to Take Center Stage in India by 2027 — Nine Trends in Learning, Work, and Creation BigGo Finance"
-    },
-    {
-     "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-     "source": "Al Jazeera",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
-     "published": "2026-12-25T05:03+00:00",
-     "summary": "OpenAI reveals details about ‘wedding’ organised by its AI agents Al Jazeera"
-    },
-    {
-     "title": "AI | Anthropic’s Claude Flags Gaps in Bitcoin’s Proposed Quantum Security Upgrade",
-     "source": "BitKE",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN29VY2xnNWt1Ym9RRnNnTi1QOC1sYko0UHNvYTlZV201b3l4N1BkVVlPTGEwOVd1Z0Y5YTkyYVFMU1N4ckFQbGZndmVZYXFiS0Z2dmhhMlNxNTZibHVuRjBpVHJuN1BCZ0dVOTZKcXBMZTY5aUEwWEVpaXlPUHNwQ2pVVVUxdlhHSXlv?oc=5",
-     "published": "2026-12-25T05:00+00:00",
-     "summary": "AI | Anthropic’s Claude Flags Gaps in Bitcoin’s Proposed Quantum Security Upgrade BitKE"
     }
    ],
    "failed_feeds": []
