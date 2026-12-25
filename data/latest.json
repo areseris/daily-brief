@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-25T07:39:59+00:00",
-  "generated_at_lisbon": "2026-12-25T07:39:59+00:00",
+  "generated_at_utc": "2026-12-25T11:01:50+00:00",
+  "generated_at_lisbon": "2026-12-25T11:01:50+00:00",
   "brief_date": "2026-12-25",
   "markets": {
     "indices": {
@@ -54,9 +54,9 @@
     },
     "fx": {
       "EUR/USD": {
-        "last": 1.0711,
+        "last": 1.0716,
         "prev_close": 1.0675,
-        "change_pct": 0.34,
+        "change_pct": 0.39,
         "prev_close_date": "2026-12-24",
         "symbol": "EURUSD=X"
       }
@@ -790,25 +790,32 @@
   },
   "crypto": {
     "threshold_pct": 4.0,
-    "movers": [],
+    "movers": [
+      {
+        "ticker": "BTC",
+        "price_usd": 50405,
+        "change_24h_pct": 4.73,
+        "as_of_utc": "2026-12-25T11:01:10+00:00"
+      }
+    ],
     "all": [
       {
         "ticker": "BTC",
-        "price_usd": 49589,
-        "change_24h_pct": 3.76,
-        "as_of_utc": "2026-12-25T07:39:22+00:00"
+        "price_usd": 50405,
+        "change_24h_pct": 4.73,
+        "as_of_utc": "2026-12-25T11:01:10+00:00"
       },
       {
         "ticker": "ETH",
-        "price_usd": 1569.82,
-        "change_24h_pct": 1.26,
-        "as_of_utc": "2026-12-25T07:39:22+00:00"
+        "price_usd": 1611.23,
+        "change_24h_pct": 3.02,
+        "as_of_utc": "2026-12-25T11:00:54+00:00"
       },
       {
         "ticker": "SOL",
-        "price_usd": 61.53,
-        "change_24h_pct": 3.14,
-        "as_of_utc": "2026-12-25T07:39:15+00:00"
+        "price_usd": 62.34,
+        "change_24h_pct": 3.4,
+        "as_of_utc": "2026-12-25T11:00:54+00:00"
       }
     ],
     "source": "CoinGecko"
@@ -819,12 +826,12 @@
     "today": {
       "date": "2026-12-25",
       "summary": "Clear",
-      "temp_max_c": 16.2,
+      "temp_max_c": 16.1,
       "temp_min_c": 7.7,
       "rain_chance_pct": 0,
       "rain_mm": 0.0,
-      "wind_max_kmh": 18.6,
-      "gusts_max_kmh": 33.5,
+      "wind_max_kmh": 19.8,
+      "gusts_max_kmh": 34.9,
       "wind_from_deg": 108,
       "sunrise": "07:54",
       "sunset": "17:19"
@@ -832,13 +839,13 @@
     "tomorrow": {
       "date": "2026-12-26",
       "summary": "Overcast",
-      "temp_max_c": 17.2,
-      "temp_min_c": 5.8,
+      "temp_max_c": 16.6,
+      "temp_min_c": 5.4,
       "rain_chance_pct": 0,
       "rain_mm": 0.0,
-      "wind_max_kmh": 12.9,
-      "gusts_max_kmh": 23.4,
-      "wind_from_deg": 46,
+      "wind_max_kmh": 15.1,
+      "gusts_max_kmh": 25.9,
+      "wind_from_deg": 37,
       "sunrise": "07:54",
       "sunset": "17:20"
     }
