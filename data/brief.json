@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-25",
  "weekday": "Friday",
- "generated_at_lisbon": "2026-12-25T11:01:50+00:00",
+ "generated_at_lisbon": "2026-12-25T12:25:53+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -14,8 +14,8 @@
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
   "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,430.93</td><td class=\"n\"><span class=\"up\">+0.71%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,187.15</td><td class=\"n\"><span class=\"up\">+0.63%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,539.15</td><td class=\"n\"><span class=\"up\">+0.86%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,494.25</td><td class=\"n\"><span class=\"up\">+0.71%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,272.50</td><td class=\"n\"><span class=\"up\">+0.46%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,880.00</td><td class=\"n\"><span class=\"up\">+0.78%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0716</td><td class=\"n\"><span class=\"up\">+0.39%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-24 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Clear, 8–16°C, rain 0%, wind 20 km/h E (gusts 35). Sun 07:54–17:19.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 5–17°C, rain 0%, wind 15 km/h NE (gusts 26). Sun 07:54–17:20.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": "<div class=\"mv\"><b>GEMI</b> <span class=\"up\">+9.84%</span> $1.34 — <!--CAUSE:GEMI--> <a href=\"https://www.thestreet.com/crypto/retail/beloved-toy-retailers-comeback-draws-cheers-from-billionaire-twins\">TheStreet</a></div><div class=\"mv\"><b>ARQQ</b> <span class=\"up\">+9.18%</span> $19.27 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1McHRPUlB6WmJkTUZkLXFCZDFYLWRSamVZWV9EWnNJNmE2RXM4dzJ1T2FkYUtOcFR5NUh4RFBnMG1FcHRLb1ZPS2tzVklWZTJjQWgtNGtCdjJBVjRuWFlfdFh6WURrdw?oc=5\">Yahoo Finance UK</a></div><div class=\"mv\"><b>IBIT</b> <span class=\"up\">+5.36%</span> $28.10 — <!--CAUSE:IBIT--> <a href=\"https://247wallst.com/investing/2026/12/24/buying-strategy-while-bitcoin-bleeds-is-either-genius-or-madness-either-way-im-in/\">24/7 Wall St.</a></div><div class=\"mv\"><b>BTC</b> <span class=\"up\">+4.73%</span> $50,405.00 — <!--CAUSE:BTC--> <a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlhmRkpvU0RSVHA0MEMtM2REZU1Ja05UdkVmelNQZVliYTMzRTBRZWhUelRRTkEzT0EyWWZCZnNicEtvUDhld0NxMFZhSFBteExpWENVVWh3Q0VUbV9qRnhWX3JMWXZvTWh1MGFyeUV1SGVOakt1bUJuQmlDSExWQXFINDN1RGdBUGZhbWZKT2VWOXVuaDhIbDdHMzMyY0d5UWZXamtSdUZlaGFYOTNXaXBCWk5WQzJETDlvLTlB?oc=5\">www.thestreet.com</a></div>"
+  "weather": "<div class=\"mv\"><b>Today</b>: Clear, 8–16°C, rain 0%, wind 19 km/h E (gusts 33). Sun 07:54–17:19.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 5–17°C, rain 0%, wind 15 km/h NE (gusts 26). Sun 07:54–17:20.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
+  "movers": "<div class=\"mv\"><b>GEMI</b> <span class=\"up\">+9.84%</span> $1.34 — <!--CAUSE:GEMI--> <a href=\"https://www.thestreet.com/crypto/retail/beloved-toy-retailers-comeback-draws-cheers-from-billionaire-twins\">TheStreet</a></div><div class=\"mv\"><b>ARQQ</b> <span class=\"up\">+9.18%</span> $19.27 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1McHRPUlB6WmJkTUZkLXFCZDFYLWRSamVZWV9EWnNJNmE2RXM4dzJ1T2FkYUtOcFR5NUh4RFBnMG1FcHRLb1ZPS2tzVklWZTJjQWgtNGtCdjJBVjRuWFlfdFh6WURrdw?oc=5\">Yahoo Finance UK</a></div><div class=\"mv\"><b>IBIT</b> <span class=\"up\">+5.36%</span> $28.10 — <!--CAUSE:IBIT--> <a href=\"https://247wallst.com/investing/2026/12/24/buying-strategy-while-bitcoin-bleeds-is-either-genius-or-madness-either-way-im-in/\">24/7 Wall St.</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-24",
@@ -68,26 +68,6 @@
      "source": "Associated Press",
      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018665.html",
      "published": "2026-12-24T15:30+00:00"
-    }
-   ],
-   "BTC": [
-    {
-     "title": "If you invested $1,000 in Bitcoin, gold last Christmas, here’s what it’s worth today",
-     "source": "www.thestreet.com",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlhmRkpvU0RSVHA0MEMtM2REZU1Ja05UdkVmelNQZVliYTMzRTBRZWhUelRRTkEzT0EyWWZCZnNicEtvUDhld0NxMFZhSFBteExpWENVVWh3Q0VUbV9qRnhWX3JMWXZvTWh1MGFyeUV1SGVOakt1bUJuQmlDSExWQXFINDN1RGdBUGZhbWZKT2VWOXVuaDhIbDdHMzMyY0d5UWZXamtSdUZlaGFYOTNXaXBCWk5WQzJETDlvLTlB?oc=5",
-     "published": "2026-12-25T10:37+00:00"
-    },
-    {
-     "title": "Bitcoin price Today at 5:25 am ET Prediction & Odds - Bitcoin",
-     "source": "OG Prediction Markets",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NYVZhMjlOMWEtbkFYWHlmWGFWMWpHdFBxNGZaeWFUN2dUWGtkdTRtZjhxS1Q1X1pIclNaMzJnQXVXTEt0UFRmRGFQbnpRd2VNNG1RYl9CZ3lneVcxeVVUXy14LUR2V3hkd19GWnhQa0lUX2Rl?oc=5",
-     "published": "2026-12-25T10:24+00:00"
-    },
-    {
-     "title": "BTC price range on Dec 25, 2026 at 6am EST Prediction Market",
-     "source": "Robinhood",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMThMMjFPWXA1M3hmVTd3U0UyTHVUczc3V2dRRDJfMHhlTjB3Szd1VjktZ01oOGo5Z2ZJSms1LWZCbGhrYkNMVDk1Z0tZODcwbVRfemNIUVgzbmlabnROVTNPLWZuY0huSnduSndULXg3M1N5Rk95aDJiV05LYlBfUHZnUnd2eDJKZk0tMHlBUjlWN2dTT2ota2tpZllrLWhzT2tEZEhZSUtIczNJVURJY3psZWlSQQ?oc=5",
-     "published": "2026-12-25T10:06+00:00"
     }
    ]
   }
@@ -190,46 +170,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "Nove mortos e 50 feridos graves nas estradas",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/25/nove-mortos-e-50-feridos-graves-nas-estradas-nos-primeiros-sete-dias-da-operacao/",
-     "published": "2026-12-25T10:50+00:00",
-     "summary": "Autoridades responsáveis registam quase três mil acidentes. Excesso de velocidade e condução sob o efeito do álcool, com mais de 400 detidos, entre as infrações mais detetadas."
-    },
-    {
-     "title": "Papa: \"Que Paz de Natal cresça e se espalhe pelo mundo\"",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/25/papa-leao-xiv-pede-que-paz-de-natal-cresca-e-se-espalhe-pelo-mundo/",
-     "published": "2026-12-25T10:41+00:00",
-     "summary": "Leão VI lembrou mensagem de Natal da Guerra Fria para dizer que este tempo não é \"menos complicado\" e desejou paz ao mundo, em dia de cessar-fogo na Ucrânia."
-    },
-    {
-     "title": "Da crise na habitação a uma médica em zonas carenciadas: quatro vidas que 2026 mudou",
-     "source": "Público",
-     "link": "https://www.publico.pt/2026/12/25/sociedade/reportagem/crise-habitacao-medica-zonas-carenciadas-quatro-vidas-2026-mudou-2199031",
-     "published": "2026-12-25T10:30+00:00",
-     "summary": "Augusto, Carlos, Sara e Nelson têm uma coisa em comum: apesar das dificuldades vividas em 2026, terminam o ano com razões para sorrir. Por causa de uma casa, da IA, de um emprego e de um negócio."
-    },
-    {
-     "title": "“Muito esforço para acabar em segundos”: a fábrica que Kristin destruiu pouco depois de abrir",
-     "source": "Público",
-     "link": "https://www.publico.pt/2026/12/25/video/esforco-acabar-segundos-fabrica-kristin-destruiu-abrir-20261221-192623",
-     "published": "2026-12-25T10:30+00:00",
-     "summary": "Três semanas depois de inaugurar a fábrica, Nelson Rodrigues viu a tempestade Kristin destruir tudo. Menos de um ano depois, a empresa \"está a trabalhar a 150%\"."
-    },
-    {
-     "title": "Trump espera que nenhuma das partes viole cessar-fogo temporário",
+     "title": "12h Papa alerta: avanços tecnológicos só são positivos se não esquecerem as pessoas",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/trump-espera-que-nenhuma-das-partes-viole-cessar-fogo-temporario_n1787681",
-     "published": "2026-12-25T10:28+00:00",
-     "summary": "O Presidente dos Estados Unidos, Donald Trump, expressou na quinta-feira o desejo de que nem a Rússia nem a Ucrânia violem o cessar-fogo da época festiva de Natal acordado com a mediação de Washington."
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/12h-papa-alerta-avancos-tecnologicos-so-sao-positivos-se-nao-esquecerem-as-pessoas_a1_1787716",
+     "published": "2026-12-25T12:15+00:00",
+     "summary": ""
     },
     {
-     "title": "10h. Donald Trump pondera uma intervenção militar em Cuba",
+     "title": "As notícias das 12h",
      "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2566/",
-     "published": "2026-12-25T10:17+00:00",
-     "summary": "O presidente dos Estados Unidos diz que ainda não sabe o que vai fazer, mas que nas próximas semanas vai decidir. Trump desconhece se o regime cubano está a fabricar armas, mas quer investigar."
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2536/",
+     "published": "2026-12-25T12:13+00:00",
+     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
+    },
+    {
+     "title": "Os 270 minutos que valeram 21.000 euros antes do dérbi",
+     "source": "Observador",
+     "link": "https://observador.pt/newsletters/desporto/os-270-minutos-que-valeram-21-000-euros-antes-do-derbi-que-vai-decidir-o-resto-do-campeonato/",
+     "published": "2026-12-25T12:10+00:00",
+     "summary": "Iniciativa \"Bolas de Natal\", da Fundação do Futebol e da Liga, contou com chuva de golos em Vila do Conde, Famalicão e Alvalade antes da (curta) pausa natalícia e da primeira grande decisão da época."
+    },
+    {
+     "title": "Objeto abatido há dois dias era um míssil de cruzeiro russo, Finlândia não vê indícios de \"ato deliberado\"",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/mundo/objeto-abatido-ha-dois-dias-era-um-missil-de-cruzeiro-russo-finlandia-nao-ve-indicios-de-ato-deliberado_n1787714",
+     "published": "2026-12-25T11:54+00:00",
+     "summary": "O presidente da Finlândia adiantou esta sexta-feira que o objeto voador não tripulado que entrou em espaço aéreo finlandês era, ao que tudo indica, um míssil de cruzeiro russo. Alexander Stubb adiantou, no entanto, que…"
+    },
+    {
+     "title": "Governo do Japão dá luz verde a orçamento com gastos recorde em defesa",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/25/mundo/noticia/governo-japao-luz-verde-orcamento-gastos-recorde-defesa-2199433",
+     "published": "2026-12-25T11:34+00:00",
+     "summary": "São 151 biliões de ienes (872 mil milhões de euros), que o Governo prevê gastar em defesa."
+    },
+    {
+     "title": "11h Papa volta a alertar para os riscos da IA e do progresso tecnológico",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/11h-papa-volta-a-alertar-para-os-riscos-da-ia-e-do-progresso-tecnologico_a1_1787713",
+     "published": "2026-12-25T11:27+00:00",
+     "summary": ""
     }
    ],
    "failed_feeds": []
@@ -242,6 +222,13 @@
   },
   "ai": {
    "items": [
+    {
+     "title": "Jensen Huang and the dark side of the founder myth",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "published": "2026-12-25T07:00-05:00",
+     "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post abou…"
+    },
     {
      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
      "source": "The Verge AI",
@@ -257,13 +244,6 @@
      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…"
     },
     {
-     "title": "The night sky is not your server farm",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-     "published": "2026-12-24T07:00-05:00",
-     "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is…"
-    },
-    {
      "title": "AI is giving people an extreme case of future shock",
      "source": "MIT Tech Review",
      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -276,25 +256,32 @@
   "labs": {
    "items": [
     {
+     "title": "Claude Code v2.1.358 Updates Windows Auto Checks",
+     "source": "remio",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONjJIWVpTdmszeHJlallwdmMzZXNUQ3dXcy1VSzFpSmJRWmZybTlsc3BpeS1CZ1JqS1NDNDNVSnBwWVV2eWRFenEwM0NDb21RNVJSazRSb3VVb1FudGt1QkxSQmVBY09ua3RISWRtc0JQU3pMSmlGSlZIcTJBNlZlM3ptYXM?oc=5",
+     "published": "2026-12-25T12:05+00:00",
+     "summary": "Claude Code v2.1.358 Updates Windows Auto Checks remio"
+    },
+    {
+     "title": "Anthropic Faces Claude Cancellations Over Opus 5.6 Research Limits",
+     "source": "ClashReport",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQXy1BcUwtOGFUNUUwY3pETFI1c2dzS3AtcTFJX2V3dDNTQWIwSmU2T0xlU2pZTXpjUUZjMEl3b2FSOW4xQUU0bFZjaWV6SmNtcUJyVy1jVHN1MzRRZVhLdU4tNlotVUo2ZEFmYXF0Tmp1TjRVekJadW45eDVLWHhEQnl0VDI2UGl6czZuYndaY2JlUGUwVU85VEF4SlhaTHZsNWM4aF9PNGxyOExqbE15MFFtdG8zV2pwd2hpVHZFVHo?oc=5",
+     "published": "2026-12-25T11:45+00:00",
+     "summary": "Anthropic Faces Claude Cancellations Over Opus 5.6 Research Limits ClashReport"
+    },
+    {
+     "title": "OpenAI brings sound effects, music, and speech to ChatGPT",
+     "source": "mediasat.info",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa1YzSWk1Nm5iM1Q3RmZoeXNXbEgyMUtVYU9iRmlnNklLRmJBYmNFSUVGSFJBbUtfLS1DT1Q0NGFjbGs2MFhnRmExeUNrdEhQVzJfbkNaSWlBN2lFZ1NlakxzclZnWnU4MTdIendCVm1WYUI0RHM2eHBXNXZndTZhcm52MUFNMkRWQU9mOEFaMnVrNVlRaWxB?oc=5",
+     "published": "2026-12-25T11:15+00:00",
+     "summary": "OpenAI brings sound effects, music, and speech to ChatGPT mediasat.info"
+    },
+    {
      "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
-     "source": "The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFFvU1U0WEk3Snh3bkc4cDNITXdVTGtjbzhVejNRMWRqalNtcnY1MDFUazBmc3JqTDNSN0xYbTRFQjRtQUdnRkhIRS1zdkRwZFFHTlVBWk1HT28wbVBJVXRWRjRmeEFLTVVHUXJRdEpIRzVQSEo2NjNYNExONzY1elphVWR4WWg0RzhMNWVReUw5OEUxeWI4?oc=5",
-     "published": "2026-12-25T10:43+00:00",
-     "summary": "Anthropic vs. SpaceX: Which Stock Is the Better Buy? The Motley Fool"
-    },
-    {
-     "title": "AI safety groups face a hiring crunch even with $687,000 salaries and an application surge",
-     "source": "Business Insider",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUJ0NEo1anZWMVpfZnNhTERrSy1aNWFOdzRmSjdBUlJpWWZaU1oydGFoR2RhVjdtQ1Y1SDJLbUhqbjl4bWNrUTF3X2c5OWF1djFMTHFHT0NRMU9GV2FBLWJ1c25HWVBNcW5lZXdjUTdJcnhXdXZGRmo3clNQTFdzektsU0ZCcHdYeTZDemthcXNiM3dtdFJBaXBn?oc=5",
-     "published": "2026-12-25T10:00+00:00",
-     "summary": "AI safety groups face a hiring crunch even with $687,000 salaries and an application surge Business Insider"
-    },
-    {
-     "title": "Researcher says Claude Opus silently cut protein sequences from training data",
-     "source": "Startup Fortune",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjM5MlQxV1JKdTc2ZWw1WlMwdHpLZEtpamhhLTd0Zlpnd05iMzNzdlZtS2VxOWNTSEFoNGdZZS1nYVRfY2d4VFBaYXQtYk0tZ2FqblZEZXFEVXZadzRfQ2lVWGNGSE44MGkyRkxFTi1HMFozTGt4TjItUXlieU5WaTd2bjlxN1VyNko0MnAtTU9adGVxN0I4TkZDejhJekc3VTdwVUhDZFI?oc=5",
-     "published": "2026-12-25T09:43+00:00",
-     "summary": "Researcher says Claude Opus silently cut protein sequences from training data Startup Fortune"
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPckJyb2NHOWgtUlRCWG5hTndpY0Z4cmRrQmVqS3VJVm1Bd3hBWjRpTGVac0h3TzFVUl9aTVB1MUx0REpPdTBXa1BnX2s5TjE0b055R0lDeDgweENxNE01a181MzJkVkYwUGdhOGVRcEgyQW9GYXJ6ZmdBaW1mVFRPdHVtZXB0c05qSmpBc2toMmJkSGRtLTZkZEkxM25BODJYWmZRVWgwSDF6elcyTkVRVm9QeXZUOFJCTXdHYktTNUFqQ3Q1Mm0xSVFqUWswdw?oc=5",
+     "published": "2026-12-25T11:12+00:00",
+     "summary": "Anthropic vs. SpaceX: Which Stock Is the Better Buy? The Globe and Mail"
     },
     {
      "title": "OpenAI Sound Blocks MIDI In ChatGPT & Codex",
@@ -309,13 +296,6 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SMnhBbUNRREhHNVZ5NGRhbzZhRDRycy1fUGg0NUtfMmdiaVkwVzBKSEVkNWZCa29DTmt3QWUwT185YjI5XzEwUjVFS2NtZDFEM0hxOEhtc1BYUmZFVGVxdUVTSjJVN0c1VENOU0tIdUw5UFpMT0E?oc=5",
      "published": "2026-12-25T09:05+00:00",
      "summary": "OpenAI Adds Sound Generation Models to ChatGPT and Codex, Synthesizing Sound Effects, BGM, and Dialogue in One Go BigGo Finance"
-    },
-    {
-     "title": "OpenAI Ends Intel Mac Support for ChatGPT and Codex",
-     "source": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iNWFDckFTVU5oSmNJWmozVVBZazB2Mk5ObHFmekZtVDFoVFp3Q0JGdzJXUG9oOHV6S0xFYWFSYjRQQkV0V1U5d3lpM3lNQ3I0VVBqck9iRFN1MDdNRGd6Q1p3?oc=5",
-     "published": "2026-12-25T08:30+00:00",
-     "summary": "OpenAI Ends Intel Mac Support for ChatGPT and Codex cwibc.co.id"
     }
    ],
    "failed_feeds": []

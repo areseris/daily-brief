@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-25T11:01:50+00:00",
-  "generated_at_lisbon": "2026-12-25T11:01:50+00:00",
+  "generated_at_utc": "2026-12-25T12:25:53+00:00",
+  "generated_at_lisbon": "2026-12-25T12:25:53+00:00",
   "brief_date": "2026-12-25",
   "markets": {
     "indices": {
@@ -790,32 +790,25 @@
   },
   "crypto": {
     "threshold_pct": 4.0,
-    "movers": [
-      {
-        "ticker": "BTC",
-        "price_usd": 50405,
-        "change_24h_pct": 4.73,
-        "as_of_utc": "2026-12-25T11:01:10+00:00"
-      }
-    ],
+    "movers": [],
     "all": [
       {
         "ticker": "BTC",
-        "price_usd": 50405,
-        "change_24h_pct": 4.73,
-        "as_of_utc": "2026-12-25T11:01:10+00:00"
+        "price_usd": 50234,
+        "change_24h_pct": 3.99,
+        "as_of_utc": "2026-12-25T12:25:22+00:00"
       },
       {
         "ticker": "ETH",
-        "price_usd": 1611.23,
-        "change_24h_pct": 3.02,
-        "as_of_utc": "2026-12-25T11:00:54+00:00"
+        "price_usd": 1609.3,
+        "change_24h_pct": 3.03,
+        "as_of_utc": "2026-12-25T12:25:13+00:00"
       },
       {
         "ticker": "SOL",
-        "price_usd": 62.34,
-        "change_24h_pct": 3.4,
-        "as_of_utc": "2026-12-25T11:00:54+00:00"
+        "price_usd": 62.23,
+        "change_24h_pct": 2.74,
+        "as_of_utc": "2026-12-25T12:25:22+00:00"
       }
     ],
     "source": "CoinGecko"
@@ -826,12 +819,12 @@
     "today": {
       "date": "2026-12-25",
       "summary": "Clear",
-      "temp_max_c": 16.1,
-      "temp_min_c": 7.7,
+      "temp_max_c": 16.2,
+      "temp_min_c": 7.9,
       "rain_chance_pct": 0,
       "rain_mm": 0.0,
-      "wind_max_kmh": 19.8,
-      "gusts_max_kmh": 34.9,
+      "wind_max_kmh": 18.9,
+      "gusts_max_kmh": 32.8,
       "wind_from_deg": 108,
       "sunrise": "07:54",
       "sunset": "17:19"
@@ -840,12 +833,12 @@
       "date": "2026-12-26",
       "summary": "Overcast",
       "temp_max_c": 16.6,
-      "temp_min_c": 5.4,
+      "temp_min_c": 5.2,
       "rain_chance_pct": 0,
       "rain_mm": 0.0,
       "wind_max_kmh": 15.1,
       "gusts_max_kmh": 25.9,
-      "wind_from_deg": 37,
+      "wind_from_deg": 39,
       "sunrise": "07:54",
       "sunset": "17:20"
     }
