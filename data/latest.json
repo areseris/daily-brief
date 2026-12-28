@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-25T12:25:53+00:00",
-  "generated_at_lisbon": "2026-12-25T12:25:53+00:00",
-  "brief_date": "2026-12-25",
+  "generated_at_utc": "2026-12-28T06:22:50+00:00",
+  "generated_at_lisbon": "2026-12-28T06:22:50+00:00",
+  "brief_date": "2026-12-28",
   "markets": {
     "indices": {
       "S&P 500": {
@@ -31,44 +31,44 @@
     },
     "futures": {
       "S&P 500 futures": {
-        "last": 7494.25,
-        "prev_close": 7441.5,
-        "change_pct": 0.71,
-        "prev_close_date": "2026-12-23",
+        "last": 7467.25,
+        "prev_close": 7494.25,
+        "change_pct": -0.36,
+        "prev_close_date": "2026-12-24",
         "symbol": "ES=F"
       },
       "Nasdaq 100 futures": {
-        "last": 28272.5,
-        "prev_close": 28142.5,
-        "change_pct": 0.46,
-        "prev_close_date": "2026-12-23",
+        "last": 28070.75,
+        "prev_close": 28272.5,
+        "change_pct": -0.71,
+        "prev_close_date": "2026-12-24",
         "symbol": "NQ=F"
       },
       "Dow futures": {
-        "last": 50880.0,
-        "prev_close": 50484.0,
-        "change_pct": 0.78,
-        "prev_close_date": "2026-12-23",
+        "last": 50808.0,
+        "prev_close": 50880.0,
+        "change_pct": -0.14,
+        "prev_close_date": "2026-12-24",
         "symbol": "YM=F"
       }
     },
     "fx": {
       "EUR/USD": {
-        "last": 1.0716,
+        "last": 1.0688,
         "prev_close": 1.0675,
-        "change_pct": 0.39,
+        "change_pct": 0.13,
         "prev_close_date": "2026-12-24",
         "symbol": "EURUSD=X"
       }
     },
-    "expected_session": "2026-12-24",
-    "stale": false
+    "expected_session": "2026-12-25",
+    "stale": true
   },
   "watchlist": {
     "threshold_pct": 4.0,
     "session_date": "2026-12-24",
-    "expected_session": "2026-12-24",
-    "session_stale": false,
+    "expected_session": "2026-12-25",
+    "session_stale": true,
     "stale": [],
     "movers": [
       {
@@ -794,21 +794,21 @@
     "all": [
       {
         "ticker": "BTC",
-        "price_usd": 50234,
-        "change_24h_pct": 3.99,
-        "as_of_utc": "2026-12-25T12:25:22+00:00"
+        "price_usd": 48388,
+        "change_24h_pct": -1.67,
+        "as_of_utc": "2026-12-28T06:22:53+00:00"
       },
       {
         "ticker": "ETH",
-        "price_usd": 1609.3,
-        "change_24h_pct": 3.03,
-        "as_of_utc": "2026-12-25T12:25:13+00:00"
+        "price_usd": 1555.24,
+        "change_24h_pct": -1.34,
+        "as_of_utc": "2026-12-28T06:22:53+00:00"
       },
       {
         "ticker": "SOL",
-        "price_usd": 62.23,
-        "change_24h_pct": 2.74,
-        "as_of_utc": "2026-12-25T12:25:22+00:00"
+        "price_usd": 59.1,
+        "change_24h_pct": -1.32,
+        "as_of_utc": "2026-12-28T06:22:53+00:00"
       }
     ],
     "source": "CoinGecko"
@@ -817,30 +817,30 @@
     "place": "Torres Vedras",
     "source": "Open-Meteo",
     "today": {
-      "date": "2026-12-25",
-      "summary": "Clear",
-      "temp_max_c": 16.2,
-      "temp_min_c": 7.9,
-      "rain_chance_pct": 0,
-      "rain_mm": 0.0,
-      "wind_max_kmh": 18.9,
-      "gusts_max_kmh": 32.8,
-      "wind_from_deg": 108,
-      "sunrise": "07:54",
-      "sunset": "17:19"
-    },
-    "tomorrow": {
-      "date": "2026-12-26",
+      "date": "2026-12-28",
       "summary": "Overcast",
       "temp_max_c": 16.6,
-      "temp_min_c": 5.2,
+      "temp_min_c": 7.3,
       "rain_chance_pct": 0,
       "rain_mm": 0.0,
-      "wind_max_kmh": 15.1,
-      "gusts_max_kmh": 25.9,
-      "wind_from_deg": 39,
-      "sunrise": "07:54",
-      "sunset": "17:20"
+      "wind_max_kmh": 12.0,
+      "gusts_max_kmh": 23.0,
+      "wind_from_deg": 48,
+      "sunrise": "07:55",
+      "sunset": "17:21"
+    },
+    "tomorrow": {
+      "date": "2026-12-29",
+      "summary": "Fog",
+      "temp_max_c": 16.4,
+      "temp_min_c": 8.3,
+      "rain_chance_pct": 0,
+      "rain_mm": 0.0,
+      "wind_max_kmh": 9.9,
+      "gusts_max_kmh": 19.8,
+      "wind_from_deg": 116,
+      "sunrise": "07:55",
+      "sunset": "17:22"
     }
   },
   "ipma_warnings": {
