@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-28",
  "weekday": "Monday",
- "generated_at_lisbon": "2026-12-28T06:22:50+00:00",
+ "generated_at_lisbon": "2026-12-28T08:06:16+00:00",
  "blocks_failed": [
   "markets",
   "watchlist"
@@ -17,7 +17,7 @@
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
   "markets": "",
-  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 7–17°C, rain 0%, wind 12 km/h NE (gusts 23). Sun 07:55–17:21.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 8–16°C, rain 0%, wind 10 km/h SE (gusts 20). Sun 07:55–17:22.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 8–17°C, rain 0%, wind 12 km/h NE (gusts 23). Sun 07:55–17:21.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 8–17°C, rain 0%, wind 9 km/h SE (gusts 18). Sun 07:55–17:22.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
   "movers": ""
  },
  "watchlist": {
@@ -26,12 +26,6 @@
   "no_movers": false,
   "mover_headlines": {
    "GEMI": [
-    {
-     "title": "Beloved toy retailer's comeback draws cheers from billionaire twins",
-     "source": "TheStreet",
-     "link": "https://www.thestreet.com/crypto/retail/beloved-toy-retailers-comeback-draws-cheers-from-billionaire-twins",
-     "published": "2026-12-24T20:00+00:00"
-    },
     {
      "title": "Gemini CEO Tyler Winklevoss Says Zcash 'Is Not A Lighthouse,' Rejects Public-Good Case For Grants Committee",
      "source": "Stocktwits",
@@ -76,143 +70,51 @@
   }
  },
  "earnings_next_7_days": [],
- "dividends_next_14_days": [
-  {
-   "ticker": "TTE",
-   "ex_date": "2026-12-31",
-   "pay_date": "2026-04-23",
-   "amount": 1.021,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "MCK",
-   "ex_date": "2026-12-01",
-   "pay_date": "2027-01-04",
-   "amount": 0.94,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "GS",
-   "ex_date": "2026-12-02",
-   "pay_date": "2026-12-30",
-   "amount": 5.0,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "BMNR",
-   "ex_date": "2026-12-08",
-   "pay_date": "2026-12-29",
-   "amount": 0.01,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "E",
-   "ex_date": "2026-12-08",
-   "pay_date": "2027-01-08",
-   "amount": 1.031,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "CNQ",
-   "ex_date": "2026-12-15",
-   "pay_date": "2027-01-05",
-   "amount": 0.433,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "AVGO",
-   "ex_date": "2026-12-21",
-   "pay_date": "2026-12-31",
-   "amount": 0.72,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "MU",
-   "ex_date": "2026-12-28",
-   "pay_date": "2027-01-13",
-   "amount": 0.15,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "STLD",
-   "ex_date": "2026-12-31",
-   "pay_date": "2027-01-08",
-   "amount": 0.53,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "PWR",
-   "ex_date": "2027-01-04",
-   "pay_date": "2027-01-13",
-   "amount": 0.11,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "PGR",
-   "ex_date": "2027-01-07",
-   "pay_date": "2027-01-14",
-   "amount": 0.1,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "AXP",
-   "ex_date": "2027-01-08",
-   "pay_date": "2027-02-10",
-   "amount": 0.95,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "ORCL",
-   "ex_date": "2027-01-08",
-   "pay_date": "2027-01-25",
-   "amount": 0.5,
-   "amount_is_last": true
-  }
- ],
+ "dividends_next_14_days": [],
  "news": {
   "pt_news": {
    "items": [
     {
-     "title": "Taiwan lembra a Trump que Pequim \"nunca governou\" a ilha",
+     "title": "7h Guterres faz balanço do mandato de 10 anos",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/taiwan-lembra-a-trump-que-pequim-nunca-governou-a-ilha_n1787974",
-     "published": "2026-12-28T06:19+00:00",
-     "summary": "Taiwan sublinhou hoje que a República Popular da China \"nunca governou\" a ilha e que os semicondutores mais avançados provêm sobretudo de Taiwan, após o Presidente norte-americano, Donald Trump, afirmar que quase todos…"
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/7h-guterres-faz-balanco-do-mandato-de-10-anos_a1_1787994",
+     "published": "2026-12-28T07:45+00:00",
+     "summary": ""
     },
     {
-     "title": "Ministro da Educação do Japão demite-se após acusações de financiamento irregular",
+     "title": "China arrecada receita fiscal recorde após apertar fiscalização dos mais ricos",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/ministro-da-educacao-do-japao-demite-se-apos-acusacoes-de-financiamento-irregular_n1787973",
-     "published": "2026-12-28T06:12+00:00",
-     "summary": "O ministro da Educação do Japão, Yoshihiro Seki, apresentou hoje a demissão, depois de ter resistido a abandonar o cargo na sequência de acusações relacionadas com a angariação de fundos para o seu partido."
+     "link": "https://www.rtp.pt/noticias/economia/china-arrecada-receita-fiscal-recorde-apos-apertar-fiscalizacao-dos-mais-ricos_n1787991",
+     "published": "2026-12-28T07:35+00:00",
+     "summary": "A China deverá arrecadar este ano um montante recorde de dois biliões de yuan (278 mil milhões de euros) em impostos sobre o rendimento das pessoas singulares, após intensificar a fiscalização dos contribuintes mais ric…"
     },
     {
-     "title": "China inicia esta semana análise de primeira lei geral sobre IA",
+     "title": "Ex-primeira-ministra do Bangladesh promete regressar apesar de condenação à morte",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/china-inicia-esta-semana-analise-de-primeira-lei-geral-sobre-ia_n1787971",
-     "published": "2026-12-28T06:09+00:00",
-     "summary": "O Comité Permanente da Assembleia Popular Nacional, o órgão legislativo chinês, iniciou hoje uma sessão na qual vai analisar, pela primeira vez, um projeto de lei sobre inteligência artificial (IA), bem como reformas da…"
+     "link": "https://www.rtp.pt/noticias/mundo/ex-primeira-ministra-do-bangladesh-promete-regressar-apesar-de-condenacao-a-morte_n1787989",
+     "published": "2026-12-28T07:33+00:00",
+     "summary": "A antiga primeira-ministra do Bangladesh, Sheikh Hasina, chegou hoje ao posto de imigração de Petrapole, no estado indiano de Bengala Ocidental, para atravessar a fronteira e regressar ao país, após mais de dois anos de…"
     },
     {
-     "title": "Sobre saltos altos no Natal e Casamento Wrapped",
+     "title": "7h. Primeiro-ministro assinala mil dias de governação da AD",
      "source": "Observador",
-     "link": "https://observador.pt/programas/terapia-de-casal/sobre-saltos-altos-no-natal-e-casamento-wrapped/",
-     "published": "2026-12-28T06:03+00:00",
-     "summary": "Boas festas, amigos! Esta semana falamos de só fazer a árvore de Natal a 25, revemos os melhores dates do ano e o Gui faz um \"casamento wrapped\" de 2026, com todas as críticas que a Rita lhe fez."
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2606/",
+     "published": "2026-12-28T07:17+00:00",
+     "summary": "Luís Montenegro fala em mil dias a transformar Portugal e destaca resultados positivos do Governo. Ainda, trabalhadores da higiene urbana da Câmara de Lisboa começam hoje um novo período de greve."
     },
     {
-     "title": "E se começarmos agora a ver “House of Cards”? — Sugestões",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/pop-up/e-se-comecarmos-agora-a-ver-house-of-cards-sugestoes/",
-     "published": "2026-12-28T06:03+00:00",
-     "summary": "Foi a primeira grande série da Netflix. Vê-la pela primeira vez, agora, será boa ideia? É uma das propostas desta semana, tal como “Anglofilia” em livro ou a vida de Juan Carlos em documentário."
+     "title": "Nova agência de investigação terá avaliação internacional a cada três anos",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/28/ciencia/noticia/nova-agencia-investigacao-tera-avaliacao-internacional-tres-anos-2198034",
+     "published": "2026-12-28T07:15+00:00",
+     "summary": "A Agência para a Investigação e Inovação será avaliada por painéis internacionais numa base trienal, segundo a proposta do Planapp. Nas prioridades, a cultura e a democracia caíram das escolhas."
     },
     {
-     "title": "A Sé de Viseu, o monumento mais importante da cidade",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/a-nossa-cultura/a-se-de-viseu-o-monumento-mais-importante-da-cidade/",
-     "published": "2026-12-28T06:02+00:00",
-     "summary": "O 1º projeto para a catedral vem do tempo dos Condes D. Henrique e Dª Teresa, ainda nem havia Portugal. Da catedral gótica ao novo altar dos anos 90, séculos de obras e de História."
+     "title": "Investimento na defesa implica fazer escolhas, omiti-lo é que não deve ser opção",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/28/politica/noticia/investimento-defesa-implica-escolhas-omitilo-nao-opcao-2199524",
+     "published": "2026-12-28T07:05+00:00",
+     "summary": "Especialistas ouvidos pelo PÚBLICO concordam que para cumprir metas da NATO, o Estado terá de tomar outras medidas, não necessariamente cortar nas políticas sociais."
     }
    ],
    "failed_feeds": []
@@ -220,25 +122,25 @@
   "housing": {
    "items": [
     {
-     "title": "Golfe à janela e cinema em casa: assim é o arrendamento de luxo em Faro",
+     "title": "Vender casa e reinvestir em rendas: como evitar IRS nas mais-valias",
      "source": "Idealista",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeUxOMlBKOXE3R1pBZGV5Y1FtcmRmdDlJNWJQWGdWaTN0WnhjTWJTZ0g4RDdiY1lBMi1fT2J0MUwyMlVGS1FmQ1VMbTVoQUxxOEZrUjBlM0xJSjdGNHczU1Vkalo3U2E1Z01majJDRlBIbGllZENvd2stb2Z4ZXRMOWJldXpxU2VjdWs2cXhDX0lHTjk0eHpuWGhyNVhxM2Z2RUdBdFNrMy1mMGhZeDRNLXhXTjA0NFhPelkxRG04WDY3cTAwVFlzRjZfM2wwek5yYVp6NjdB?oc=5",
-     "published": "2026-12-28T06:05+00:00",
-     "summary": "Golfe à janela e cinema em casa: assim é o arrendamento de luxo em Faro Idealista"
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNjdyWGRmWGRlQ2F3NWxKRFFYVHI1V3RXTlFJcGtiNjUwTVZoRExnbzRtbHZpRUN0Y0RsSGhoeEVYRGJhbWludDE5T2RMNDRRVHc3c0twd211NU5abzZmdVdzN0ptd0FseFFDbHloamNIeHFZME9PNzZJeHd5RzVCNkNOOFQ5ZU52VGpPNWVYR2dpY1JZaFBYNkJYSXZrcGlxU2E2QURfeWtJbm9PbFk3SlVCTmJndTdweDQxeHNqZEtZWDYzMWxDLWwwS2pHZU52?oc=5",
+     "published": "2026-12-28T08:00+00:00",
+     "summary": "Vender casa e reinvestir em rendas: como evitar IRS nas mais-valias Idealista"
     },
     {
-     "title": "Consulta pública sobre troca de habitação económica até 10 de Fevereiro",
-     "source": "TDM",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS0ZwMmxhYUdqN25CeVJlb0xhTnN2TmZEZWxPb1FfV1lzN25hdlRtWS1RRWN5MGc5dXdpck0tckpYZk9KR3BseHp1dWozWnRMaWRpSFlDNk8xMGdQRVNCWUJEM3FESGVNcjJveHlTelctRU9hdjE2U1pQVk55enZHMmxET0VQQkk?oc=5",
-     "published": "2026-12-28T05:13+00:00",
-     "summary": "Consulta pública sobre troca de habitação económica até 10 de Fevereiro TDM"
+     "title": "Como montar uma carteira conservadora em 2027: hora de travar juro real?",
+     "source": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNjJRMFAyUkRtWmZQZjJSSDVaR2x5bFNESnlRaDZvbk1HTEZsU2h1Qk9oZ095Y3NzMmxsWTZQREd2SUJOaDlvUFdRNkhGVXQ1c3lVbE85VHFNZjJ3bmxkYlhoYy14MDlxSEFhUThkemdoX1JESHlnX1ZHMkVPQ2hZRWlyTkJJQUFSanhZZEEwOXBablJuV0dmM09NdU5sR0c2Yy1vZE1ETXdySURGRjJQbkhsb1TSAboBQVVfeXFMTWYwWjMtMXVTT3lXbjhxLTRib3AwZmkwNU16YWFiVW9OMUd0UWxKRW5qcjN6NWlxMnhiNG9rZWhLNzVZb2RwNGVLVzYxTHhhVmFfN2pNOUZFUUxTZW52b2VBOXhSYzhlNXFSX21HbllQeUZtVC10VmZPblIxNmxNLURncEF1cEhPVnhMT3AwcDhWbnpKbzZXLW9vTFNJRzJlaU1RX2tiTEFMNEhIUE91ckc5cjA3QllDX0FB?oc=5",
+     "published": "2026-12-28T08:00+00:00",
+     "summary": "Como montar uma carteira conservadora em 2027: hora de travar juro real? InfoMoney"
     },
     {
-     "title": "Da Nang oferece contratos de arrendamento de curto prazo para 8 lotes de terreno à beira-mar.",
-     "source": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zMmhWdUI5ZjhUZHB3UXU1VEg0Vi1BNTI1Z2t6OTg0V3hCM0g2Vkdua1pzbVBFNEsyZTc3cU1ZWFZpemhoSG5kV3dMQlRQYXRDZHROWFllUHFRMW9CSVM2Vzg3a1AwNk54MlMwcEI2LW9BaExTNW00dlB3?oc=5",
-     "published": "2026-12-28T04:53+00:00",
-     "summary": "Da Nang oferece contratos de arrendamento de curto prazo para 8 lotes de terreno à beira-mar. Vietnam.vn"
+     "title": "Há senhorios a impor novas regras do arrendamento que ainda estão a ser votadas",
+     "source": "Público",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YS28xYmVwSGlSdGtmZ28xRHp2RDdMc1g4V29ZaWx6VC1sQzd2Mlk1YjdnQUlSUk5xRE9iT1J6UzF6QlREUjE1R1FwR1lwaDhTald4cUUzRGhvTmZMUnJzY2FR?oc=5",
+     "published": "2026-12-28T07:27+00:00",
+     "summary": "Há senhorios a impor novas regras do arrendamento que ainda estão a ser votadas Público"
     },
     {
      "title": "Cortina’s luxury property boom: why prices are rising in the Dolomites",
@@ -267,32 +169,25 @@
   "immigration_tax": {
    "items": [
     {
+     "title": "Vender casa e reinvestir em rendas: como evitar IRS nas mais-valias",
+     "source": "Idealista",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNjdyWGRmWGRlQ2F3NWxKRFFYVHI1V3RXTlFJcGtiNjUwTVZoRExnbzRtbHZpRUN0Y0RsSGhoeEVYRGJhbWludDE5T2RMNDRRVHc3c0twd211NU5abzZmdVdzN0ptd0FseFFDbHloamNIeHFZME9PNzZJeHd5RzVCNkNOOFQ5ZU52VGpPNWVYR2dpY1JZaFBYNkJYSXZrcGlxU2E2QURfeWtJbm9PbFk3SlVCTmJndTdweDQxeHNqZEtZWDYzMWxDLWwwS2pHZU52?oc=5",
+     "published": "2026-12-28T08:00+00:00",
+     "summary": "Vender casa e reinvestir em rendas: como evitar IRS nas mais-valias Idealista"
+    },
+    {
+     "title": "Nova pergunta para estrangeiros: Você respeitará as leis japonesas?",
+     "source": "ipc.digital",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNXNiNkt5TnNsYlJ6eEJUY1czUWllSkJxcTl5S1p4ckZfQlFJaEx2T1BtMXFzWEFGQXV3Z3NHc2hGODhLVXhrRF9GOGVjRjJnUjJtcHF5M09jd2NRd012SWxhRFdCWHZ6VXhtSXNILUluc3pfQW5QV1d6ZGI5bkJLbW1paFVfdUJ5QjJGQVNEQ3NvbDd6b1g3bFFKY1J4T3VhNllF?oc=5",
+     "published": "2026-12-28T06:24+00:00",
+     "summary": "Nova pergunta para estrangeiros: Você respeitará as leis japonesas? ipc.digital"
+    },
+    {
      "title": "Tribunais administrativos têm quase 63 mil processos contra a AIMA em todo o país",
      "source": "Diário de Notícias",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRS1UWDNMVndXcjY2ZWgzdVB6Nzc4VVdYOURrMGlFZ2h3LUlqendjbEQ4dWtjS01XNEx0d1BFQWgwTjN4dXlIN21kQldaV0Y3d2NRTXdLNnVnNGhobUgwRFR6dE9UUm5wZXJlczJYUHFRQnlTN1Z0MnpqR0ZPTEhWT3VDNU9NSUl4RlpkaVJuRklfQzQzLWVzUjlDMnJra1czSjZpclcxTzFNM2s?oc=5",
      "published": "2026-12-27T21:09+00:00",
      "summary": "Tribunais administrativos têm quase 63 mil processos contra a AIMA em todo o país Diário de Notícias"
-    },
-    {
-     "title": "Renovação AIMA até 31 de março de 2027: prazos e taxa",
-     "source": "CA Notícias",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BSXF0RHdKTWFLckZxS3RGVjJLSHBIdENtX1E1OWlkQ1NDLW9wRHpZSkFrSUhzbUtjNXpxOTBIeVlkYlU4dFRMWFVvd2tJWlZpNk9UaU0zVG9qSF9JLVpkS0ZjdEwwc21BeDM4?oc=5",
-     "published": "2026-12-27T19:47+00:00",
-     "summary": "Renovação AIMA até 31 de março de 2027: prazos e taxa CA Notícias"
-    },
-    {
-     "title": "IRS: O QUE AINDA PODE FAZER ATÉ QUINTA-FEIRA",
-     "source": "24Horas.pt",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpZG9JZmxGQ01VM2diSlpjcWNJZXdPdF9rYzhfYjNqZ1dVS1ZqS2FvUHhnWGh4YUFNSEMxUVRsX0hzSDI0TUtBUnRkbjBGOXpzaGZhMzA1WmNuS2lGTlpQQnZsMGZwT1J2V2NjLTZBN2xka3kwbTVpVTdR?oc=5",
-     "published": "2026-12-27T17:30+00:00",
-     "summary": "IRS: O QUE AINDA PODE FAZER ATÉ QUINTA-FEIRA 24Horas.pt"
-    },
-    {
-     "title": "Portugal Golden Visa in 2027: The Fund Route Faces a New 70 Percent Test",
-     "source": "stupidDOPE",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczdoN1BkWEd6NndPU1lQaGpZS2EtTVY1Vlg2ZmY5NHVUclBhVzJjT1c2MTJSRFhaaGdzMlphOWFWM2NjVUdQc0pVSE9CeEpXaF9jT25GUTZXVGNBdG1JZnp3cEN1aE9kbm5uQTJCelRLdDh3NllCVUVlM1ZCYkltek5nbEs4VWh3VEluWFlwTlVDNW5pVGQ1R1kyejNpNi1feG9fNEN3?oc=5",
-     "published": "2026-12-26T06:59+00:00",
-     "summary": "Portugal Golden Visa in 2027: The Fund Route Faces a New 70 Percent Test stupidDOPE"
     }
    ],
    "failed_feeds": []
@@ -312,46 +207,46 @@
   "labs": {
    "items": [
     {
-     "title": "Anthropic Customers Plan to Spend More in 2027, Says Daniel Newman - Anthropic (NASDAQ:ANT)",
+     "title": "Anthropic is the ‘riskiest’ superintelligence company: Former White House AI official",
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNS2dDUEgtc2lVUkhOQUMzSlpDalpmM1ZqeTBFRFBSNFg5ejNuMWZvLXhkOGlDdEZLSENXRDh5Q1BiLU45QVh5WGZmMjRmZTZHMHVBamVZR2hoNWRUaXlWVHlidHZXdi0xSkJ6Ql9HTzN4NHlfTU4xQTdMQXh6RlYxSWxneEMxTnRHNURDYVRGSHJjdWxENUk4UjVhVnIzX01ReWoyMnF3aWhULUtmdUhEVi1Qbmc1RjdSeHd6U0M1MWlYQTE1VU8yb1lvYldXYTdjWk9NYlFWVEZkbFZ5bWVTeHNIUmZLUWxmbXV5X3lldnlmOTB5VXQ3RNIB_gFBVV95cUxOeHY4RWVYenJONW9QSk5FOUM1blFUMjFJQXNrZGFUUE5GbDhlSGQ4Y3lsWGJ1OXNjdGxiNnFRN1QzbENvMUxHbGdoVTg5QTdqUUN5R01PMG5sUzRma3J2bXR4SXRsQjluM25QaGcxU1lOd0NQdTh4UGNCeVdabFgyYTVYbG1oWm1TV19sT19OdnVVQkVMcUl3dkhaSEstTFhyNDlWTUh1WXJwcEpBam5MLWF5MEwwZzBGWk40ZVl0dmViYW5kU21EZXByTFRMXzMzWDJINTY4M1N5UjNMR2gwTWRjWEZZXzI3elo5M0hjNGNzSVpLN2JzWmJkUW9EQQ?oc=5",
+     "published": "2026-12-28T07:44+00:00",
+     "summary": "Anthropic is the ‘riskiest’ superintelligence company: Former White House AI official The Economic Times"
+    },
+    {
+     "title": "Chip Exports Bill In Focus As Attention Shifts To CES, Anthropic Lockup Expiry In January",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNm9zTkpwVUFUNjQ5UUxtS1Vsc0g5MVA4QmFaMmQ0WWdBN3NIczd6aU4wUlhqcHNadFQ5NnIwTVFCUlNUN0VySzl1TldGT1E1SVJVODQxTzJPdFV0V1B6eDRqaDB6Tk9SenQ0Tk4zQzJELU5xeldHbWxPcEdtZE5OZDdhMVlaZVBvRVpNdWpPb29EenBDT2lnTnAxVkRoWTBNX3pvMlE3aU1lcThnVFJWNmFXdnBtQ0ozVVdzbGpTcjNmNmx3U3dyTjczYVRXb25GZEVYb0Q2cnFtU0tKU1FpRUxIOA?oc=5",
+     "published": "2026-12-28T07:35+00:00",
+     "summary": "Chip Exports Bill In Focus As Attention Shifts To CES, Anthropic Lockup Expiry In January TradingView"
+    },
+    {
+     "title": "OpenAI misses internal Q4 revenue targets as growth slows ahead of IPO - report",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV3U1dFF0M05MSll3cUlHd2ZJcE03M1k5bTZoUVpaX2Z3WGs2eVF2bE9LeFNPbm1tZGpEdDRtMU4zMVZTalREZ1FZajA0aVBucGk2S25FUTBpVGk0ZjY0OUVSMHV2aG9Oam5fUnIxTnF4RF9ETl9kY2l2OXRXWTZpX2tOUHBfNktzc1pfRVNSalZHN0JZdjBjbEFoZklQazBoaTNYMkFMQTlLMDVhY0VfdHl0ckNDZ2ZIQWFJN2dlOU1kd092SElpZHRPOHppdUl4UmgwaENxQQ?oc=5",
+     "published": "2026-12-28T07:28+00:00",
+     "summary": "OpenAI misses internal Q4 revenue targets as growth slows ahead of IPO - report TradingView"
+    },
+    {
+     "title": "Meta, Anthropic And 3 Stocks To Watch Heading Into Monday",
      "source": "Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcUNDMEtDd0RjZnRTSGozZVNuVC00cjJuc3p6dy1pU0dxYVJfYlF2Zl9tOXd5QlQwVm9yQ0ZCZXBCbDNxaE8zOE5TQUVuUC16RUJiUnpvM1dXMU5RajVqM1NXdXBHNGxmLU05T0tZMm1iZGFxSEVTeWhBTmZ4dmdNRTRETzJmelFSNG1FMVMtSWRBeTk0WFQ1U0RCdWhza3J2QlBCMURxcDlGMTdFeDFEanBjS19vY1NsWFVZZmZtM0YyeWstTFYxNWlGTWk?oc=5",
-     "published": "2026-12-28T06:08+00:00",
-     "summary": "Anthropic Customers Plan to Spend More in 2027, Says Daniel Newman - Anthropic (NASDAQ:ANT) Benzinga"
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQzhwY3BzTjUySDFDbVh2Zm5aUk1BMjU2UTltSGh6T2VnYlRzT2RNMlVmbmJqcnhnbEhZNHdwMDNRMHQzd1JQQWREcnFGRzcxQ1pONWZLY2JzcTUzM21GcjdGcklyY3d3RUZHZS1wV2hYR1R5QVVvZ0hRQ3lhSUloOEF1VHViUXMwSHROelZwUk9GODZ4STVHMzVvS2U0YVQxdWJCbnYxX3Q5SEplRmc0Wm42X0lEc2lnRDd3Yk5n?oc=5",
+     "published": "2026-12-28T07:19+00:00",
+     "summary": "Meta, Anthropic And 3 Stocks To Watch Heading Into Monday Benzinga"
     },
     {
-     "title": "Anthropic CEO Dario Amodei says he uses Claude to make company decisions—here is how he does it",
-     "source": "Livemint",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmo2NHM0UGV6LWtnWDNodzB2RnFiQUEyQ0xQcUFsTTNJWVhjZTFlR2RsZmZuMmFKcG83MmYyUm94NlRMZWFDc29KWld1NXY3eUZyeG5FdTBRT3EydENFcWJQWDl0d1R5WFdoSk5rN1B0QmVBR2k1Y0xjcFpwbmJ0VGFmN0Vaa0YtSUI5UjVqUGpFbC1zQ1dwOEM2cEx4azdKbVNPYXpXTUNTTUdxZXRnYTd0VEo4QmVBMmYwd2FFcTJiSEszSE5LNkhQeU9fVXQwZ1BEckV0WTR1QlNJTVNwVUZjZG83YXVySkxLTll5YXZ1OGtkT0xCaGMzQdIBgAJBVV95cUxNX1l3UzY5TEpza3pVY25MaFVTVXg0UUtjMEVTcV8tbFNPVTQ5X2pnZUNsSWpxNWxrZlRzOXFSQlVXMnlCUEJXdV81Q3ZBdzd2cVpBWF9iLVRRejdtSzZVY3I5Q0stYlBMSmlyQTZod0RZSFk0OGxudFRGWFpJSGgwdjFnZXd2Y0FXWDFtRHlTY3dqOTQ4dHo3QmlhZXRVdWlSN0JjTWpLdUdvenFGaWhETGNIdnNYNXNOVml4anhUYXJINGpqbFJSY3otSWRzaTB3a1pLX2tYblpQMlVtd1hoeFg4ZFd6ZU9RMGVuZzRvRTZ3R195ZldTVlN2NnhhczAx?oc=5",
-     "published": "2026-12-28T06:06+00:00",
-     "summary": "Anthropic CEO Dario Amodei says he uses Claude to make company decisions—here is how he does it Livemint"
+     "title": "Claude vs ChatGPT: AI Users Are Divided Over the Best Model for 2027",
+     "source": "WinCentral",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3VFBkdHhlU1lJU3pLM0xaT2tvalNuTENpdWpCNnJZaXdHVG11alQ1QlZiZHl1R0JMajZzdHF1NXhDNWlLMnNHR3M3OHRkVjdrNFIyTXhxcVZua1dUVEFxX0IxS0VmUnlFLXl3aWJIYi1RTkJZdnZfQ293?oc=5",
+     "published": "2026-12-28T06:50+00:00",
+     "summary": "Claude vs ChatGPT: AI Users Are Divided Over the Best Model for 2027 WinCentral"
     },
     {
-     "title": "Developers Fight Back Against AI Big Tech's Ladder-Kicking",
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlgwekRXRG0ydTlQMUppWGhnaU51T3NXV19EOG4ySlRROUpvajdPaWhzbDhPNFQzWkpxN2htMjdUU3Z3VGlKSmg1T3R5YVVXVGNRSklmQ04yUkdyelIzYXpUeTdzYmVsZm5QYW1uYTBZaHNudTBFVi1ESmpobTJaeWNDTVZnRi1l?oc=5",
-     "published": "2026-12-28T06:03+00:00",
-     "summary": "Developers Fight Back Against AI Big Tech's Ladder-Kicking 조선일보"
-    },
-    {
-     "title": "OpenAI previews GPT-Ada for editable 3D animation",
-     "source": "Emergent",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mNEtFSU5VQ3BRMlhxc0R2SWprbjdQTHZCVTV3Q09jaGV6SUJIa2c4Y29GaWU3dGNhUnh3S2txN0RaNXZ3OFkzVDlFcWdUbXZxQnNVM2todkhsbU5FZEc3eUxFdThPaS1jeFJMcWVlYnlCWmZyaWpJTUtn?oc=5",
-     "published": "2026-12-28T05:28+00:00",
-     "summary": "OpenAI previews GPT-Ada for editable 3D animation Emergent"
-    },
-    {
-     "title": "OpenAI models crack toughest UK cyberattack test in just five hours without human help",
-     "source": "IOL",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeUZ0SHBFLWNCVGlvRWNmR21DU1ZxMWFETzQ3QnlrUm4xSk5ZWDR0OGo3VkhoZ0htZTZIVkR0S054cnRJWjk4QS1IcWgwc21rMExOMzRFMWpyeDczLWNkaDBIYnhpQUh6WER4NzE5LW9UQUdKNGQ2M3NDRzh1ckVWOFZWdGN4dy1MTFU2TDZFSWFPdEJiREQ2QmN0bkM2UExNMFR1NXJDLXJUQXVvbjZQT0xBZ0duQ1hlYTBPNmNfcXZ6c1U?oc=5",
-     "published": "2026-12-28T05:18+00:00",
-     "summary": "OpenAI models crack toughest UK cyberattack test in just five hours without human help IOL"
-    },
-    {
-     "title": "OpenAI introduces GPT-6.2 Cyber model for exploit detection",
-     "source": "ET Datacenters",
-     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPUkdWQUYyaGVBODdMczkwdmVDMGFZSUFmdUxnSUNQV0Y3cy1CNmNXWDAzclhDVkd2VlVQNTlnM3hZZ2hqT09MUk82c2NDM055SS1iS1FiTDFKcTRwZk1fZlBhQmRzd3VfOVlEcV83aWlVcy10Q3pldHV1cVM3TlhTZlhTczI4WWxBZnMwajU2VWxNYVBfQXQySWd5WlkzVFRYZDluemJxOGpwNFdmRjNBM0xpdHk0M3c5REVZbWFYdXpobjlxSkRCcm5lVGFKYnNmZHFOVWZCTnJuaGtYVU9DemE0WTB6aWxVSV9TZ0lua3ZpZDRzWWFKUDVGTk1rNFFMNFNwdzg3QkM0MjRmNmVycmIxT0tlZXZDVXfSAeMBQVVfeXFMUEU4NUxZc2tvaDJFT0ZsMFotOEU5RUhfOHpOWWlwTS1HQjYzdExIcFV1V29JY3FFSXYzcHBIekpsSVdtN21qSzdlY2NYdWtQeVNaTnpLT0otWlNwUHV1Sk1UeUgxbThObFBtdS0zTVRsQllGY0s0Rm5YNVQ1UWlFOVRJNmU5akRJeXF5d1ROSW5GNWNnTDFrRkpHZkFlaGE1cThmNUhUQ1hhMjRER2ZSbnpVOExUM2Fxc0VDOFFUbEFrYTJDckhENkYwYWpUZUNjNTNqdHNaTlVmLWFnakZqRGdfS0k?oc=5",
-     "published": "2026-12-28T05:17+00:00",
-     "summary": "OpenAI introduces GPT-6.2 Cyber model for exploit detection ET Datacenters"
+     "title": "Syndell Strengthens AI Development Services as an OpenAI and Claude Partner",
+     "source": "The Des Moines Register",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNnI1dWlhNTU4LVg5ZTBuYjlSNjMwMHFraXpMOUhMS0lYQl9zOF9HYlZCQmNTTVU0TGxfLXlzN2ppbzBpRGNDWTlRY2FxTGNnbUNEeFJpQm5jQTd6NGpFRUgwWmF3ajZqS0ZxZ1QxYXRRcmVRVkdUWG1oRFliNTN0bmlqZmd0d1pwYUo5YWtseTF4MEdXUU9SdFhRcXlaam1mcDBjTFp4ZWluUjV0XzlQWjVCSnZWc0x6VWJSUTNCR1JwQ1RXeFM3bFVWajJobUxzekRn?oc=5",
+     "published": "2026-12-28T06:36+00:00",
+     "summary": "Syndell Strengthens AI Development Services as an OpenAI and Claude Partner The Des Moines Register"
     }
    ],
    "failed_feeds": []
