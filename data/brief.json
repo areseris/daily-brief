@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-29",
  "weekday": "Tuesday",
- "generated_at_lisbon": "2026-12-29T06:23:00+00:00",
+ "generated_at_lisbon": "2026-12-29T08:20:14+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,8 +13,8 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,418.97</td><td class=\"n\"><span class=\"down\">-0.16%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,090.63</td><td class=\"n\"><span class=\"down\">-0.38%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,481.92</td><td class=\"n\"><span class=\"down\">-0.11%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,484.50</td><td class=\"n\"><span class=\"up\">+0.06%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,236.25</td><td class=\"n\"><span class=\"up\">+0.18%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,804.00</td><td class=\"n\"><span class=\"down\">-0.07%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0669</td><td class=\"n\"><span class=\"down\">-0.28%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-28 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 8–17°C, rain 0%, wind 9 km/h E (gusts 18). Sun 07:55–17:22.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 8–15°C, rain 8%, wind 14 km/h NW (gusts 26). Sun 07:55–17:23.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2026-12-31T18:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,418.97</td><td class=\"n\"><span class=\"down\">-0.16%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,090.63</td><td class=\"n\"><span class=\"down\">-0.38%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,481.92</td><td class=\"n\"><span class=\"down\">-0.11%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,481.50</td><td class=\"n\"><span class=\"up\">+0.02%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,217.50</td><td class=\"n\"><span class=\"up\">+0.12%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,774.00</td><td class=\"n\"><span class=\"down\">-0.13%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0679</td><td class=\"n\"><span class=\"down\">-0.18%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-28 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 8–17°C, rain 0%, wind 9 km/h E (gusts 18). Sun 07:55–17:22.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 8–15°C, rain 8%, wind 14 km/h NW (gusts 26). Sun 07:55–17:23.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2027-01-01T06:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
   "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-5.71%</span> $18.17 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qTnZiNThxU1V3VHVPRjI0X3B3RnlDdm9rUWhQZjB2X000aU50amt0QXZwd2QzRFNlLTlTaXJvV1RWMTc1ZTJET2p1TVI0dmc?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>RGTI</b> <span class=\"down\">-5.10%</span> $10.23 — <!--CAUSE:RGTI--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/why-investors-dumping-rigetti-computing-025211908.html\">Insider Monkey</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"down\">-5.01%</span> $8.72 — <!--CAUSE:QBTS--> <a href=\"https://www.trefis.com/stock/ionq/articles/638920/how-much-could-you-lose-in-ionq-stock-now/2026-12-28\">Trefis</a></div><div class=\"mv\"><b>ASML</b> <span class=\"up\">+4.28%</span> $1,402.11 — <!--CAUSE:ASML--> <a href=\"https://www.fool.com/investing/2026/12/28/why-asml-holding-stock-triumphed-today/\">Motley Fool</a></div>"
  },
  "watchlist": {
@@ -34,6 +34,12 @@
      "source": "Yahoo Finance Australia",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pdDdVRDhWd19xSk93UHZzYzIwNFBvUzIxelpUSmZ3Z1JVdjJWd0RQb0lxZ0hJUHJWUTVfeDRDcXE3a3hhYWRkZkZ5T2xaTnMwZGRUaUhrUDA5WFdNZDJBclRxTndlZw?oc=5",
      "published": "2026-12-28T08:17+00:00"
+    },
+    {
+     "title": "Options Whale Alert: $176K Bullish Short Put Opened on $ARQQ",
+     "source": "富途牛牛",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcURLVjR2TGw4RzFDOEg0NkZUazJ4VDBYZmJxU1ZOQUZQRU9sUC1tZ0dCZXJsOElhSnR1X0F2Qk9iZ0IwZjkzWEhwVW1RXzF2V2c0dGJqLWVhN1FQRXgxZS1VRlk5bGJRLVZLTjl0TzRCUlhKUTNmeHd6NDdWUHNIZ1lpejZxSUpOUnozR1puVFA3RjFIUnlxak5VWmd5SnRyVWc?oc=5",
+     "published": "2026-12-28T06:17+00:00"
     }
    ],
    "RGTI": [
@@ -190,46 +196,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "As notícias das 6h",
+     "title": "Eviction averted for 90-year-old Ilarina after public outcry",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/eviction-averted-for-90-year-old-ilarina-after-public-outcry/",
+     "published": "2026-12-29T08:15+00:00",
+     "summary": "Lisbon City Council has announced that it has found a solution to prevent the eviction of Ilarina Querub, a 90-year-old woman battling metastatic cancer whose plight sparked widespread public concern. The post Eviction…"
+    },
+    {
+     "title": "O aviso a Cuba que não conseguiu unanimidade europeia",
      "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2596/",
-     "published": "2026-12-29T06:13+00:00",
-     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
+     "link": "https://observador.pt/newsletters/360/um-ataque-que-foi-um-aviso-a-cuba-e-sem-o-consenso-da-europa-o-lider-do-campeonato-no-virar-do-ano-e-o-golo-que-sera-maior-que-a-champions/",
+     "published": "2026-12-29T08:15+00:00",
+     "summary": "Os Estados Unidos avisam que o ataque \"de precisão\" de segunda-feira pode ter sido apenas o primeiro. O regime cubano mantém-se em pé mas os EUA esperam ter fragilizado."
     },
     {
-     "title": "Três países muito originais que já desapareceram",
+     "title": "Polymarket. Contas apostaram no ataque a Cuba minutos antes",
      "source": "Observador",
-     "link": "https://observador.pt/programas/e-o-resto-e-historia/tres-paises-muito-originais-que-ja-desapareceram/",
-     "published": "2026-12-29T06:05+00:00",
-     "summary": "Desde a invenção da escrita e o começo da História, são infindáveis os países, ou Estados, ou reinos, que já desapareceram. Mas não viramos a cara a um bom desafio: escolher três que já cá não estão"
+     "link": "https://observador.pt/2026/12/29/contas-recem-criadas-na-polymarket-terao-apostado-em-ataque-dos-eua-a-cuba-antes-da-operacao-militar/",
+     "published": "2026-12-29T08:13+00:00",
+     "summary": "Várias contas criadas no site de apostas Polymarket apostaram que haveria um ataque militar dos EUA em Cuba, levantaram os ganhos e foram fechadas, denuncia uma empresa de análise deste setor."
     },
     {
-     "title": "Uma casa quentinha pode esconder riscos para a saúde",
+     "title": "8h. Dia de dérbi entre Benfica e Sporting na Luz",
      "source": "Observador",
-     "link": "https://observador.pt/programas/tratar-da-saude/uma-casa-quentinha-pode-esconder-riscos-para-a-saude/",
-     "published": "2026-12-29T06:02+00:00",
-     "summary": "No inverno, aquecer a casa não chega: é preciso renovar o ar e usar os equipamentos corretamente. Saiba como prevenir acidentes e proteger a saúde de toda a família."
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2622/",
+     "published": "2026-12-29T08:12+00:00",
+     "summary": "Uma partida importante para as contas do campeonato. Ontem o FC Porto venceu o Nacional por 3-1 e mantém a liderança. Ainda, PS suspende militância do antigo presidente de Espinho, Miguel Reis."
     },
     {
-     "title": "Daniela Melo sobre ataque a Cuba: “Marco Rubio é a pessoa essencial neste processo”",
-     "source": "Público",
-     "link": "https://www.publico.pt/2026/12/29/mundo/podcast/daniela-melo-ataque-cuba-marco-rubio-pessoa-essencial-neste-processo-2199630",
-     "published": "2026-12-29T05:30+00:00",
-     "summary": "Depois da Venezuela e do Irão, Trump atacou Cuba. Que estratégia está por trás desta política de força e até onde pode o Presidente norte-americano levar a sua intervenção?"
-    },
-    {
-     "title": "5h Greve na recolha do lixo em Lisboa até à próxima quinta-feira",
+     "title": "Chegada de migrantes em embarcações ao Reino Unido cai quase 40% em 2026",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/5h-greve-na-recolha-do-lixo-em-lisboa-ate-a-proxima-quinta-feira_a1_1788288",
-     "published": "2026-12-29T05:26+00:00",
-     "summary": ""
+     "link": "https://www.rtp.pt/noticias/mundo/chegada-de-migrantes-em-embarcacoes-ao-reino-unido-cai-quase-40-em-2026_n1788307",
+     "published": "2026-12-29T08:07+00:00",
+     "summary": "O número de migrantes que chegaram ao Reino Unido em embarcações diminuiu quase 40% em 2026, atingindo o nível mais baixo dos últimos cinco anos, segundo os dados oficiais mais recentes divulgados pelo Ministério do Int…"
     },
     {
-     "title": "Cartas ao director",
-     "source": "Público",
-     "link": "https://www.publico.pt/2026/12/29/opiniao/opiniao/cartas-director-2199626",
-     "published": "2026-12-29T05:20+00:00",
-     "summary": ""
+     "title": "Clínicas privadas em Moçambique proibidas de exigir caução para atender urgências",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/mundo/clinicas-privadas-em-mocambique-proibidas-de-exigir-caucao-para-atender-urgencias_n1788306",
+     "published": "2026-12-29T08:05+00:00",
+     "summary": "As clínicas privadas em Moçambique vão ser proibidas de exigir cauções ou pagamentos antecipados para prestar assistência imediata em situações de urgência, segundo um novo regulamento que estabelece multas e outras san…"
     }
    ],
    "failed_feeds": []
@@ -276,46 +282,46 @@
   "labs": {
    "items": [
     {
-     "title": "Tencent adapts Claude Code and Codex frameworks to control robots",
-     "source": "TechNode",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjN1NF9PRXdHQWluRjFLam5TQnR5YzhLRUt1S2VqTEdDY0M3UGd2SG0wbndCOURhWFBCLVpVRkNLWERNby1Gb1N2QkNzS0ctYmlJNTJWSlRJV0E4TmJKemR2TFZBeGhwQUpGVUludXRYOGZFd21BZzZHZW9oc0syYlFUdUZhODBVWFJhdlgweDRRQlJpTk5PMWtoc1JfWG8?oc=5",
-     "published": "2026-12-29T06:19+00:00",
-     "summary": "Tencent adapts Claude Code and Codex frameworks to control robots TechNode"
+     "title": "Claude Code GitHub Action：一个假的 [bot] 和一个 issue",
+     "source": "OrcaRouter",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUFoMktWNU8zY1k1NmNPaWhTVkF3MnR2aVZYb2JoblJTZ1FiWE95c1VRMDhpc3U5dTlZYU93UlhrTEhCeF94LTZrNjdteVVwaHUxRjRNS0NUS21IOXl6aVFqMHRtX3ZvMUE3dnR0VWk2NVdFZmFxRmJiZ1ZhUG5oT3J0b1lYdEoxRWhj?oc=5",
+     "published": "2026-12-29T08:15+00:00",
+     "summary": "Claude Code GitHub Action：一个假的 [bot] 和一个 issue OrcaRouter"
     },
     {
-     "title": "Former OpenAI, Anthropic researchers allege AI safety lapses in race to launch products",
-     "source": "ET Enterprise AI",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdzNlOGF0Mm5QZHM2dVJFUktDUzM4S0NrOUQzanNHVE1DVWVudDdHc1JHNi1YUzRkSDczUjB4OHNya0c1WTR3dTZVa0QyN051bWtyOTFDMnd4ZTNPRTRLS1ZMWWRUZDlZbzVPQU12MkZXclM4UW5QSTVQcWxKd1BkT01LQlNZNkZBWFRIZXlpSDY1UVR3by1IZDhkcWRBNGo1UUZURDJDZTB2MjYyZ253N2U3VzVUVzVHSklabU9sVG15QmhVVkRoTGQzb183QnBScWxlbklRdlZDMUx5U0ZxZUJyc3dmd19FRU1xNDNDQURiQdIB9wFBVV95cUxORVJ3bF9Ib3phMEI2b0xSWXBTT0FoR2ZaWXVOZWxxQVRuT3BiWjMtMWM1RF9VUnk0TzdXcUFqX2JIMkdQYTJKQzl1Y01INGVRalRRWE54TEVyb2tuMU1CRnkxY3drSk5KbDhtNzNIdDFlbUo0QmJFZzlaYkkzS0d3a1pIdEVPRFAtbTRyWFJNSGJJY20yeFlGek4zd2MtUjV4RWdvMkhMX1dqN0dqQUNzZlRVMkZ5ZWJkZVBpbkVjQ3NiZ1RhMmsyQ1VLZ3h6ejVNZTh2RGdvVFlYZjFUQmkzU3lOSjdzV3BQc0dHQjF0bDdoakF3MUNv?oc=5",
-     "published": "2026-12-29T06:07+00:00",
-     "summary": "Former OpenAI, Anthropic researchers allege AI safety lapses in race to launch products ET Enterprise AI"
+     "title": "ChatGPT Users Can Now Build and Preview iPhone Apps and Games on Their Handsets Using OpenAI’s Cloud Co...",
+     "source": "Gadgets 360",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeEM3a21iMUpaVXFxN0JlNl82SExfWUZFR1ItZWY2ZG9YcS1menNMTW5oSEdtWGNNUzhseDdaLXNZdjRmdG1zSFlWYXBpVktjS2FsOWhBZlNUNDlWSXdnTmFxWVBBM2JFTS1MeXNkNnpfQlZ6T3VFeFYxbUZBeDluUkNxRmhmUXFGRFdGZWcyYVZ4RTVDX29QNTd5ZldhMm1xU2l4Qm1kU0NLLTBMWDZWQtIBtgFBVV95cUxQZWtTNTNHNi02ZUtuc3RLRGtFbDFJWFNHUjY3X3hEWEtMNHkxYllrdnVQcnNobjF5ZGdybm5fdzVsZWZONkJ2NjdBeFlONlU1dHNud05mTlo0c0dvS3VpTlRSUGptRm1Md2l2Tl9DZTFlUHZwRERTbjhxVk13VVpySzQ1bEEwbXUwNlRXSHpoN2hBdGFCTFY1Y2xhOG5CWU5sU1JTVXUzS3RSQ3lUZlVUcEViLTZpUQ?oc=5",
+     "published": "2026-12-29T08:04+00:00",
+     "summary": "ChatGPT Users Can Now Build and Preview iPhone Apps and Games on Their Handsets Using OpenAI’s Cloud Co... Gadgets 360"
     },
     {
-     "title": "Anthropic Collected User Keyboard Data Without Consent in Claude App",
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnFtX250bkxkMXREek1TUnI5bXFfeTNZV2hDTy1GeWNYU1N3VmVJR0dscW5XaVdnOXpEZEpaSXpwVU40Z251dGpVN2htUm5oX3l4SlJzTUZUSmpoLTF6LW1NM0djTFRpMFFZSHRxQWROSjI3TkwwandfZlpiLXlUcHoxaGxfNHFE?oc=5",
-     "published": "2026-12-29T06:04+00:00",
-     "summary": "Anthropic Collected User Keyboard Data Without Consent in Claude App 조선일보"
+     "title": "KakaoTalk remains S.Korea’s most-used app in 2026 as ChatGPT breaks into top 10",
+     "source": "KED Global",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91ZnlEQWV0QjUwWHNKeHpYTW8tc2txREN2SEJtb0FIVE1YdmNxWUpDNG1vTlltZzJocTFKSVFEd0tWVl93ZDFCS1p4ZWk4RjhaeWlrOG1yb2pqMVprb3BfMzNEM0FCekd3VHVja1ZjQkUtT3YtNW1feEhn?oc=5",
+     "published": "2026-12-29T08:02+00:00",
+     "summary": "KakaoTalk remains S.Korea’s most-used app in 2026 as ChatGPT breaks into top 10 KED Global"
     },
     {
-     "title": "jyangballin claims a ProgramBench crown for GPT 6.3 Astra (max)",
-     "source": "Digg",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB1UGFnY0taSV9mNk4zbE9UckJfbVBBZHVXajdid3ZPNmJVbFdYMzU3Q0wtOEg2R0o0emV6MFMtS2lUUQ?oc=5",
-     "published": "2026-12-29T05:27+00:00",
-     "summary": "jyangballin claims a ProgramBench crown for GPT 6.3 Astra (max) Digg"
+     "title": "Anthropic apologizes for Claude app’s ‘spyware’ antics",
+     "source": "Techzine Global",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXE0bGppTkhUbVQ2SkctMEpzX2lwaXBiRWhHZC13YlhOSExZUlBnN25iNWtoeFowNk01RXJJVVBLQW1WdVk0Z1dfb3BqTVhrcTR2dnFLU1FoQ1BKMWlpUXl6RWNBZW9kWk5hck4zOVFUbUlQN0lrUlNYNGhjVDlSSkhYMEl6d3NWTHFSeXJVWkRhRFMwUlhfNFZIZDltWDY2SjJKWkZ0NDBvQ0hR?oc=5",
+     "published": "2026-12-29T08:00+00:00",
+     "summary": "Anthropic apologizes for Claude app’s ‘spyware’ antics Techzine Global"
     },
     {
-     "title": "OpenAI Codex lets you build and test iPhone apps through ChatGPT without a Mac: Here’s how",
-     "source": "Business Today",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeWNsX1hGNDh0SFppRGkweVFVcXUxbEI5SUNzbXRSR3FVallvLWdEX0o2ZHN4bzNrTGlqTXVUN05IdHJpVWNJODZQQklQajF5Tzl1ZE14cmZLRFJTYVFMeFJ2ckFpSTBiRF9WUzB0WlpUcEdabWdMeExCVFlucGNkVFl2ZHBCR2d4UFdnTFdtSWdpOGt5N0pBOUY5OVlKeHZoT2Z2SU5fakhPVmpLcGNESGthZFh0aWFDQk1JRWdVS2EtNllrUWpzeUdnRWNfcnVmeHR1SmRnOUxkS3N1X1Fza2EtdmpFNlptUEJDS2x30gHzAUFVX3lxTFBQYWlGcW9OdHBFbGNydUE4cXF2OWJhN3hpaTJLRWVQZFZjMGlqMFN0ZlVjTzhLVHdnOGg2V0FmNG5iU2ZweUU3bzhfRnl5cEE4eDNTTVdKOFlUa1dEcjhsTDNleVp2VThHT3kyaUNqbFhBVG1vWlZVZEtqdDV5eHV1T2w3aHEwaWVpalZydm5FR2lOaEpYbUFwb0I2SmRIM01ZVzVUSkdGR2lzenhaRHJ6a1ZfZTM4SlFoMV9PTWJSdnNrcnIwOUVkdUFyMXFjTHZXdEh0cDUybTBnc2RnT2EwUTlBSUJ3Sk5BVU9xZ1M1OWpYQQ?oc=5",
-     "published": "2026-12-29T05:22+00:00",
-     "summary": "OpenAI Codex lets you build and test iPhone apps through ChatGPT without a Mac: Here’s how Business Today"
+     "title": "Key facts: Anthropic reported over $33.24 billion revenue; states sue; joins Nasdaq 100",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYzEybFVhQXhLZzNUNENYZkZqN0JJUjViTThQci02YXZxUXB3ckF5QkF4a0hNWEF3dWxlaV9BaERmN1Q4WmN5R1ExelJKWFMwb21MWXlGZTg4b21PSlpxTTBGRHdGVjJJQ3VMWUN5cnJvOUJBUGZyME5DUEZlbU1TWjg1NUJ6TGgxbHJGX294N09walpHQllzSy13STZkMEQ5ZDlPeE9LX19XWlN0YWNjNHRtbWYxazVGNzVvMDJrVFVvb1FNdlIwY3RFbGFXNUxScm9QS0JKU24zVnJ0b3c?oc=5",
+     "published": "2026-12-29T08:00+00:00",
+     "summary": "Key facts: Anthropic reported over $33.24 billion revenue; states sue; joins Nasdaq 100 TradingView"
     },
     {
-     "title": "What Are ChatGPT Ads? How to Spot, Skip, and Manage Visual Ads in 2026",
-     "source": "Online Tech Tips",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uaGctOFhwdjdaZEFrNWtyVElRSlRaZkFNY2JBUjgwM1hETnJjaDNhdER2c2EyaWNRYjhyRGxSZHJLZ3ljUlZTUjhPWDFXRzk1ak9RdGhLaGk2MUFIMHF2MVBxQTI?oc=5",
-     "published": "2026-12-29T05:21+00:00",
-     "summary": "What Are ChatGPT Ads? How to Spot, Skip, and Manage Visual Ads in 2026 Online Tech Tips"
+     "title": "ChatGPT limits set to reset again: Don't waste a saved one",
+     "source": "Notebookcheck",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaF85QWJvTXcxQWFveEZydDY1U2VZVlkwR1NrNTBqaTZVXzEyY19kTThYdnlnbW1RYkg0TnRNMHRHS25CRnhLaTN4RUF2a25jb3lPcnV4cnB1WGg4ZkpxbmhyQkE4SDd2WHQwMktfT1ZITDIxU2Voak1wN05sbl91eXc5ZDF0MHYwa0gtc0loNkxTa1IzVHpxWkUyZllWYzUza2dRWA?oc=5",
+     "published": "2026-12-29T07:37+00:00",
+     "summary": "ChatGPT limits set to reset again: Don't waste a saved one Notebookcheck"
     }
    ],
    "failed_feeds": []
