@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-29",
  "weekday": "Tuesday",
- "generated_at_lisbon": "2026-12-29T11:34:57+00:00",
+ "generated_at_lisbon": "2026-12-29T13:45:40+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,9 +13,9 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,418.97</td><td class=\"n\"><span class=\"down\">-0.16%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,090.63</td><td class=\"n\"><span class=\"down\">-0.38%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,481.92</td><td class=\"n\"><span class=\"down\">-0.11%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,468.25</td><td class=\"n\"><span class=\"down\">-0.16%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,089.00</td><td class=\"n\"><span class=\"down\">-0.34%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,731.00</td><td class=\"n\"><span class=\"down\">-0.21%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0687</td><td class=\"n\"><span class=\"down\">-0.10%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-28 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 8–17°C, rain 0%, wind 9 km/h E (gusts 17). Sun 07:55–17:22.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 8–15°C, rain 5% (0.1 mm), wind 16 km/h NW (gusts 30). Sun 07:55–17:23.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2027-01-01T06:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
-  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-5.71%</span> $18.17 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qTnZiNThxU1V3VHVPRjI0X3B3RnlDdm9rUWhQZjB2X000aU50amt0QXZwd2QzRFNlLTlTaXJvV1RWMTc1ZTJET2p1TVI0dmc?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>RGTI</b> <span class=\"down\">-5.10%</span> $10.23 — <!--CAUSE:RGTI--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/why-investors-dumping-rigetti-computing-025211908.html\">Insider Monkey</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"down\">-5.01%</span> $8.72 — <!--CAUSE:QBTS--> <a href=\"https://www.trefis.com/stock/ionq/articles/638920/how-much-could-you-lose-in-ionq-stock-now/2026-12-28\">Trefis</a></div><div class=\"mv\"><b>ASML</b> <span class=\"up\">+4.28%</span> $1,402.11 — <!--CAUSE:ASML--> <a href=\"https://www.fool.com/investing/2026/12/28/why-asml-holding-stock-triumphed-today/\">Motley Fool</a></div>"
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,418.97</td><td class=\"n\"><span class=\"down\">-0.16%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,090.63</td><td class=\"n\"><span class=\"down\">-0.38%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,481.92</td><td class=\"n\"><span class=\"down\">-0.11%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,475.75</td><td class=\"n\"><span class=\"down\">-0.06%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,133.25</td><td class=\"n\"><span class=\"down\">-0.18%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,776.00</td><td class=\"n\"><span class=\"down\">-0.13%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0675</td><td class=\"n\"><span class=\"down\">-0.22%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-28 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 8–17°C, rain 0%, wind 7 km/h E (gusts 14). Sun 07:55–17:22.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 9–15°C, rain 5% (0.1 mm), wind 16 km/h NW (gusts 30). Sun 07:55–17:23.</div><div class=\"mv\"><b>IPMA Orange: Agitação Marítima</b> (2026-12-31T12:00:00 to 2027-01-01T09:00:00) Ondas de noroeste com 5 a 5,5 metros de altura significativa e período de 15 a 16 segundos, podendo atingir 10 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2026-12-31T12:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2027-01-01T09:00:00 to 2027-01-01T12:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
+  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-5.71%</span> $18.17 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0E2eW9CN3N0eGpIdGpvVGs3RGNsbWVKSF9obUhOaGRsU0ptekxudlRUeC1jZ0VOR0dKdWgxWXVDOVFlSm02aHZyR25UQ3lLR2VwdndVMF9XNGs4ZTM2YnBVZ0tLb1VZNVhGSFA0SkkwaHl2Unh1OGZLWG43TmhueXNFVU1LR2NQ?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>RGTI</b> <span class=\"down\">-5.10%</span> $10.23 — <!--CAUSE:RGTI--> <a href=\"https://finance.yahoo.com/technology/ai/articles/notchs-investment-help-ionq-expand-115300047.html\">Zacks</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"down\">-5.01%</span> $8.72 — <!--CAUSE:QBTS--> <a href=\"https://www.trefis.com/stock/ionq/articles/638920/how-much-could-you-lose-in-ionq-stock-now/2026-12-28\">Trefis</a></div><div class=\"mv\"><b>ASML</b> <span class=\"up\">+4.28%</span> $1,402.11 — <!--CAUSE:ASML--> <a href=\"https://finance.yahoo.com/technology/articles/trumps-chip-decision-exposes-bigger-120830091.html\">GuruFocus.com</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-28",
@@ -26,8 +26,8 @@
     {
      "title": "Arqit Quantum (ARQQ) Falls 5.7%, GF Score 58/100",
      "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qTnZiNThxU1V3VHVPRjI0X3B3RnlDdm9rUWhQZjB2X000aU50amt0QXZwd2QzRFNlLTlTaXJvV1RWMTc1ZTJET2p1TVI0dmc?oc=5",
-     "published": "2026-12-28T23:55+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0E2eW9CN3N0eGpIdGpvVGs3RGNsbWVKSF9obUhOaGRsU0ptekxudlRUeC1jZ0VOR0dKdWgxWXVDOVFlSm02aHZyR25UQ3lLR2VwdndVMF9XNGs4ZTM2YnBVZ0tLb1VZNVhGSFA0SkkwaHl2Unh1OGZLWG43TmhueXNFVU1LR2NQ?oc=5",
+     "published": "2026-12-29T00:00+00:00"
     },
     {
      "title": "ARQQ280121P00040000 interactive stock chart | ARQQ Jan 2028 40.000 put stock",
@@ -44,6 +44,12 @@
    ],
    "RGTI": [
     {
+     "title": "Can Notch's Investment Help IonQ Expand Its Quantum Reach in Utah?",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/technology/ai/articles/notchs-investment-help-ionq-expand-115300047.html",
+     "published": "2026-12-29T11:53+00:00"
+    },
+    {
      "title": "Why Investors Are Dumping Rigetti Computing (RGTI) Ahead of 2027",
      "source": "Insider Monkey",
      "link": "https://finance.yahoo.com/markets/stocks/articles/why-investors-dumping-rigetti-computing-025211908.html",
@@ -54,12 +60,6 @@
      "source": "Trefis",
      "link": "https://www.trefis.com/stock/ionq/articles/638920/how-much-could-you-lose-in-ionq-stock-now/2026-12-28",
      "published": "2026-12-28T13:26+00:00"
-    },
-    {
-     "title": "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy for 2027 and Beyond.",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/investing/2026/12/27/not-ionq-not-rigetti-this-is-the-quantum-stock-i-d-buy-for-2027-and-beyond/",
-     "published": "2026-12-28T02:20+00:00"
     }
    ],
    "QBTS": [
@@ -78,6 +78,12 @@
    ],
    "ASML": [
     {
+     "title": "Trump's Chip Decision Exposes a Bigger Risk Than Nvidia",
+     "source": "GuruFocus.com",
+     "link": "https://finance.yahoo.com/technology/articles/trumps-chip-decision-exposes-bigger-120830091.html",
+     "published": "2026-12-29T12:08+00:00"
+    },
+    {
      "title": "Why ASML Holding Stock Triumphed Today",
      "source": "Motley Fool",
      "link": "https://www.fool.com/investing/2026/12/28/why-asml-holding-stock-triumphed-today/",
@@ -88,12 +94,6 @@
      "source": "Stocktwits",
      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS",
      "published": "2026-12-29T00:19+00:00"
-    },
-    {
-     "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
-     "source": "Yahoo Finance Video",
-     "link": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html",
-     "published": "2026-12-28T22:50+00:00"
     }
    ]
   }
@@ -196,46 +196,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "EUA recomendam aos norte-americanos que reconsiderem viagens a Cuba",
+     "title": "Zelensky acusa Rússia de preparar novos ataques",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/eua-recomendam-aos-norte-americanos-que-reconsiderem-viagens-a-cuba_e1788298",
-     "published": "2026-12-29T11:30+00:00",
-     "summary": "O Conselho de Segurança da ONU vai reunir esta terça-feira de emergência para debater o ataque dos EUA a Cuba. Os Estados Unidos recomendam aos norte-americanos que reconsiderem viagens ao país. Acompanhamos aqui ao min…"
+     "link": "https://www.rtp.pt/noticias/mundo/zelensky-acusa-russia-de-preparar-novos-ataques_v1788374",
+     "published": "2026-12-29T13:41+00:00",
+     "summary": "O Presidente da Ucrânia refere que devem ocorrer logo depois da trégua prevista para os próximos dias."
     },
     {
-     "title": "Cuba. Portugal reagiu bem aos ataques dos EUA?",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/explicador/cuba-portugal-reagiu-bem-aos-ataques-dos-eua/",
-     "published": "2026-12-29T11:29+00:00",
-     "summary": "Francisco Assis (PS) e Tiago Moreira de Sá (Chega) concordam que Portugal teve uma posição esperada e consonante sobre a situação em Cuba. No entanto, discordam sobre a legalidade do ataque."
-    },
-    {
-     "title": "Porto. Greve deixa metro \"muito condicionado\" no Ano Novo",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/29/porto-metro-com-servico-muito-condicionado-na-passagem-de-ano-e-circulacao-apenas-na-linha-d-e-tronco-comum/",
-     "published": "2026-12-29T11:26+00:00",
-     "summary": "Greve dos maquinistas condiciona circulação a 31 de dezembro e 1 de janeiro. Linha D e tronco comum contam com serviço reduzido. PSP espera \"problemas de mobilidade acrescidos\" nos acessos à baixa."
-    },
-    {
-     "title": "2027 chega com frio, chuva e mar agitado",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/pais/2027-chega-com-frio-chuva-e-mar-agitado_n1788340",
-     "published": "2026-12-29T11:24+00:00",
-     "summary": "A chegada de 2027 deverá fazer-se com frio, possibilidade de chuva e mar agitado. As temperaturas vão descer na noite de passagem de ano, sobretudo no interior Norte e Centro, enquanto na Madeira são esperados aguaceiro…"
-    },
-    {
-     "title": "11h Foram registados 63 mil novos casos de cancro em 2023",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/11h-foram-registados-63-mil-novos-casos-de-cancro-em-2023_a1_1788342",
-     "published": "2026-12-29T11:22+00:00",
-     "summary": ""
-    },
-    {
-     "title": "International police swoop down on 161 fugitives in 17 countries, including Portugal",
+     "title": "Dakar Rally return set to boost southern Portugal’s economy",
      "source": "Portugal Resident",
-     "link": "https://www.portugalresident.com/international-police-swoop-down-on-161-fugitives-in-17-countries-including-portugal/",
-     "published": "2026-12-29T11:16+00:00",
-     "summary": "A total of 161 fugitives wanted for serious crimes have been arrested in an operation coordinated by Interpol involving 17 countries in Latin America, the Caribbean and Europe, including Portugal, The post International…"
+     "link": "https://www.portugalresident.com/dakar-rally-return-set-to-boost-southern-portugals-economy/",
+     "published": "2026-12-29T13:41+00:00",
+     "summary": "Twenty years after Portugal last hosted the start of the Dakar Rally, the world’s most prestigious off-road motorsport competition is returning to the country, bringing with it a major logistical The post Dakar Rally re…"
+    },
+    {
+     "title": "Albuquerque admite atraso na obra do novo hospital",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/29/albuquerque-admite-atraso-na-obra-do-novo-hospital-da-madeira-devido-a-acao-judicial/",
+     "published": "2026-12-29T13:40+00:00",
+     "summary": "Obra da 3.ª fase do novo hospital da região poderá registar atrasos devido à ação judicial apresentada por um dos grupos concorrentes, admite o presidente do Governo da Madeira."
+    },
+    {
+     "title": "172 contraordenações por depósito ilegal no Planalto Beirão",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/29/planalto-beirao-instaura-172-contraordenacoes-por-deposito-ilegal-de-residuos/",
+     "published": "2026-12-29T13:40+00:00",
+     "summary": "Em 2026, os 19 municípios do Planalto Beirão acumularam 172 contraordenações por depósito ilegal de resíduos. Associação de Municípios anuncia mais fiscais e uma nova app para recolha de volumosos."
+    },
+    {
+     "title": "Acusada de violência doméstica contra os filhos em Évora",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/29/evora-mp-acusa-mulher-de-violencia-domestica-agravada-contra-filhos-de-17-e-5-anos-durante-uma-decada/",
+     "published": "2026-12-29T13:39+00:00",
+     "summary": "Mulher, de 52 anos, está em prisão preventiva desde julho. O MP acusa-a de agredir repetidamente as crianças com cintos, cabos de vassoura e recipientes de vidro, entre 2016 e 2026."
+    },
+    {
+     "title": "Ataques em Moçambique fazem 42 mortos",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/mundo/ataques-em-mocambique-fazem-42-mortos_v1788369",
+     "published": "2026-12-29T13:38+00:00",
+     "summary": "Há ainda a informação de 34 pessoas decapitadas na província de Niassa, que faziam parte de uma comunidade cristã.<br />"
     }
    ],
    "failed_feeds": []
@@ -249,6 +249,20 @@
   "ai": {
    "items": [
     {
+     "title": "Claude’s office suite is a logical step toward workplace slopification",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+     "published": "2026-12-29T08:00-05:00",
+     "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? Bu…"
+    },
+    {
+     "title": "A guide to Congress’ big plans for Big Tech",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+     "published": "2026-12-29T08:00-05:00",
+     "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountabi…"
+    },
+    {
      "title": "Anthropic removes Claude feature that silently scanned your devices",
      "source": "The Verge AI",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
@@ -256,25 +270,11 @@
      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The un…"
     },
     {
-     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-     "published": "2026-12-28T10:13-05:00",
-     "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes…"
-    },
-    {
      "title": "2026 was the year that AI changed security forever",
      "source": "Ars Technica AI",
      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
      "published": "2026-12-28T13:00+00:00",
      "summary": "The good, the bad, and the hype of AI's role in today's security regimens."
-    },
-    {
-     "title": "I’m ready to hand my inbox over to AI",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-     "published": "2026-12-28T08:00-05:00",
-     "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a cho…"
     }
    ],
    "failed_feeds": []
@@ -282,46 +282,46 @@
   "labs": {
    "items": [
     {
-     "title": "Anthropic removes Claude feature that silently scanned your devices",
-     "source": "The Verge",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5",
-     "published": "2026-12-29T11:11+00:00",
-     "summary": "Anthropic removes Claude feature that silently scanned your devices The Verge"
+     "title": "Anthropic Removes Claude Desktop’s Undisclosed Device Scanner",
+     "source": "WeRSM",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tclEycENZMVlqcVpyMmFKWHhpWkhweUhjZlg1MnEzcTlZN08zSzAxZmlCcWNUWXk4XzRIdGY0UnNYUGs2WE9ZTU1wRkRRcVpRZ29CQ0pDbldRU3JFQzNHd2hZc1JrQTRmOGZJQmRlazJma2hG?oc=5",
+     "published": "2026-12-29T13:45+00:00",
+     "summary": "Anthropic Removes Claude Desktop’s Undisclosed Device Scanner WeRSM"
     },
     {
-     "title": "Claude Code Founder’s AI Solution to Long-Standing Legacy Code Maintenance Problem: The Harsh Reality That Derailed It",
+     "title": "Permanent Unemployment Risk for Humans: Anthropic Researcher Tao Lin’s Most Shocking AI-Driven Future Prediction",
      "source": "36Kr",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SRTZjVE1xTXdhTnJxLWdFNnpFeElXcUFlUWpUa045Q0ZCSGw1aVJ6WmlqTm96VzREQ2FWbF9oWnRjM3I0Mm9tcHd6VG1oMDFwRmlz?oc=5",
-     "published": "2026-12-29T11:01+00:00",
-     "summary": "Claude Code Founder’s AI Solution to Long-Standing Legacy Code Maintenance Problem: The Harsh Reality That Derailed It 36Kr"
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FZGFEVXdtclBFMzdpajR6OEJoSk8xMVQ3dHNMemR2MGRicmN2ZTd3aENqTjlfdG9fejA5TldiY0s5VkxOMnk5RTRocFFzclZQOXdN?oc=5",
+     "published": "2026-12-29T13:43+00:00",
+     "summary": "Permanent Unemployment Risk for Humans: Anthropic Researcher Tao Lin’s Most Shocking AI-Driven Future Prediction 36Kr"
     },
     {
-     "title": "A hidden scanner found in Claude’s desktop app raises questions about AI privacy",
-     "source": "Los Angeles Times",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNG8wYmxVWDZFTTdaanE3SW5hZHplcmRGRDVVSU1Ea0VGbnp4VC1NdEV0ZXh4LXRpMmM5QXl0ZkFOUFQ0V2I1YnowS0htS25tcHc4ejQxU01NSnZQeU5MMFR4clRPZGptWVA5Y2diLXFUaThvTjlBMzdXQzJ5Y09UaG93UjhXQVh5a1FGSFhOdl9qOWI4THRfdDducV92bUc3QlZ2Smk2QkpidG5xbmI4cTdWd2hKbmk5VHNUc3hDVlpXYzhIWEhYOQ?oc=5",
-     "published": "2026-12-29T11:00+00:00",
-     "summary": "A hidden scanner found in Claude’s desktop app raises questions about AI privacy Los Angeles Times"
+     "title": "Anthropic’s AI breakthrough could challenge Nvidia’s dominance in the chip market",
+     "source": "Plataforma Media",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXNCUE5pU3h0eFhELXRNS0ZmR1ROV29FTEhwZ3lMWjFnYXlrdlh2UDQ3NXE1a091eGZMSjZudHE4bmpNcVczcXdVTlpIVTNQTWVWNV9MdG5QQm1wOEJWdlpLVXdvd2x4Y1JTeG83RGx2ZjFoVG0yQUVXOXNqUG16XzNNS2JFVFRhSU5MajA3X3Q0MUZCbVluYXNGSEZRb3ZGZmFrNWZTb3B6OWVNajlld2RmWTI5emNTOGY4NkNwS0NGQUYz?oc=5",
+     "published": "2026-12-29T13:35+00:00",
+     "summary": "Anthropic’s AI breakthrough could challenge Nvidia’s dominance in the chip market Plataforma Media"
     },
     {
-     "title": "ChatGPT Users Can Now Test Live Preview Of Their iPhone Apps And Games, Taking Vibe Coding A Step Further",
-     "source": "ETV Bharat",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWi01dFNrTVdYelNoSFN4emRYMnNRS3NKSnRTUklLZDcyVDYtOUVRUEhBOW5VMjFCZkM0Q2ctV1dnTkhLYk5vV0hiV0pCUTAtUnFnOXRtemtGV0tMZXJyT3RvUWJscE11c2Vka0pNaXAtb211cHVobFpubzJjRmthcFBHNGlVNWxXandabkpkaGh1dEJSZDhWbkI4T2I5MGlPTVNiYTNGWUtiZkQtTFdROHZjWTdQcjU1Z1lQVktJUVBaOUdCS0VBYWY3RUhmd1lpbm9YSNIB2gFBVV95cUxOU1c4WUtNcF9CUnY1RW5sQlVWRlhxMXNleU1hMHJxb1hPN0ZYa0lHMTJNMmRZckZpTDloWGNzWmpLNHR2R0w2TDdueFQzem9PX0wxYkxVR0NBM0FYOGJ3bHFEekg0VTVjeU1qTGlVVGZ0SnFzalQwcmpXQ2lrZWtSMHoxbnFZaDRkdmxvM1kxZjJ3YnpiUFo0Z0J3cjNUcGRSQWpscGxFMjZUTnlZcGswemJsMXJqN2J5Z05kdGlmNlpFVVl0OGk4aXFDd2RNa2VFcURrQkttUy1sQQ?oc=5",
-     "published": "2026-12-29T10:59+00:00",
-     "summary": "ChatGPT Users Can Now Test Live Preview Of Their iPhone Apps And Games, Taking Vibe Coding A Step Further ETV Bharat"
+     "title": "ChatGPT Skydive Free Trial UAE & Saudi: How to Try It",
+     "source": "Tbreak UAE",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XR0N4VGgxbTY2UWpqTVZ5QmRRZ3dlODRCQldwZUdOVV9wc0FxZEtNa3BGTy16eUlwTVBnaUM5ZlNCbFg0XzJ0M09NaFJlZEtDSlJURkFDeTdxWmFfV2k2Z3dFMTV0NHZIZEJ6bWRJTzI?oc=5",
+     "published": "2026-12-29T13:00+00:00",
+     "summary": "ChatGPT Skydive Free Trial UAE & Saudi: How to Try It Tbreak UAE"
     },
     {
-     "title": "ChatGPT can now build iPhone apps from a text prompt and show you a live preview",
-     "source": "The Times of India",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWXgtLXBCdE1wX3FoT2RpU05OSlBWal9VaEtKNjd0TEpLRmRXZFRpb0hRWFVJaTdRNkdZcDNKX2ZCcU84TjdxU0R2N1NUdjRta1ppSVpfQUxmaVlhZ2M5UnZGVkNpMFk1b3RJZjRmTmRlMm5hbE52dGtXT2lPMHk1WE1MdW9WUzM1dGVEYUlSa0RrM29BdHJYWTZCOFJIWVpYaU9TeHI5SW94ZndZdkpSWk4xU2lXcnZmYzFqMzVtSEU3UThsNEdJVUVidWNfM2h1VlVYcFMwQ1c1ZlREQlhXUV8wYnJKRmtMZThCWmJlbHc3eWZIX1HSAfsBQVVfeXFMTVZ4b1hjaVRsR0hMY29zWkhkeHRNMTdyY2hhejlhRVg4ellMc2NST2E0QnRfNmNoQU1LWTJVQjBsQkRXczR5ZVEtaXBqaE9nR2RlcU9YS3A4aXNUZ0lVODRTOGV3b2Fzczl4ZjNHTlVQYi1oRG5tWng3c2hWZElfT0ViU1lRbEN2SkE2OV9mODE3ZlB0ZUtDeWZfSEI4SXpEaU5leUVleXFUUktYTE5QcjhST2YxUnlnMVZaa3VNVW8zZmRabjBleDd2MW5Tc2x0ZGdrYkhEc2dnOXhtSUtOemh3eEJMeUpXU1BIc01CRzcwdDhXaldxWDhiUkU?oc=5",
-     "published": "2026-12-29T10:55+00:00",
-     "summary": "ChatGPT can now build iPhone apps from a text prompt and show you a live preview The Times of India"
+     "title": "OpenAI Adds iPhone App Previews To Codex Cloud",
+     "source": "Arise News",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HMlRyaXRkRU9xdml2Q1BkX3hTTlFocEwzVzJYeExnN2NxOV9BWkxHX1R2a3F2WVdYaXJxZnQ4MXhWdkZTSF9pUDZLNFhfTzZEcE1lQWdNRmtpY3dkeGxqenV0RmZQeWp2bmFJM0ZFR0d4OVZ3dHh3?oc=5",
+     "published": "2026-12-29T12:50+00:00",
+     "summary": "OpenAI Adds iPhone App Previews To Codex Cloud Arise News"
     },
     {
-     "title": "ChatGPT Now Lets You Build iPhone Apps From Your Phone",
-     "source": "The Hans India",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMGJnOTB2UWU3aFYycERERkhzS2w0TEQtMHBmc05CNHJ1SW50ME1CRE15NnVpbTNoQmJZOURuTFI0Rk9PNExGN1p5cmlVLTFMa1BzZm9MZWhiWTUyWHNyN1FNNDFzYl9TaHNWOVd0S0VncmJEWVRQcWwteEwzaTBPVFpWSGhjVVNlc2t4LTdSX3NrM2E1ZUh4b0diTmfSAaIBQVVfeXFMTnptVmR1RnJZcGdvVWpSd2NadWFTT2hBOHdGdlNhaXowV2pvU01ZSWVLSTZXM0pOUDh1QkZXM2tkUU1pZm16Vm4wUHlMVHR2V3ZLRFlBR2lUS0dKSmJCRHJseDkycmJLZV9xNWRuX0UtWnJXUnBxLVE5d2lLN0RUVTZOeXpFZktVVU9DRy1SdXZCT1N4cVFFLWZpdUlDdGI4bW93?oc=5",
-     "published": "2026-12-29T10:29+00:00",
-     "summary": "ChatGPT Now Lets You Build iPhone Apps From Your Phone The Hans India"
+     "title": "What you’re missing without access to OpenAI’s GPT-Ada",
+     "source": "TechCentral",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwUlkzeVdjY1pwMDRhckhCVmZpSlp1MlNzY1RPMEtPVjVuRDM0WGtBaUpOZWs2MEUybWZORWFKWkM4MlJSWk9fYVBjQUR5SmllS3BiZ09nZUpYUC1EaWltLTBVdXdxVmNVam9DU3hXOTh5REk?oc=5",
+     "published": "2026-12-29T12:48+00:00",
+     "summary": "What you’re missing without access to OpenAI’s GPT-Ada TechCentral"
     }
    ],
    "failed_feeds": []
