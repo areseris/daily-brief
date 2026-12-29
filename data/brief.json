@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-29",
  "weekday": "Tuesday",
- "generated_at_lisbon": "2026-12-29T08:20:14+00:00",
+ "generated_at_lisbon": "2026-12-29T11:34:57+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,8 +13,8 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,418.97</td><td class=\"n\"><span class=\"down\">-0.16%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,090.63</td><td class=\"n\"><span class=\"down\">-0.38%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,481.92</td><td class=\"n\"><span class=\"down\">-0.11%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,481.50</td><td class=\"n\"><span class=\"up\">+0.02%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,217.50</td><td class=\"n\"><span class=\"up\">+0.12%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,774.00</td><td class=\"n\"><span class=\"down\">-0.13%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0679</td><td class=\"n\"><span class=\"down\">-0.18%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-28 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 8–17°C, rain 0%, wind 9 km/h E (gusts 18). Sun 07:55–17:22.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 8–15°C, rain 8%, wind 14 km/h NW (gusts 26). Sun 07:55–17:23.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2027-01-01T06:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,418.97</td><td class=\"n\"><span class=\"down\">-0.16%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,090.63</td><td class=\"n\"><span class=\"down\">-0.38%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,481.92</td><td class=\"n\"><span class=\"down\">-0.11%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,468.25</td><td class=\"n\"><span class=\"down\">-0.16%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,089.00</td><td class=\"n\"><span class=\"down\">-0.34%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,731.00</td><td class=\"n\"><span class=\"down\">-0.21%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0687</td><td class=\"n\"><span class=\"down\">-0.10%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-28 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 8–17°C, rain 0%, wind 9 km/h E (gusts 17). Sun 07:55–17:22.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 8–15°C, rain 5% (0.1 mm), wind 16 km/h NW (gusts 30). Sun 07:55–17:23.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2027-01-01T06:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
   "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-5.71%</span> $18.17 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qTnZiNThxU1V3VHVPRjI0X3B3RnlDdm9rUWhQZjB2X000aU50amt0QXZwd2QzRFNlLTlTaXJvV1RWMTc1ZTJET2p1TVI0dmc?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>RGTI</b> <span class=\"down\">-5.10%</span> $10.23 — <!--CAUSE:RGTI--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/why-investors-dumping-rigetti-computing-025211908.html\">Insider Monkey</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"down\">-5.01%</span> $8.72 — <!--CAUSE:QBTS--> <a href=\"https://www.trefis.com/stock/ionq/articles/638920/how-much-could-you-lose-in-ionq-stock-now/2026-12-28\">Trefis</a></div><div class=\"mv\"><b>ASML</b> <span class=\"up\">+4.28%</span> $1,402.11 — <!--CAUSE:ASML--> <a href=\"https://www.fool.com/investing/2026/12/28/why-asml-holding-stock-triumphed-today/\">Motley Fool</a></div>"
  },
  "watchlist": {
@@ -196,46 +196,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "Eviction averted for 90-year-old Ilarina after public outcry",
+     "title": "EUA recomendam aos norte-americanos que reconsiderem viagens a Cuba",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/mundo/eua-recomendam-aos-norte-americanos-que-reconsiderem-viagens-a-cuba_e1788298",
+     "published": "2026-12-29T11:30+00:00",
+     "summary": "O Conselho de Segurança da ONU vai reunir esta terça-feira de emergência para debater o ataque dos EUA a Cuba. Os Estados Unidos recomendam aos norte-americanos que reconsiderem viagens ao país. Acompanhamos aqui ao min…"
+    },
+    {
+     "title": "Cuba. Portugal reagiu bem aos ataques dos EUA?",
+     "source": "Observador",
+     "link": "https://observador.pt/programas/explicador/cuba-portugal-reagiu-bem-aos-ataques-dos-eua/",
+     "published": "2026-12-29T11:29+00:00",
+     "summary": "Francisco Assis (PS) e Tiago Moreira de Sá (Chega) concordam que Portugal teve uma posição esperada e consonante sobre a situação em Cuba. No entanto, discordam sobre a legalidade do ataque."
+    },
+    {
+     "title": "Porto. Greve deixa metro \"muito condicionado\" no Ano Novo",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/29/porto-metro-com-servico-muito-condicionado-na-passagem-de-ano-e-circulacao-apenas-na-linha-d-e-tronco-comum/",
+     "published": "2026-12-29T11:26+00:00",
+     "summary": "Greve dos maquinistas condiciona circulação a 31 de dezembro e 1 de janeiro. Linha D e tronco comum contam com serviço reduzido. PSP espera \"problemas de mobilidade acrescidos\" nos acessos à baixa."
+    },
+    {
+     "title": "2027 chega com frio, chuva e mar agitado",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/pais/2027-chega-com-frio-chuva-e-mar-agitado_n1788340",
+     "published": "2026-12-29T11:24+00:00",
+     "summary": "A chegada de 2027 deverá fazer-se com frio, possibilidade de chuva e mar agitado. As temperaturas vão descer na noite de passagem de ano, sobretudo no interior Norte e Centro, enquanto na Madeira são esperados aguaceiro…"
+    },
+    {
+     "title": "11h Foram registados 63 mil novos casos de cancro em 2023",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/11h-foram-registados-63-mil-novos-casos-de-cancro-em-2023_a1_1788342",
+     "published": "2026-12-29T11:22+00:00",
+     "summary": ""
+    },
+    {
+     "title": "International police swoop down on 161 fugitives in 17 countries, including Portugal",
      "source": "Portugal Resident",
-     "link": "https://www.portugalresident.com/eviction-averted-for-90-year-old-ilarina-after-public-outcry/",
-     "published": "2026-12-29T08:15+00:00",
-     "summary": "Lisbon City Council has announced that it has found a solution to prevent the eviction of Ilarina Querub, a 90-year-old woman battling metastatic cancer whose plight sparked widespread public concern. The post Eviction…"
-    },
-    {
-     "title": "O aviso a Cuba que não conseguiu unanimidade europeia",
-     "source": "Observador",
-     "link": "https://observador.pt/newsletters/360/um-ataque-que-foi-um-aviso-a-cuba-e-sem-o-consenso-da-europa-o-lider-do-campeonato-no-virar-do-ano-e-o-golo-que-sera-maior-que-a-champions/",
-     "published": "2026-12-29T08:15+00:00",
-     "summary": "Os Estados Unidos avisam que o ataque \"de precisão\" de segunda-feira pode ter sido apenas o primeiro. O regime cubano mantém-se em pé mas os EUA esperam ter fragilizado."
-    },
-    {
-     "title": "Polymarket. Contas apostaram no ataque a Cuba minutos antes",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/29/contas-recem-criadas-na-polymarket-terao-apostado-em-ataque-dos-eua-a-cuba-antes-da-operacao-militar/",
-     "published": "2026-12-29T08:13+00:00",
-     "summary": "Várias contas criadas no site de apostas Polymarket apostaram que haveria um ataque militar dos EUA em Cuba, levantaram os ganhos e foram fechadas, denuncia uma empresa de análise deste setor."
-    },
-    {
-     "title": "8h. Dia de dérbi entre Benfica e Sporting na Luz",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2622/",
-     "published": "2026-12-29T08:12+00:00",
-     "summary": "Uma partida importante para as contas do campeonato. Ontem o FC Porto venceu o Nacional por 3-1 e mantém a liderança. Ainda, PS suspende militância do antigo presidente de Espinho, Miguel Reis."
-    },
-    {
-     "title": "Chegada de migrantes em embarcações ao Reino Unido cai quase 40% em 2026",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/chegada-de-migrantes-em-embarcacoes-ao-reino-unido-cai-quase-40-em-2026_n1788307",
-     "published": "2026-12-29T08:07+00:00",
-     "summary": "O número de migrantes que chegaram ao Reino Unido em embarcações diminuiu quase 40% em 2026, atingindo o nível mais baixo dos últimos cinco anos, segundo os dados oficiais mais recentes divulgados pelo Ministério do Int…"
-    },
-    {
-     "title": "Clínicas privadas em Moçambique proibidas de exigir caução para atender urgências",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/clinicas-privadas-em-mocambique-proibidas-de-exigir-caucao-para-atender-urgencias_n1788306",
-     "published": "2026-12-29T08:05+00:00",
-     "summary": "As clínicas privadas em Moçambique vão ser proibidas de exigir cauções ou pagamentos antecipados para prestar assistência imediata em situações de urgência, segundo um novo regulamento que estabelece multas e outras san…"
+     "link": "https://www.portugalresident.com/international-police-swoop-down-on-161-fugitives-in-17-countries-including-portugal/",
+     "published": "2026-12-29T11:16+00:00",
+     "summary": "A total of 161 fugitives wanted for serious crimes have been arrested in an operation coordinated by Interpol involving 17 countries in Latin America, the Caribbean and Europe, including Portugal, The post International…"
     }
    ],
    "failed_feeds": []
@@ -248,6 +248,13 @@
   },
   "ai": {
    "items": [
+    {
+     "title": "Anthropic removes Claude feature that silently scanned your devices",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "published": "2026-12-29T06:11-05:00",
+     "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The un…"
+    },
     {
      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
      "source": "The Verge AI",
@@ -268,13 +275,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
      "published": "2026-12-28T08:00-05:00",
      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a cho…"
-    },
-    {
-     "title": "The year AI broke our faith in the written world",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-     "published": "2026-12-28T07:30-05:00",
-     "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been…"
     }
    ],
    "failed_feeds": []
@@ -282,46 +282,46 @@
   "labs": {
    "items": [
     {
-     "title": "Claude Code GitHub Action：一个假的 [bot] 和一个 issue",
-     "source": "OrcaRouter",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUFoMktWNU8zY1k1NmNPaWhTVkF3MnR2aVZYb2JoblJTZ1FiWE95c1VRMDhpc3U5dTlZYU93UlhrTEhCeF94LTZrNjdteVVwaHUxRjRNS0NUS21IOXl6aVFqMHRtX3ZvMUE3dnR0VWk2NVdFZmFxRmJiZ1ZhUG5oT3J0b1lYdEoxRWhj?oc=5",
-     "published": "2026-12-29T08:15+00:00",
-     "summary": "Claude Code GitHub Action：一个假的 [bot] 和一个 issue OrcaRouter"
+     "title": "Anthropic removes Claude feature that silently scanned your devices",
+     "source": "The Verge",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5",
+     "published": "2026-12-29T11:11+00:00",
+     "summary": "Anthropic removes Claude feature that silently scanned your devices The Verge"
     },
     {
-     "title": "ChatGPT Users Can Now Build and Preview iPhone Apps and Games on Their Handsets Using OpenAI’s Cloud Co...",
-     "source": "Gadgets 360",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeEM3a21iMUpaVXFxN0JlNl82SExfWUZFR1ItZWY2ZG9YcS1menNMTW5oSEdtWGNNUzhseDdaLXNZdjRmdG1zSFlWYXBpVktjS2FsOWhBZlNUNDlWSXdnTmFxWVBBM2JFTS1MeXNkNnpfQlZ6T3VFeFYxbUZBeDluUkNxRmhmUXFGRFdGZWcyYVZ4RTVDX29QNTd5ZldhMm1xU2l4Qm1kU0NLLTBMWDZWQtIBtgFBVV95cUxQZWtTNTNHNi02ZUtuc3RLRGtFbDFJWFNHUjY3X3hEWEtMNHkxYllrdnVQcnNobjF5ZGdybm5fdzVsZWZONkJ2NjdBeFlONlU1dHNud05mTlo0c0dvS3VpTlRSUGptRm1Md2l2Tl9DZTFlUHZwRERTbjhxVk13VVpySzQ1bEEwbXUwNlRXSHpoN2hBdGFCTFY1Y2xhOG5CWU5sU1JTVXUzS3RSQ3lUZlVUcEViLTZpUQ?oc=5",
-     "published": "2026-12-29T08:04+00:00",
-     "summary": "ChatGPT Users Can Now Build and Preview iPhone Apps and Games on Their Handsets Using OpenAI’s Cloud Co... Gadgets 360"
+     "title": "Claude Code Founder’s AI Solution to Long-Standing Legacy Code Maintenance Problem: The Harsh Reality That Derailed It",
+     "source": "36Kr",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SRTZjVE1xTXdhTnJxLWdFNnpFeElXcUFlUWpUa045Q0ZCSGw1aVJ6WmlqTm96VzREQ2FWbF9oWnRjM3I0Mm9tcHd6VG1oMDFwRmlz?oc=5",
+     "published": "2026-12-29T11:01+00:00",
+     "summary": "Claude Code Founder’s AI Solution to Long-Standing Legacy Code Maintenance Problem: The Harsh Reality That Derailed It 36Kr"
     },
     {
-     "title": "KakaoTalk remains S.Korea’s most-used app in 2026 as ChatGPT breaks into top 10",
-     "source": "KED Global",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91ZnlEQWV0QjUwWHNKeHpYTW8tc2txREN2SEJtb0FIVE1YdmNxWUpDNG1vTlltZzJocTFKSVFEd0tWVl93ZDFCS1p4ZWk4RjhaeWlrOG1yb2pqMVprb3BfMzNEM0FCekd3VHVja1ZjQkUtT3YtNW1feEhn?oc=5",
-     "published": "2026-12-29T08:02+00:00",
-     "summary": "KakaoTalk remains S.Korea’s most-used app in 2026 as ChatGPT breaks into top 10 KED Global"
+     "title": "A hidden scanner found in Claude’s desktop app raises questions about AI privacy",
+     "source": "Los Angeles Times",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNG8wYmxVWDZFTTdaanE3SW5hZHplcmRGRDVVSU1Ea0VGbnp4VC1NdEV0ZXh4LXRpMmM5QXl0ZkFOUFQ0V2I1YnowS0htS25tcHc4ejQxU01NSnZQeU5MMFR4clRPZGptWVA5Y2diLXFUaThvTjlBMzdXQzJ5Y09UaG93UjhXQVh5a1FGSFhOdl9qOWI4THRfdDducV92bUc3QlZ2Smk2QkpidG5xbmI4cTdWd2hKbmk5VHNUc3hDVlpXYzhIWEhYOQ?oc=5",
+     "published": "2026-12-29T11:00+00:00",
+     "summary": "A hidden scanner found in Claude’s desktop app raises questions about AI privacy Los Angeles Times"
     },
     {
-     "title": "Anthropic apologizes for Claude app’s ‘spyware’ antics",
-     "source": "Techzine Global",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXE0bGppTkhUbVQ2SkctMEpzX2lwaXBiRWhHZC13YlhOSExZUlBnN25iNWtoeFowNk01RXJJVVBLQW1WdVk0Z1dfb3BqTVhrcTR2dnFLU1FoQ1BKMWlpUXl6RWNBZW9kWk5hck4zOVFUbUlQN0lrUlNYNGhjVDlSSkhYMEl6d3NWTHFSeXJVWkRhRFMwUlhfNFZIZDltWDY2SjJKWkZ0NDBvQ0hR?oc=5",
-     "published": "2026-12-29T08:00+00:00",
-     "summary": "Anthropic apologizes for Claude app’s ‘spyware’ antics Techzine Global"
+     "title": "ChatGPT Users Can Now Test Live Preview Of Their iPhone Apps And Games, Taking Vibe Coding A Step Further",
+     "source": "ETV Bharat",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWi01dFNrTVdYelNoSFN4emRYMnNRS3NKSnRTUklLZDcyVDYtOUVRUEhBOW5VMjFCZkM0Q2ctV1dnTkhLYk5vV0hiV0pCUTAtUnFnOXRtemtGV0tMZXJyT3RvUWJscE11c2Vka0pNaXAtb211cHVobFpubzJjRmthcFBHNGlVNWxXandabkpkaGh1dEJSZDhWbkI4T2I5MGlPTVNiYTNGWUtiZkQtTFdROHZjWTdQcjU1Z1lQVktJUVBaOUdCS0VBYWY3RUhmd1lpbm9YSNIB2gFBVV95cUxOU1c4WUtNcF9CUnY1RW5sQlVWRlhxMXNleU1hMHJxb1hPN0ZYa0lHMTJNMmRZckZpTDloWGNzWmpLNHR2R0w2TDdueFQzem9PX0wxYkxVR0NBM0FYOGJ3bHFEekg0VTVjeU1qTGlVVGZ0SnFzalQwcmpXQ2lrZWtSMHoxbnFZaDRkdmxvM1kxZjJ3YnpiUFo0Z0J3cjNUcGRSQWpscGxFMjZUTnlZcGswemJsMXJqN2J5Z05kdGlmNlpFVVl0OGk4aXFDd2RNa2VFcURrQkttUy1sQQ?oc=5",
+     "published": "2026-12-29T10:59+00:00",
+     "summary": "ChatGPT Users Can Now Test Live Preview Of Their iPhone Apps And Games, Taking Vibe Coding A Step Further ETV Bharat"
     },
     {
-     "title": "Key facts: Anthropic reported over $33.24 billion revenue; states sue; joins Nasdaq 100",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYzEybFVhQXhLZzNUNENYZkZqN0JJUjViTThQci02YXZxUXB3ckF5QkF4a0hNWEF3dWxlaV9BaERmN1Q4WmN5R1ExelJKWFMwb21MWXlGZTg4b21PSlpxTTBGRHdGVjJJQ3VMWUN5cnJvOUJBUGZyME5DUEZlbU1TWjg1NUJ6TGgxbHJGX294N09walpHQllzSy13STZkMEQ5ZDlPeE9LX19XWlN0YWNjNHRtbWYxazVGNzVvMDJrVFVvb1FNdlIwY3RFbGFXNUxScm9QS0JKU24zVnJ0b3c?oc=5",
-     "published": "2026-12-29T08:00+00:00",
-     "summary": "Key facts: Anthropic reported over $33.24 billion revenue; states sue; joins Nasdaq 100 TradingView"
+     "title": "ChatGPT can now build iPhone apps from a text prompt and show you a live preview",
+     "source": "The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWXgtLXBCdE1wX3FoT2RpU05OSlBWal9VaEtKNjd0TEpLRmRXZFRpb0hRWFVJaTdRNkdZcDNKX2ZCcU84TjdxU0R2N1NUdjRta1ppSVpfQUxmaVlhZ2M5UnZGVkNpMFk1b3RJZjRmTmRlMm5hbE52dGtXT2lPMHk1WE1MdW9WUzM1dGVEYUlSa0RrM29BdHJYWTZCOFJIWVpYaU9TeHI5SW94ZndZdkpSWk4xU2lXcnZmYzFqMzVtSEU3UThsNEdJVUVidWNfM2h1VlVYcFMwQ1c1ZlREQlhXUV8wYnJKRmtMZThCWmJlbHc3eWZIX1HSAfsBQVVfeXFMTVZ4b1hjaVRsR0hMY29zWkhkeHRNMTdyY2hhejlhRVg4ellMc2NST2E0QnRfNmNoQU1LWTJVQjBsQkRXczR5ZVEtaXBqaE9nR2RlcU9YS3A4aXNUZ0lVODRTOGV3b2Fzczl4ZjNHTlVQYi1oRG5tWng3c2hWZElfT0ViU1lRbEN2SkE2OV9mODE3ZlB0ZUtDeWZfSEI4SXpEaU5leUVleXFUUktYTE5QcjhST2YxUnlnMVZaa3VNVW8zZmRabjBleDd2MW5Tc2x0ZGdrYkhEc2dnOXhtSUtOemh3eEJMeUpXU1BIc01CRzcwdDhXaldxWDhiUkU?oc=5",
+     "published": "2026-12-29T10:55+00:00",
+     "summary": "ChatGPT can now build iPhone apps from a text prompt and show you a live preview The Times of India"
     },
     {
-     "title": "ChatGPT limits set to reset again: Don't waste a saved one",
-     "source": "Notebookcheck",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaF85QWJvTXcxQWFveEZydDY1U2VZVlkwR1NrNTBqaTZVXzEyY19kTThYdnlnbW1RYkg0TnRNMHRHS25CRnhLaTN4RUF2a25jb3lPcnV4cnB1WGg4ZkpxbmhyQkE4SDd2WHQwMktfT1ZITDIxU2Voak1wN05sbl91eXc5ZDF0MHYwa0gtc0loNkxTa1IzVHpxWkUyZllWYzUza2dRWA?oc=5",
-     "published": "2026-12-29T07:37+00:00",
-     "summary": "ChatGPT limits set to reset again: Don't waste a saved one Notebookcheck"
+     "title": "ChatGPT Now Lets You Build iPhone Apps From Your Phone",
+     "source": "The Hans India",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMGJnOTB2UWU3aFYycERERkhzS2w0TEQtMHBmc05CNHJ1SW50ME1CRE15NnVpbTNoQmJZOURuTFI0Rk9PNExGN1p5cmlVLTFMa1BzZm9MZWhiWTUyWHNyN1FNNDFzYl9TaHNWOVd0S0VncmJEWVRQcWwteEwzaTBPVFpWSGhjVVNlc2t4LTdSX3NrM2E1ZUh4b0diTmfSAaIBQVVfeXFMTnptVmR1RnJZcGdvVWpSd2NadWFTT2hBOHdGdlNhaXowV2pvU01ZSWVLSTZXM0pOUDh1QkZXM2tkUU1pZm16Vm4wUHlMVHR2V3ZLRFlBR2lUS0dKSmJCRHJseDkycmJLZV9xNWRuX0UtWnJXUnBxLVE5d2lLN0RUVTZOeXpFZktVVU9DRy1SdXZCT1N4cVFFLWZpdUlDdGI4bW93?oc=5",
+     "published": "2026-12-29T10:29+00:00",
+     "summary": "ChatGPT Now Lets You Build iPhone Apps From Your Phone The Hans India"
     }
    ],
    "failed_feeds": []
