@@ -1,76 +1,93 @@
 {
- "brief_date": "2026-12-28",
- "weekday": "Monday",
- "generated_at_lisbon": "2026-12-28T14:37:02+00:00",
- "blocks_failed": [
-  "markets",
-  "watchlist"
- ],
+ "brief_date": "2026-12-29",
+ "weekday": "Tuesday",
+ "generated_at_lisbon": "2026-12-29T06:23:00+00:00",
+ "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
-  "housing": true,
-  "immigration_tax": true,
+  "housing": false,
+  "immigration_tax": false,
   "ai": true,
   "labs": true,
   "software": true
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "",
-  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 8–17°C, rain 0%, wind 13 km/h NE (gusts 24). Sun 07:55–17:21.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 8–16°C, rain 0%, wind 9 km/h SE (gusts 19). Sun 07:55–17:22.</div><div class=\"mv muted\">No active IPMA warnings for Lisboa district.</div>",
-  "movers": ""
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,418.97</td><td class=\"n\"><span class=\"down\">-0.16%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">25,090.63</td><td class=\"n\"><span class=\"down\">-0.38%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,481.92</td><td class=\"n\"><span class=\"down\">-0.11%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,484.50</td><td class=\"n\"><span class=\"up\">+0.06%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,236.25</td><td class=\"n\"><span class=\"up\">+0.18%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,804.00</td><td class=\"n\"><span class=\"down\">-0.07%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0669</td><td class=\"n\"><span class=\"down\">-0.28%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-28 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 8–17°C, rain 0%, wind 9 km/h E (gusts 18). Sun 07:55–17:22.</div><div class=\"mv\"><b>Tomorrow</b>: Fog, 8–15°C, rain 8%, wind 14 km/h NW (gusts 26). Sun 07:55–17:23.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2026-12-31T18:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
+  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"down\">-5.71%</span> $18.17 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qTnZiNThxU1V3VHVPRjI0X3B3RnlDdm9rUWhQZjB2X000aU50amt0QXZwd2QzRFNlLTlTaXJvV1RWMTc1ZTJET2p1TVI0dmc?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>RGTI</b> <span class=\"down\">-5.10%</span> $10.23 — <!--CAUSE:RGTI--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/why-investors-dumping-rigetti-computing-025211908.html\">Insider Monkey</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"down\">-5.01%</span> $8.72 — <!--CAUSE:QBTS--> <a href=\"https://www.trefis.com/stock/ionq/articles/638920/how-much-could-you-lose-in-ionq-stock-now/2026-12-28\">Trefis</a></div><div class=\"mv\"><b>ASML</b> <span class=\"up\">+4.28%</span> $1,402.11 — <!--CAUSE:ASML--> <a href=\"https://www.fool.com/investing/2026/12/28/why-asml-holding-stock-triumphed-today/\">Motley Fool</a></div>"
  },
  "watchlist": {
-  "session_date": null,
+  "session_date": "2026-12-28",
   "threshold_pct": 4.0,
   "no_movers": false,
   "mover_headlines": {
-   "GEMI": [
-    {
-     "title": "Gemini CEO Tyler Winklevoss Says Zcash 'Is Not A Lighthouse,' Rejects Public-Good Case For Grants Committee",
-     "source": "Stocktwits",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaV9sRTVZSzFzVjFjYkpDbHhVc0VselpYOHhtZFlQQ2pXZGFpRmlKdlhPZ0lMMlMxMmJfd3ExTVhpUzBPVkEtYmMxd3loU3ZCUHI3Z3p5RHpfeG5SdndpM2VRWHRta3ByWlhMenZTLXNrdEdLMEtVRWN3Nk96MnViUUplck1OTTIwQnp3M1llYlRsSGVsVHVKRGpaSENyMXNQZzh4dUNaZFpSckxXbW5GRm5kZ3kzbk1rQkV3azl5dnhtdTV4MWdxUkJxQ0RBSTNoektnVUFlZklUZGRpWDVZ?oc=5",
-     "published": "2026-12-27T14:40+00:00"
-    }
-   ],
    "ARQQ": [
+    {
+     "title": "Arqit Quantum (ARQQ) Falls 5.7%, GF Score 58/100",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qTnZiNThxU1V3VHVPRjI0X3B3RnlDdm9rUWhQZjB2X000aU50amt0QXZwd2QzRFNlLTlTaXJvV1RWMTc1ZTJET2p1TVI0dmc?oc=5",
+     "published": "2026-12-28T23:55+00:00"
+    },
     {
      "title": "ARQQ280121P00040000 interactive stock chart | ARQQ Jan 2028 40.000 put stock",
      "source": "Yahoo Finance Australia",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pdDdVRDhWd19xSk93UHZzYzIwNFBvUzIxelpUSmZ3Z1JVdjJWd0RQb0lxZ0hJUHJWUTVfeDRDcXE3a3hhYWRkZkZ5T2xaTnMwZGRUaUhrUDA5WFdNZDJBclRxTndlZw?oc=5",
      "published": "2026-12-28T08:17+00:00"
-    },
-    {
-     "title": "ARQQ Jan 2029 30.000 put (ARQQ290119P00030000) stock price, news, quote and history",
-     "source": "Yahoo Finance Australia",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01RzFERkZDaWFvQzlyY1JrcHB2MVBrYlN1MnJlT1dHTUk1RW0td3hFNUU5c3p2bVFwdjhRRjB2Zk9tV2dSa3RjZng4Y21nakYxS2N5UC1YMDQ0dEZuTi1udm1admtOQQ?oc=5",
-     "published": "2026-12-27T01:22+00:00"
-    },
-    {
-     "title": "ARQQ Breaks Below $18.00 Support",
-     "source": "Stock Traders Daily",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdHVudWlaWTdNclpET3RhYWFyUzRzQUZDWW9EQnhmZnllWnlhRWd6MFdkYVZjVHBycmJfOW9JYzhWbFNqWXRSaHpCSy1kRHRSWkRLbjJhOEpPdm5kMnhMYTN5MWNyam1KMzFfTlFfMDhMWUtEeW9DeDF4M19NYk1WLWZPOTRfeGp6X0JobHBFY1FwLWVTVW9mZ3d3MFYxa2xWNmZQeE13Ny1DeTRoX2RWanZkNjlUUUxiVnNqRllBbWF4RlZraVBNLUo5OA?oc=5",
-     "published": "2026-12-26T17:20+00:00"
     }
    ],
-   "IBIT": [
+   "RGTI": [
     {
-     "title": "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade",
+     "title": "Why Investors Are Dumping Rigetti Computing (RGTI) Ahead of 2027",
+     "source": "Insider Monkey",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/why-investors-dumping-rigetti-computing-025211908.html",
+     "published": "2026-12-29T02:52+00:00"
+    },
+    {
+     "title": "How Much Could You Lose In IonQ Stock Now?",
+     "source": "Trefis",
+     "link": "https://www.trefis.com/stock/ionq/articles/638920/how-much-could-you-lose-in-ionq-stock-now/2026-12-28",
+     "published": "2026-12-28T13:26+00:00"
+    },
+    {
+     "title": "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy for 2027 and Beyond.",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/27/not-ionq-not-rigetti-this-is-the-quantum-stock-i-d-buy-for-2027-and-beyond/",
+     "published": "2026-12-28T02:20+00:00"
+    }
+   ],
+   "QBTS": [
+    {
+     "title": "How Much Could You Lose In IonQ Stock Now?",
+     "source": "Trefis",
+     "link": "https://www.trefis.com/stock/ionq/articles/638920/how-much-could-you-lose-in-ionq-stock-now/2026-12-28",
+     "published": "2026-12-28T13:26+00:00"
+    },
+    {
+     "title": "Here's How International Collabs Drive QBTS's Global Expansion in 2026",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/technology/ai/articles/heres-international-collabs-drive-qbtss-131500286.html",
+     "published": "2026-12-28T13:15+00:00"
+    }
+   ],
+   "ASML": [
+    {
+     "title": "Why ASML Holding Stock Triumphed Today",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/28/why-asml-holding-stock-triumphed-today/",
+     "published": "2026-12-29T00:55+00:00"
+    },
+    {
+     "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
      "source": "Stocktwits",
-     "link": "https://stocktwits.com/news-articles/markets/equity/asst-mstr-ibit-short-interest-december-jumps-bitcoin-rally/cNdMJZaRaBz",
-     "published": "2026-12-28T04:41+00:00"
+     "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS",
+     "published": "2026-12-29T00:19+00:00"
     },
     {
-     "title": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/",
-     "published": "2026-12-27T22:07+00:00"
-    },
-    {
-     "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/",
-     "published": "2026-12-26T22:16+00:00"
+     "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+     "source": "Yahoo Finance Video",
+     "link": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html",
+     "published": "2026-12-28T22:50+00:00"
     }
    ]
   }
@@ -127,13 +144,6 @@
    "amount_is_last": true
   },
   {
-   "ticker": "MU",
-   "ex_date": "2026-12-28",
-   "pay_date": "2027-01-13",
-   "amount": 0.15,
-   "amount_is_last": true
-  },
-  {
    "ticker": "STLD",
    "ex_date": "2026-12-31",
    "pay_date": "2027-01-08",
@@ -167,152 +177,78 @@
    "pay_date": "2027-01-25",
    "amount": 0.5,
    "amount_is_last": true
+  },
+  {
+   "ticker": "GEV",
+   "ex_date": "2027-01-12",
+   "pay_date": "2027-02-09",
+   "amount": 0.5,
+   "amount_is_last": true
   }
  ],
  "news": {
   "pt_news": {
    "items": [
     {
-     "title": "Small Portuguese town to host record-breaking 500km ultra trail",
-     "source": "Portugal Resident",
-     "link": "https://www.portugalresident.com/small-portuguese-town-to-host-record-breaking-500km-ultra-trail/",
-     "published": "2026-12-28T14:36+00:00",
-     "summary": "The small town of Ansião, in the Leiria district, is preparing to host Portugal’s longest-ever single-stage trail running race, challenging athletes to cover 500 kilometres of rugged terrain with nearly The post Small P…"
-    },
-    {
-     "title": "MAI: números da sinistralidade são \"dramaticamente elevados\"",
+     "title": "As notícias das 6h",
      "source": "Observador",
-     "link": "https://observador.pt/2026/12/28/ministro-da-administracao-interna-diz-que-numeros-da-sinistralidade-sao-dramaticamente-elevados/",
-     "published": "2026-12-28T14:35+00:00",
-     "summary": "Ministro da Administração Interna considera que números da sinistralidade rodoviária continuam \"dramaticamente elevados\" e garante que Governo vai reforçar prevenção, fiscalização e repressão."
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2596/",
+     "published": "2026-12-29T06:13+00:00",
+     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
     },
     {
-     "title": "EUA atacaram Cuba. Quais as capacidades militares de Havana?",
+     "title": "Três países muito originais que já desapareceram",
      "source": "Observador",
-     "link": "https://observador.pt/2026/12/28/trump-justificou-ataque-a-cuba-com-acumulacao-de-armamento-quais-as-capacidades-militares-de-havana/",
-     "published": "2026-12-28T14:31+00:00",
-     "summary": "Cuba \"praticamente não tem Marinha\", as suas defesas aéreas são \"fracas\" e os \"poucos\" amigos \"não estão numa posição de intervir\". \"É apenas uma sombra do que já foi\", dizem especialistas."
+     "link": "https://observador.pt/programas/e-o-resto-e-historia/tres-paises-muito-originais-que-ja-desapareceram/",
+     "published": "2026-12-29T06:05+00:00",
+     "summary": "Desde a invenção da escrita e o começo da História, são infindáveis os países, ou Estados, ou reinos, que já desapareceram. Mas não viramos a cara a um bom desafio: escolher três que já cá não estão"
     },
     {
-     "title": "Mais de 30 cristãos decapitados em Niassa nos últimos dias",
+     "title": "Uma casa quentinha pode esconder riscos para a saúde",
      "source": "Observador",
-     "link": "https://observador.pt/2026/12/28/mais-de-30-cristaos-foram-decapitados-em-niassa-nos-ultimos-dias-italia-condena-ato-barbaro-ataque-jihadista/",
-     "published": "2026-12-28T14:29+00:00",
-     "summary": "Três incursões armadas em dezembro no distrito de Nipepe mataram pelo menos 32 pessoas e forçaram mais de 6.000 a fugir. Roma promete manter empenho \"no combate ao terrorismo em África\"."
+     "link": "https://observador.pt/programas/tratar-da-saude/uma-casa-quentinha-pode-esconder-riscos-para-a-saude/",
+     "published": "2026-12-29T06:02+00:00",
+     "summary": "No inverno, aquecer a casa não chega: é preciso renovar o ar e usar os equipamentos corretamente. Saiba como prevenir acidentes e proteger a saúde de toda a família."
     },
     {
-     "title": "Madeira com tempo de praia",
+     "title": "Daniela Melo sobre ataque a Cuba: “Marco Rubio é a pessoa essencial neste processo”",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/29/mundo/podcast/daniela-melo-ataque-cuba-marco-rubio-pessoa-essencial-neste-processo-2199630",
+     "published": "2026-12-29T05:30+00:00",
+     "summary": "Depois da Venezuela e do Irão, Trump atacou Cuba. Que estratégia está por trás desta política de força e até onde pode o Presidente norte-americano levar a sua intervenção?"
+    },
+    {
+     "title": "5h Greve na recolha do lixo em Lisboa até à próxima quinta-feira",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/pais/madeira-com-tempo-de-praia_v1788127",
-     "published": "2026-12-28T14:27+00:00",
-     "summary": "Foi possível ir à praia, este domingo, em pleno inverno. É habitual na Madeira. Com temperaturas a rondar os 20 graus, dezenas de pessoas aproveitaram o bom tempo na Praia da Calheta."
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/5h-greve-na-recolha-do-lixo-em-lisboa-ate-a-proxima-quinta-feira_a1_1788288",
+     "published": "2026-12-29T05:26+00:00",
+     "summary": ""
     },
     {
-     "title": "América do Sul está a ser especialmente afetada pelo El Niño",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/america-do-sul-esta-a-ser-especialmente-afetada-pelo-el-nino_v1788126",
-     "published": "2026-12-28T14:27+00:00",
-     "summary": "Desde o início de dezembro, chuvas torrenciais e deslizamentos de terra provocaram centenas de mortos. O calor também ameaça a sobrevivência das populações."
+     "title": "Cartas ao director",
+     "source": "Público",
+     "link": "https://www.publico.pt/2026/12/29/opiniao/opiniao/cartas-director-2199626",
+     "published": "2026-12-29T05:20+00:00",
+     "summary": ""
     }
    ],
    "failed_feeds": []
   },
   "housing": {
-   "items": [
-    {
-     "title": "Tem 90 anos, um cancro e nunca falhou uma renda. Agora tem de entregar a casa ao senhorio",
-     "source": "TVI",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc3hiajk0R0ttUDBHNDQ4LTJUMzhXZWY0UE1HR1FTeEp6Rk82bVpGMU03NHJhRHI5VmNOdzI0bjFxT3lTOWlwckthdWNoazFtczhsWEw0UGN1a1BlLWUwSnBKeWJROW5Pb0htank5SU9SQVdOTExmQUQzd3NlSWpmTmR0WElwa2F0aWs5SmpieGxvMFdBNG1NQ3hnTGRCeW1YcWhlSy1PMzhVUkVMQmNUa2xZaXIwS2VCMlhyZ1VEQlRXLWc1VFItY0lXMmFYVldfenR3RHpDVnhBRGNhVGxr?oc=5",
-     "published": "2026-12-28T14:21+00:00",
-     "summary": "Tem 90 anos, um cancro e nunca falhou uma renda. Agora tem de entregar a casa ao senhorio TVI"
-    },
-    {
-     "title": "Contratos de investimento para arrendamento: Benefícios e compromissos - BOM DIA",
-     "source": "Portugal no Mundo",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXd3c09MMFNrOWo1aGRZR2RmdnRldF8wTTJxUjR4MGx2NkY0ZTNyUDJpYVFDbmUxRmlZajB2YjhUSUJqSmxGOVNwamFleFFFdm1rQWM2dWpPVlNVS0FLYnlDbk9LbEJkWE5PTWRfMUxXdk9kaFNudi1tWU43LVRpR3lWd1FUd1lCT3p4c24tWTJBdw?oc=5",
-     "published": "2026-12-28T14:15+00:00",
-     "summary": "Contratos de investimento para arrendamento: Benefícios e compromissos BOM DIA - Portugal no Mundo"
-    },
-    {
-     "title": "Salários, pensões, IRS e habitação: o que muda na sua carteira em 2027",
-     "source": "TVI",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTlVId29PWGVOeW9YZkpLQzNFdnBEOEZnLTBOdGo5NjdiSW9kdUFiNXJ4TGJGQXVFYTU3YjVxdGFRZHltMzRaMmR4cEJyQzBJM1hIMmJoSmVOWTZDaVUwcnVlbWJDdnhTQkZ6SWpMaTJiLUQxS3BzN3RjeHpXQk1zQWNtaHRwNVZwbWY2bFBEeDN1anVwYWcwTW90Vl9yczV4cjc3bEUzc1ZBMzlUdkhlMzBqZEpOdEtZWDRzNll3OXZPbU9Q?oc=5",
-     "published": "2026-12-28T14:09+00:00",
-     "summary": "Salários, pensões, IRS e habitação: o que muda na sua carteira em 2027 TVI"
-    },
-    {
-     "title": "A violent eviction in a trendy Mexico City neighborhood leaves families homeless for the holidays",
-     "source": "Messenger-Inquirer",
-     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQWXJUa2xTWXIxbVFVUGVTRU5OT1E3TVpSRDk0cGVVcVhkdEhyeFAtRU13NzJzeEJfc0pzdEtYNTJMQTU3Y1Y4WkJaWlZ4YWlqekN2eHFkckNaemVLeEt2N0lheWliQ21RLTV2eGQzakpEUFRBTjBBdlo5TkQxTGl4ZFVlX3RKTjdaUlZwZnZ2LVBhVEM5aW9hSW81V2Y0ZWZJeUNVV0RBSWtzak9wSUhmOFBzYk9ObzZSQnVDVWVnUFdmUWc0Y0VkV2xkeFpBV09ZRmVfNUNEdUNheHF2TlN4bkRaQTkzbTBieDZzSHNHZEdRa244alpVYWtDOUE1Q0ZzWG1vczRVSFRBV2RQa0RwZzNZbmZqdjlETzZZUjBGcGU0TWx2ekxxY2JKcWtRTlBh?oc=5",
-     "published": "2026-12-28T14:03+00:00",
-     "summary": "A violent eviction in a trendy Mexico City neighborhood leaves families homeless for the holidays Messenger-Inquirer"
-    },
-    {
-     "title": "Italy ranks fourth worldwide for Airbnb listings, new data shows",
-     "source": "Idealista",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWDIxSlJiZU55aGNMM01aVmp0M3A4ZzltZFZuaHhoMVFTdzZVZWlwckVFbDFJRzBNRTdMZnZ6eV8zTWU0ejlWTnlwaUN5TU9XaVBkZDRWT3U5VFFJMldwTUx1NjBlV19EQmN2VzBmQjUxNnVhQ21taF9XUlNtSW5feE5EMkU1M2lFNFNxa1lUZmJJejVoT3dzbXVTM0ZocFliMlpNZWx3YzBZcmVSQ3RZYjFiQi1yLTkyLTNJeEtCY2xnUzNRWE93c29tWklQV1J5VFJoN2lKTWXSAd4BQVVfeXFMUF93aUVuVGgwZjVPMEh2NkRfbkl1eEtSNnVMdC12T3NTMUdQdXBRRzNlUFBBaDRBY0xwVWREbW5aMmdLUnQwNVdsYkM1S29yUVlwX2JHMkhzWFBJQzBDNkdhYnNUenZYNDR3czRkSHRLamEtR0NzNWV2M2ZIdUc2Q3ktTUNya2ZLU1NkcFVPeWw2Q1pKOTBSaDRndG9fdFBnWTYtdVdEbmQySE1TQlZJU01naWVKeEhGVGR0OWVIdzB6ZlNKcktFQnh4bVpiRWZQMGRmbWk4M3ltRm80UFdB?oc=5",
-     "published": "2026-12-28T09:00+00:00",
-     "summary": "Italy ranks fourth worldwide for Airbnb listings, new data shows Idealista"
-    },
-    {
-     "title": "Cortina’s luxury property boom: why prices are rising in the Dolomites",
-     "source": "Idealista",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLWpSQm5lb1VzemRtSFprNzFibXhYd2FYck1zQkJLRW1ScXJqQjF2aWhJSVFVT3hmaUdxWnpjWVRvWVI3YmxScl9fWjdnaWJ3eUJHSkUyOUQzNF9PZDkyU2ZwTWw4bDBNbWdwSlJiZkdxOUoyVTVJRE5pUXpySVVudE80XzUtRWZsYzd2RlVwalNTRGY3d3VOT2VhUkxoMjRBdnRQSTZEYmpfdzlKX3ZWWEZrbEt6NFBjMXc3UC1KejZNYWdCV0trQzNXQThDNDVEV3dOcHlaUDROaDdwTGZHRVdB0gHnAUFVX3lxTE5zNEhkUnpMVE1SRFZIcWxfdmxFXzJpMFFrNWRqRlBNUXFkbTZMbGQwbWFFYVI5WTdpX0ljYU5JVWxUaThNSmV6R1VFU3Rldmw0MG5FYk9mTWRSUjRzUUdOajFVRXNmRFJRZjQ4blJ4UXZkZ255OEo2R3VwZkJZNFdBSlpFc25IZ3VlNkVONWQ3YUJBeDI0eC1FVXVVVEZBOE4xaE43bmtWbnRrUko1VjBZQ3M4dmk2cW56V2dxS1VGbk5NZ29DODRTOGk1bDIxMUM5a05fUGJKUkxYQzhobldHZ1JUazRfZw?oc=5",
-     "published": "2026-12-27T23:00+00:00",
-     "summary": "Cortina’s luxury property boom: why prices are rising in the Dolomites Idealista"
-    }
-   ],
-   "failed_feeds": []
+   "skipped": true
   },
   "immigration_tax": {
-   "items": [
-    {
-     "title": "ICE bate recorde com 33 mortes de imigrantes sob custódia em 2026",
-     "source": "AcheiUSA",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU1I5cGhTWnptcWdJZFNpNU5UbGtRenlNU0tUeTcxWDFkLUhyMV94SzQ0NnJ4TGk4R28xaGZlaDBaR01GdGpkbUYzWmtjZVd2czRXTVhJcEtlZy13WmJyUXZzcmxEVXBIaVBoNURtaXdQQS01Q0cwdGdtN2pZajBMd1JIWW9nNFJ5NGZQU2czNXlhQ1lmOE1xSnRCTzhrNldfeTBwYTZabmJfQQ?oc=5",
-     "published": "2026-12-28T14:25+00:00",
-     "summary": "ICE bate recorde com 33 mortes de imigrantes sob custódia em 2026 AcheiUSA"
-    },
-    {
-     "title": "Salários, pensões, IRS e habitação: o que muda na sua carteira em 2027",
-     "source": "TVI",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTlVId29PWGVOeW9YZkpLQzNFdnBEOEZnLTBOdGo5NjdiSW9kdUFiNXJ4TGJGQXVFYTU3YjVxdGFRZHltMzRaMmR4cEJyQzBJM1hIMmJoSmVOWTZDaVUwcnVlbWJDdnhTQkZ6SWpMaTJiLUQxS3BzN3RjeHpXQk1zQWNtaHRwNVZwbWY2bFBEeDN1anVwYWcwTW90Vl9yczV4cjc3bEUzc1ZBMzlUdkhlMzBqZEpOdEtZWDRzNll3OXZPbU9Q?oc=5",
-     "published": "2026-12-28T14:09+00:00",
-     "summary": "Salários, pensões, IRS e habitação: o que muda na sua carteira em 2027 TVI"
-    },
-    {
-     "title": "Foi ao médico em dezembro e tem ADSE? O ano em que recebe o reembolso pode fazer diferenças no IRS",
-     "source": "Postal do Algarve",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZG9EQjduSUh6MmExb2w4Mjd0OXd5MFcwR08zbkNMblFIZGJFdHd3c2ZXWjdIZWRheTlNLW9tTVRVVGJrUjVtLTdFNWZiaUhFVEFOcGlXak02SG9lYzQ3c2ZJVkxDcWE2UUpnSEhQQTkxbnpFbE5XWHo5U1MxQmJrTF9TcTd5YTZGWV9zRGxsYWhYWk5lR29LMmVLRUM5Nng4VGJxRTlEQlVaQ2RxUGdNZ010MzF6bGViQXpyb254RlQtOHM?oc=5",
-     "published": "2026-12-28T13:44+00:00",
-     "summary": "Foi ao médico em dezembro e tem ADSE? O ano em que recebe o reembolso pode fazer diferenças no IRS Postal do Algarve"
-    },
-    {
-     "title": "Costa Rica Residency by Investment 2027 : Investor Guide",
-     "source": "Get Golden Visa",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03d0dablBPTGVyZG40WE44eHR6SXJHb3Y2N2ZOYmFobzgtZFFSNUpfaVc4TUFYNEYwZGdLTnpkZjU1LTV3Vmo0VkpkaEIyaEs4T3JPUzAwMGRILTJKRG5BZ0VNMHZsUVI3d3JxMg?oc=5",
-     "published": "2026-12-28T11:02+00:00",
-     "summary": "Costa Rica Residency by Investment 2027 : Investor Guide Get Golden Visa"
-    },
-    {
-     "title": "Spain Digital Nomad Visa: Beckham Law & Tax Advantages",
-     "source": "La Voz de Madrid",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMjJQOHVBQ1d5Nnk5ckQ2VkF5RE0wSnZScE1XZVc1bGdOdFBTbzFsWFVVeW1JNzJfcTFiM184a29nSGhmVGVzUnNtQXpsUTJQYkhDeTl3U1c4eTVlU081Sm1IR2ZYdTdoXzVTX1BQQkhpUW1mRGFwQjhRTzVwVWJsdDROVVZKeEhEWjV2WG5zMzZvTVNLSFY5TzVqcnVIcVU3WHRHMDFBTEFNZ0N6eWlPVGdwRFFMYUgzSURPTGlDYV9rMnVEcDRMVg?oc=5",
-     "published": "2026-12-28T08:34+00:00",
-     "summary": "Spain Digital Nomad Visa: Beckham Law & Tax Advantages La Voz de Madrid"
-    },
-    {
-     "title": "Portugal launches digital residence permit in the gov.pt app",
-     "source": "Idealista",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMWtNandIRXpQb1BObWI2Y21ndnhDTk5DeWtBMS1NR2Y1a0trUUV3Z2hEZDNtYi1qSjAyVVdIZ01XZUJ5clB4cnBFTE96MHJBU3Y4alNaUGpLN1p2cjlSUHBYQlp6N0k4RU00Y0NuUVdjckJqM0gycTdYWHItSFhuMGFCQjdWbmJXRVNSNUpfOHlOdXJmdmNXU2NpMjlyN0doeVBSMGFHU0tQNmg1QlcxM253bmRhX0tRMDlNM1FTYzZIUzVVTU5FMV9DUGo?oc=5",
-     "published": "2026-12-28T08:15+00:00",
-     "summary": "Portugal launches digital residence permit in the gov.pt app Idealista"
-    }
-   ],
-   "failed_feeds": []
+   "skipped": true
   },
   "ai": {
    "items": [
+    {
+     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "published": "2026-12-28T10:13-05:00",
+     "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes…"
+    },
     {
      "title": "2026 was the year that AI changed security forever",
      "source": "Ars Technica AI",
@@ -333,13 +269,6 @@
      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
      "published": "2026-12-28T07:30-05:00",
      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been…"
-    },
-    {
-     "title": "The AI race to where?",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-     "published": "2026-12-28T07:00-05:00",
-     "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of…"
     }
    ],
    "failed_feeds": []
@@ -347,46 +276,46 @@
   "labs": {
    "items": [
     {
-     "title": "Accorian Secures Red Team Access Through Anthropic’s Cyber Verification Program",
-     "source": "The Courier-Journal",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY1B0dWVUd1NQMlhYdGdaRDE5bEU0SERPN3FZdEtJSFpZMVRpeF9jM2JDZWYxR0Y1S3FEdmxybjU1ZFdNbW9lclNjelVGZlhYbXB3ZGQ3WlFfbGs1ejFkOHU2WmxzMjd0ZGlDekx1X3Z4RGp6akRiUWQ4c2xOb3ZyOG1MM2Vmang4TFpRV09LUWtVa0RnWlVCMmhQRHZ3c1QyUWdRWm5wVW51am5jclBXOWVpTzQ2d0NvYmpiaDR3MTZGWXBUUFk1SWFCR1FSNGdVNzBobg?oc=5",
-     "published": "2026-12-28T14:31+00:00",
-     "summary": "Accorian Secures Red Team Access Through Anthropic’s Cyber Verification Program The Courier-Journal"
+     "title": "Tencent adapts Claude Code and Codex frameworks to control robots",
+     "source": "TechNode",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjN1NF9PRXdHQWluRjFLam5TQnR5YzhLRUt1S2VqTEdDY0M3UGd2SG0wbndCOURhWFBCLVpVRkNLWERNby1Gb1N2QkNzS0ctYmlJNTJWSlRJV0E4TmJKemR2TFZBeGhwQUpGVUludXRYOGZFd21BZzZHZW9oc0syYlFUdUZhODBVWFJhdlgweDRRQlJpTk5PMWtoc1JfWG8?oc=5",
+     "published": "2026-12-29T06:19+00:00",
+     "summary": "Tencent adapts Claude Code and Codex frameworks to control robots TechNode"
     },
     {
-     "title": "Anthropic stock has jumped after its Nasdaq 100 entry: why it may crash in 2027",
-     "source": "Invezz",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVMwbGJiSDY3TWl5MmZ3T2Jvd2U3R1R0N3hlemtibW12bWhQckJYb3QwUjlUNnJSQnN5SkR2MTVXRzllTFVUQlRPSHBJdWpWamVWbWw5a0lOeUl5c2lydG1OOVhuVVlHdG51cXpUM3ptQVhma0tPU2wwUHFOcTBGbTJZMVJWVU5kTW5zcUUyNDdaUmtjZTFpcUo2UkZONkpJQ2N2OW1sRklIaXFKX1I1a0kwcHg4ZDky?oc=5",
-     "published": "2026-12-28T14:30+00:00",
-     "summary": "Anthropic stock has jumped after its Nasdaq 100 entry: why it may crash in 2027 Invezz"
+     "title": "Former OpenAI, Anthropic researchers allege AI safety lapses in race to launch products",
+     "source": "ET Enterprise AI",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdzNlOGF0Mm5QZHM2dVJFUktDUzM4S0NrOUQzanNHVE1DVWVudDdHc1JHNi1YUzRkSDczUjB4OHNya0c1WTR3dTZVa0QyN051bWtyOTFDMnd4ZTNPRTRLS1ZMWWRUZDlZbzVPQU12MkZXclM4UW5QSTVQcWxKd1BkT01LQlNZNkZBWFRIZXlpSDY1UVR3by1IZDhkcWRBNGo1UUZURDJDZTB2MjYyZ253N2U3VzVUVzVHSklabU9sVG15QmhVVkRoTGQzb183QnBScWxlbklRdlZDMUx5U0ZxZUJyc3dmd19FRU1xNDNDQURiQdIB9wFBVV95cUxORVJ3bF9Ib3phMEI2b0xSWXBTT0FoR2ZaWXVOZWxxQVRuT3BiWjMtMWM1RF9VUnk0TzdXcUFqX2JIMkdQYTJKQzl1Y01INGVRalRRWE54TEVyb2tuMU1CRnkxY3drSk5KbDhtNzNIdDFlbUo0QmJFZzlaYkkzS0d3a1pIdEVPRFAtbTRyWFJNSGJJY20yeFlGek4zd2MtUjV4RWdvMkhMX1dqN0dqQUNzZlRVMkZ5ZWJkZVBpbkVjQ3NiZ1RhMmsyQ1VLZ3h6ejVNZTh2RGdvVFlYZjFUQmkzU3lOSjdzV3BQc0dHQjF0bDdoakF3MUNv?oc=5",
+     "published": "2026-12-29T06:07+00:00",
+     "summary": "Former OpenAI, Anthropic researchers allege AI safety lapses in race to launch products ET Enterprise AI"
     },
     {
-     "title": "Claude Desktop ran 153 hidden checks on PCs in a secret Anthropic test",
-     "source": "MakeUseOf",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZGIxZElreGxfTDNkWi1PRWlhcWRmcWRmV3N1a3M2TEN2by1Nd0p2Q0tGdW5Md0FSVUVTaTdKMTd6bUZmaXB4M2ZlaUYtQ1ZsNnFZaVVoOVFLX1J0Xzc4dThkVFZxSENjdWpXWjlla1VSa0h0MEpYZHAzLUJMYld6UlN4d3FkQmVCWGNZUjVKQmdsbWRmeVFkcDZXc212QQ?oc=5",
-     "published": "2026-12-28T14:30+00:00",
-     "summary": "Claude Desktop ran 153 hidden checks on PCs in a secret Anthropic test MakeUseOf"
+     "title": "Anthropic Collected User Keyboard Data Without Consent in Claude App",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnFtX250bkxkMXREek1TUnI5bXFfeTNZV2hDTy1GeWNYU1N3VmVJR0dscW5XaVdnOXpEZEpaSXpwVU40Z251dGpVN2htUm5oX3l4SlJzTUZUSmpoLTF6LW1NM0djTFRpMFFZSHRxQWROSjI3TkwwandfZlpiLXlUcHoxaGxfNHFE?oc=5",
+     "published": "2026-12-29T06:04+00:00",
+     "summary": "Anthropic Collected User Keyboard Data Without Consent in Claude App 조선일보"
     },
     {
-     "title": "ChatGPT May Soon Stream Full Spotify Songs Without Making You Switch Apps",
-     "source": "Android Headlines",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2pWNkxnMlN0Y0poTW82VFNWZ0VSSFdjYm42Q2hIdTVCSlRHem1SS1N1ZEp0SlNYTFdyUUp3aGtLNXBnallOMU84QzRzWXp6amV4YktoZ0Z1by1fVFNyWjdodGZMMlFkRENNVG42NTBubElHaGstQ0p4UTJOS2NXb2habUVIZ1NPTWZoV2w5Yl9Yakk?oc=5",
-     "published": "2026-12-28T14:25+00:00",
-     "summary": "ChatGPT May Soon Stream Full Spotify Songs Without Making You Switch Apps Android Headlines"
+     "title": "jyangballin claims a ProgramBench crown for GPT 6.3 Astra (max)",
+     "source": "Digg",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB1UGFnY0taSV9mNk4zbE9UckJfbVBBZHVXajdid3ZPNmJVbFdYMzU3Q0wtOEg2R0o0emV6MFMtS2lUUQ?oc=5",
+     "published": "2026-12-29T05:27+00:00",
+     "summary": "jyangballin claims a ProgramBench crown for GPT 6.3 Astra (max) Digg"
     },
     {
-     "title": "OpenAI Reportedly Bets on Ads in 2027 to Cover Free ChatGPT Costs",
-     "source": "the deep dive",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQanUxWGdtMW5PRmt2bDRTaDRsSlRIcTdLTG80cU8xWXFFaVJ4UmpjSzN6SzY0Q1Y3UmctUGFVa2dRcW5wV1VBMVBEaHBPNU5DX3o4cFV5Z2lXalRvaG92NUNCVndSeFphUV9QX3ZaekktU1Vzcy04RkFSNWREQ1ppdWw4dXl5R2lJYnBvcjRXT1JwZ0U?oc=5",
-     "published": "2026-12-28T14:03+00:00",
-     "summary": "OpenAI Reportedly Bets on Ads in 2027 to Cover Free ChatGPT Costs the deep dive"
+     "title": "OpenAI Codex lets you build and test iPhone apps through ChatGPT without a Mac: Here’s how",
+     "source": "Business Today",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeWNsX1hGNDh0SFppRGkweVFVcXUxbEI5SUNzbXRSR3FVallvLWdEX0o2ZHN4bzNrTGlqTXVUN05IdHJpVWNJODZQQklQajF5Tzl1ZE14cmZLRFJTYVFMeFJ2ckFpSTBiRF9WUzB0WlpUcEdabWdMeExCVFlucGNkVFl2ZHBCR2d4UFdnTFdtSWdpOGt5N0pBOUY5OVlKeHZoT2Z2SU5fakhPVmpLcGNESGthZFh0aWFDQk1JRWdVS2EtNllrUWpzeUdnRWNfcnVmeHR1SmRnOUxkS3N1X1Fza2EtdmpFNlptUEJDS2x30gHzAUFVX3lxTFBQYWlGcW9OdHBFbGNydUE4cXF2OWJhN3hpaTJLRWVQZFZjMGlqMFN0ZlVjTzhLVHdnOGg2V0FmNG5iU2ZweUU3bzhfRnl5cEE4eDNTTVdKOFlUa1dEcjhsTDNleVp2VThHT3kyaUNqbFhBVG1vWlZVZEtqdDV5eHV1T2w3aHEwaWVpalZydm5FR2lOaEpYbUFwb0I2SmRIM01ZVzVUSkdGR2lzenhaRHJ6a1ZfZTM4SlFoMV9PTWJSdnNrcnIwOUVkdUFyMXFjTHZXdEh0cDUybTBnc2RnT2EwUTlBSUJ3Sk5BVU9xZ1M1OWpYQQ?oc=5",
+     "published": "2026-12-29T05:22+00:00",
+     "summary": "OpenAI Codex lets you build and test iPhone apps through ChatGPT without a Mac: Here’s how Business Today"
     },
     {
-     "title": "ChatGPT Dots Can Follow Meetings: What IT Should Check",
-     "source": "TechRepublic",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzNJbnRDVEV6RV9HZVhoOGdSVFR3RVYwSmVENWhBYU55YWdGNlVBQ194dm9IazVCY2tqSE5sRHlpM0F1TWhLT21NV3MzVWRGVnlNbVdqbDN5bEVTYWxzV3djaVI1eDhJMGxDWm1XUXpKc1hfeENTTVBHcUFtT0hoRVhKRjU1VDd0?oc=5",
-     "published": "2026-12-28T14:02+00:00",
-     "summary": "ChatGPT Dots Can Follow Meetings: What IT Should Check TechRepublic"
+     "title": "What Are ChatGPT Ads? How to Spot, Skip, and Manage Visual Ads in 2026",
+     "source": "Online Tech Tips",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uaGctOFhwdjdaZEFrNWtyVElRSlRaZkFNY2JBUjgwM1hETnJjaDNhdER2c2EyaWNRYjhyRGxSZHJLZ3ljUlZTUjhPWDFXRzk1ak9RdGhLaGk2MUFIMHF2MVBxQTI?oc=5",
+     "published": "2026-12-29T05:21+00:00",
+     "summary": "What Are ChatGPT Ads? How to Spot, Skip, and Manage Visual Ads in 2026 Online Tech Tips"
     }
    ],
    "failed_feeds": []
