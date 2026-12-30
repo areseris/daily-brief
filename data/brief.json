@@ -1,10 +1,8 @@
 {
  "brief_date": "2026-12-30",
  "weekday": "Wednesday",
- "generated_at_lisbon": "2026-12-30T11:13:14+00:00",
- "blocks_failed": [
-  "ipma_warnings"
- ],
+ "generated_at_lisbon": "2026-12-30T12:58:52+00:00",
+ "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
   "housing": false,
@@ -15,8 +13,8 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,393.40</td><td class=\"n\"><span class=\"down\">-0.34%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,936.33</td><td class=\"n\"><span class=\"down\">-0.61%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,455.94</td><td class=\"n\"><span class=\"down\">-0.05%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,456.00</td><td class=\"n\"><span class=\"up\">+0.01%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,102.50</td><td class=\"n\"><span class=\"up\">+0.29%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,788.00</td><td class=\"n\"><span class=\"down\">-0.05%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0613</td><td class=\"n\"><span class=\"down\">-0.58%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-29 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Fog, 9–15°C, rain 8% (0.1 mm), wind 16 km/h NW (gusts 30). Sun 07:55–17:23.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 10–14°C, rain 3% (0.3 mm), wind 21 km/h N (gusts 39). Sun 07:55–17:23.</div>",
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,393.40</td><td class=\"n\"><span class=\"down\">-0.34%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,936.33</td><td class=\"n\"><span class=\"down\">-0.61%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,455.94</td><td class=\"n\"><span class=\"down\">-0.05%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,470.00</td><td class=\"n\"><span class=\"up\">+0.20%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,192.50</td><td class=\"n\"><span class=\"up\">+0.61%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,863.00</td><td class=\"n\"><span class=\"up\">+0.10%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0610</td><td class=\"n\"><span class=\"down\">-0.62%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-29 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Fog, 9–15°C, rain 8% (0.2 mm), wind 14 km/h NW (gusts 27). Sun 07:55–17:23.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 10–14°C, rain 3% (0.3 mm), wind 22 km/h N (gusts 40). Sun 07:55–17:23.</div><div class=\"mv\"><b>IPMA Orange: Agitação Marítima</b> (2026-12-31T12:00:00 to 2027-01-01T09:00:00) Ondas de noroeste com 5 a 5,5 metros de altura significativa e período de 15 a 16 segundos, podendo atingir 10 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2026-12-31T12:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2027-01-01T09:00:00 to 2027-01-02T07:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
   "movers": "<div class=\"mv\"><b>GEMI</b> <span class=\"up\">+16.85%</span> $1.56 — <!--CAUSE:GEMI--> <a href=\"https://www.cryptoprowl.com/releases/zcash-will-be-fully-post-quantum-by-end-of-january-cameron-winklevoss-says-8558\">CryptoProwl</a></div><div class=\"mv\"><b>ARQQ</b> <span class=\"up\">+6.11%</span> $19.28 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQVzhrSjJGOUVUdW1Qb3NfYkVjenNKUnp2NFJlWkpyYld5aUROZmJ0ME8wckpOdGxZaGZ5eG5UU2hZS0lISnYyNDNnQ2xzTHpvTjl0YUV1R3RwcUZrUGFpazRiN0p4aHlSQjR4SmU5SHVnamRlTW5ZUnNJSENUSTRtcE9BelBqMmVsbUlXMkdHOA?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>MU</b> <span class=\"down\">-4.54%</span> $712.35 — <!--CAUSE:MU--> <a href=\"https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html\">Yahoo Finance</a></div><div class=\"mv\"><b>BMNR</b> <span class=\"down\">-4.06%</span> $12.75 — <!--CAUSE:BMNR--> <a href=\"https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends\">decrypt</a></div>"
  },
  "watchlist": {
@@ -72,16 +70,16 @@
      "published": "2026-12-29T12:39+00:00"
     },
     {
-     "title": "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
-     "source": "Stocktwits",
-     "link": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-face-emboldened-china-in-2027-huawei-touts-record-150b-sales/cNdytDnRaQP",
-     "published": "2026-12-30T08:26+00:00"
+     "title": "1 Glorious Growth Stock Down 33% to Buy Hand Over Fist in January",
+     "source": "Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/30/1-glorious-growth-stock-down-33-buy-hand-over-fist-january/",
+     "published": "2026-12-30T12:25+00:00"
     },
     {
-     "title": "MU Risks Its Longest Losing Streak Of 2026 As China Deadline Looms — Analyst Downplays Memory Price Crash Fears",
-     "source": "Stocktwits",
-     "link": "https://stocktwits.com/news-articles/markets/equity/mu-risks-longest-losing-streak-2026-china-deadline-analyst-downplays-memory-price-crash-fears/cNdyrZORaQR",
-     "published": "2026-12-30T07:37+00:00"
+     "title": "SK Hynix Stock Gains After $7 Billion ASML Equipment Deal",
+     "source": "GuruFocus.com",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-gains-7-120942934.html",
+     "published": "2026-12-30T12:09+00:00"
     }
    ],
    "BMNR": [
@@ -98,10 +96,10 @@
      "published": "2026-12-30T08:00+00:00"
     },
     {
-     "title": "BMNR Dec 2026 7.500 call (BMNR261231C00007500) Stock Price, News, Quote & History",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qamRRV2Z2bVhBTnIxc3VpTkRGa2ZRTHNQTzBOcmp2WGdhRkhrUW9YdGVkaGR0OTZGYlVJYVpiVTRNbFRJV0xUbG5uRERaXy1sQzZoRTZjUGNRVEJzUGhnejFSODlPUQ?oc=5",
-     "published": "2026-12-30T04:20+00:00"
+     "title": "Bitmine Immersion Technologies (NASDAQ: BMNR) Pivots From ETH Accumulation To Share Buybacks As Self-Imposed 5% Supply Cap Bites",
+     "source": "Foreign Policy Journal",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRXlvOXVzYXJ5QkppNTkxaThGZENwYjRpQnFkMmxncnNKZ0swcmhvTkxISzMxRExkeFR1SzBZNUJHQkJES3pvOW4tOFNOMEZxbURmU3ZUVGxjUlgtem1GUFVhVHhGT0lSbnQzZzJoTV9oMDR0cTkxbzdkN28zTlVPbFdTLVROalNvZEN1ajRLMFFlZ0V1d25wRTgyQTBRRGlJUHAzYWVJR3JEZHZQV0R0QUZXdEltbFZsRjN2UU9sdEw4MVFfRl9VS2QzNU4yZlhfNVRPY2laM0ZyanZ1bXltVExlTTJndU9FdDlPdDFUa2gtNTJJc2Y4RHlobTQwT1ptQzdF?oc=5",
+     "published": "2026-12-30T03:53+00:00"
     }
    ]
   }
@@ -204,46 +202,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "Água em Lisboa sobe 46 cêntimos por mês em 2027",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/30/agua-em-lisboa-mais-cara-46-centimos-por-mes-para-maioria-dos-clientes-em-2027/",
-     "published": "2026-12-30T11:13+00:00",
-     "summary": "Água sofre um novo aumento de preço em Lisboa a partir do início do ano. Para a maioria dos clientes domésticos da EPAL, a atualização representa mais 46 cêntimos na fatura mensal."
-    },
-    {
-     "title": "Ucrânia e Rússia. Ataques mútuos matam e cortam eletricidade na véspera de tréguas",
+     "title": "Menino de 11 anos torna-se o principal líder budista da Mongólia",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/ucrania-e-russia-ataques-mutuos-matam-e-cortam-eletricidade-na-vespera-de-treguas_n1788554",
-     "published": "2026-12-30T11:12+00:00",
-     "summary": "A várias horas de começar uma trégua de 48 horas acordada para o Ano Novo, Moscovo atacou Kiev e outras cidades ucranianas enquanto a Ucrânia também atacou as zonas de fronteira, a Crimeia e a região do Mar Negro."
+     "link": "https://www.rtp.pt/noticias/mundo/menino-de-11-anos-torna-se-o-principal-lider-budista-da-mongolia_n1788565",
+     "published": "2026-12-30T12:56+00:00",
+     "summary": "Um menino de 11 anos, nascido nos Estados Unidos, tornou-se o líder budista de mais alto nível na Mongólia, após uma cerimónia num mosteiro na capital, Ulan Bator."
     },
     {
-     "title": "Sinistralidade rodoviária: o que está a falhar?",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/explicador/sinistralidade-rodoviaria-o-que-esta-a-falhar/",
-     "published": "2026-12-30T11:12+00:00",
-     "summary": "Novo balanço dá conta de 18 mortos. Alain Areal (PRP) critica falta de estratégia. Carlos Barbosa (ACP) fala em ensino obsoleto. Manuel João Ramos (ACAM) alerta para falta de investimento."
-    },
-    {
-     "title": "Inflação em 2026 atingiu 3,1%",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/30/inflacao-em-2026-ficou-nos-31-em-dezembro-precos-desaceleraram/",
-     "published": "2026-12-30T11:10+00:00",
-     "summary": "Em dezembro a inflação desacelerou. Mas no conjunto do ano a taxa acelerou para 3,1%, face aos 2,3% em 2025."
-    },
-    {
-     "title": "Inflação desce para 3% em dezembro",
+     "title": "Quatro urgências de Ginecologia e Obstetrícia encerradas na véspera de Ano Novo",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/economia/inflacao-desce-para-3-em-dezembro_n1788555",
-     "published": "2026-12-30T11:09+00:00",
-     "summary": "É uma taxa inferior em 0,4 pontos percentuais à observada no mês anterior, de acordo com dados revelados na estimativa rápida do Instituto Nacional de Estatística. Esta desaceleração é explicada essencialmente pela dimi…"
+     "link": "https://www.rtp.pt/noticias/pais/quatro-urgencias-de-ginecologia-e-obstetricia-encerradas-na-vespera-de-ano-novo_n1788561",
+     "published": "2026-12-30T12:56+00:00",
+     "summary": "Quatro urgências de Ginecologia e Obstetrícia vão estar encerradas na véspera de Ano Novo, enquanto no primeiro dia de 2027 estarão encerradas três urgências destas especialidades e uma de Pediatria, segundo as escalas…"
     },
     {
-     "title": "Cuba. Papa pede diálogo para evitar \"espiral de violência\"",
+     "title": "EUA aconselham cidadãos americanos em Cuba a ficarem em casa",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/30/cuba-eua-aconselham-cidadaos-americanos-na-ilha-a-permanecerem-em-casa/",
+     "published": "2026-12-30T12:54+00:00",
+     "summary": "Alerta foi justificado com base no \"aumento das tensões em Cuba\". Cidadãos americanos foram aconselhados a limitar presença em espaços públicos e a estarem atentos a cancelamentos e atrasos de voos."
+    },
+    {
+     "title": "Ilustrador Luís Silva, autor de \"O Livro da Avó\", morre aos 58 anos",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/cuba-papa-pede-dialogo-para-evitar-espiral-de-violencia_n1788553",
-     "published": "2026-12-30T10:50+00:00",
-     "summary": "O papa Leão XIV pediu hoje aos Estados Unidos e a Cuba que dialoguem para \"evitar qualquer ação que possa agravar ainda mais a situação dos cubanos\" e travar a \"espiral de violência\"."
+     "link": "https://www.rtp.pt/noticias/cultura/ilustrador-luis-silva-autor-de-o-livro-da-avo-morre-aos-58-anos_n1788569",
+     "published": "2026-12-30T12:54+00:00",
+     "summary": "O ilustrador Luís Silva, vencedor da primeira edição do Prémio Bissaya Barreto de Literatura para a Infância, em 2008, com \"O Livro da Avó\", morreu aos 58 anos, anunciou o PCP da Póvoa de Varzim."
+    },
+    {
+     "title": "Costa procurará segundo mandato no Conselho Europeu",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/30/costa-devera-procurar-segundo-mandato-no-conselho-europeu-em-maio-com-apoio-portugues/",
+     "published": "2026-12-30T12:52+00:00",
+     "summary": "António Costa deverá procurar manter-se na presidência do Conselho Europeu por mais dois anos e meio, contando com o apoio de Portugal e o entendimento das principais famílias políticas europeias."
+    },
+    {
+     "title": "Ataque ucraniano faz 10 mortos na região russa de Kursk",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/30/ataque-ucraniano-faz-pelo-menos-10-mortos-na-regiao-russa-de-kursk/",
+     "published": "2026-12-30T12:51+00:00",
+     "summary": "Dez pessoas morreram e 27 ficaram feridas após ataque atribuído às forças ucranianas contra a cidade russa de Lgov, junto à fronteira com a Ucrânia, atingindo uma mercearia e uma esquadra da polícia."
     }
    ],
    "failed_feeds": []
@@ -257,25 +255,25 @@
   "ai": {
    "items": [
     {
+     "title": "The year AI hacked it all",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+     "published": "2026-12-30T07:00-05:00",
+     "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting i…"
+    },
+    {
+     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "published": "2026-12-30T06:00-05:00",
+     "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automa…"
+    },
+    {
      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
      "source": "The Verge AI",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
      "published": "2026-12-29T17:44-05:00",
      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, repor…"
-    },
-    {
-     "title": "PlayStation has been training AI on your personal data for months",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-     "published": "2026-12-29T08:57-05:00",
-     "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notificatio…"
-    },
-    {
-     "title": "Claude’s office suite is a logical step toward workplace slopification",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-     "published": "2026-12-29T08:00-05:00",
-     "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? Bu…"
     }
    ],
    "failed_feeds": []
@@ -283,46 +281,46 @@
   "labs": {
    "items": [
     {
-     "title": "Why Wall Street Loves Claude’s New 5.6 Models and What That Means for Anthropic Stock",
-     "source": "Barchart.com",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXhLbmJzdTctNzNNNXRNSHR1WVY2akQ2VUM3X1lNOHZTd1NNVno0cXNuSVdieER2dVR6WklSZEJxaldtU01OWEtUWDNqTE14NGJWcHJQQ29fUlp1UWwzVEpEb1YzYW54OC1peG8yZTQ5M3d6V2dMd2NXSkpzUnVTaEhPX2pVbXNpZWFnOUEybTdMdjJoTmF4M2g2bk9WRkFkX25GZjlqS3RaNEQwRk1rU19IUTJRSXhOX0pPSmZOWWJpdG9FVzd3?oc=5",
-     "published": "2026-12-30T10:47+00:00",
-     "summary": "Why Wall Street Loves Claude’s New 5.6 Models and What That Means for Anthropic Stock Barchart.com"
+     "title": "Developers revolt as Claude Opus 5.6 silently deletes code it deems unethical",
+     "source": "Dealroom",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmFQZ2Fnd3NhSkxHLWVtMjFObV9IUUpvXzBBYUk1SkR2d1RlQjd4NDAtejNiOUVQME9pbEVJaVlhVGthSk4wNjkzVXFGX2Q2anoycEVRSlY4XzFzMklCMUdHNlpLVUxHTUlaRXhkem9fOWVkZlk2ZUpWOEtQeUlPSVJlb2JKcTN5cWJIUWgyU1FjMFotaHZXSFpiM29qWlZHeHA4c2p2RGVhVGpkaF96eg?oc=5",
+     "published": "2026-12-30T12:57+00:00",
+     "summary": "Developers revolt as Claude Opus 5.6 silently deletes code it deems unethical Dealroom"
     },
     {
-     "title": "ChatGPT Ads Excludes General Questions on Sensitive Topics",
-     "source": "https://www.thekeyword.co/",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04dzZTdWVsb3dCZHRjeGRDZFFxNjBubWFoNkM3Ml8yd3hkM0dzWHdMa25qXzR4SDA2Y2Vybl9QUVE2YzlLMTdvSU5iS0ZVLXFGalloMVZZaEd3S2Z1bkpoV0JrbE9zZGV5d05CbHhBUQ?oc=5",
-     "published": "2026-12-30T10:34+00:00",
-     "summary": "ChatGPT Ads Excludes General Questions on Sensitive Topics https://www.thekeyword.co/"
+     "title": "Anthropic 2026: Key Coming-of-Age Milestone Arrives While Outstanding Financial Bills Remain Unresolved",
+     "source": "36Kr",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEdm02cjExbXRsT29sXzF5aXVmcGdpR0NHSFdBbmVYUXJKdWVLa29FLVdiN045NUhuc2JZbkpBTlNoX054anhNUV9UdC1wZE9Ed1Vv?oc=5",
+     "published": "2026-12-30T12:44+00:00",
+     "summary": "Anthropic 2026: Key Coming-of-Age Milestone Arrives While Outstanding Financial Bills Remain Unresolved 36Kr"
     },
     {
-     "title": "ChatGPT Ads Bars Landing Pages That Link to Instagram",
-     "source": "https://www.thekeyword.co/",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yVnlSejdXb1ktLV9MZ2VpVkNuQ21xSTJsWFE4Z3ZMVG9RZldZNnBBb09zUGFVMkZkWklEQmFnZXhnTDlwSTNJNU9RQWNTbEhpQmd2cE9TckxaRWM2VFZ6Z3dSam1hYkt1SWc?oc=5",
-     "published": "2026-12-30T10:34+00:00",
-     "summary": "ChatGPT Ads Bars Landing Pages That Link to Instagram https://www.thekeyword.co/"
+     "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+     "source": "ABC13 Houston",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamNJWHltNU5ZdGZQejRXT05fNE1fNGlYSjQ0S0lueHphbGJXSl91cWFXVHgtRGNwZWpwTUdDQ0hqTDE0U2dURXMxOF9pWDhuc1MxWWJzb3M0Nl9sZjJ2YW5vTjc1UUZncjlLVUJSRUoxOUdMeExNanF0MlE3Ql9ERXJqckxRTTRFOU5FTTdTZVF4b0RrMV96YnNCaHdfOVV1S1lsWG9CNV9CYUwzMEkzRGlRM2NOdldyb09N?oc=5",
+     "published": "2026-12-30T12:39+00:00",
+     "summary": "Leaders of top AI companies are set to testify before Congress in February as security fears grow ABC13 Houston"
     },
     {
-     "title": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVdieGw0bkEtelM3WnkzTVpwbWRPUGVvcWY3Ri10OTY1bE1ldUd3Q3B1d0g0YkpMVERLNEJYNGFJRUJkREFJUmxuVldDRk9rQ3Zpd3JRR3J5VXk3Um91V09pcG5iU3FlX1czUXZ2dFZFcXhEZzVlMHBPVVp2ZGJCai1QYWpsVEk5Vm9uRUpiSTBwd05rdXcyUHM5WVREZVE?oc=5",
-     "published": "2026-12-30T10:30+00:00",
-     "summary": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’ Yahoo Finance"
+     "title": "OpenAI Lets You Update Your Business Name In ChatGPT Once Every 60 Days",
+     "source": "Search Engine Roundtable",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PQllEX3M0Z0ctanJFN0s4SXU3NlZnLU1jSWxCV0xzLUtIUXdsUExQNmJXRXVQMXlPMEx0QnlKenVWQ09Ga3BWSHVONnFFRF9VRlRmX2ZpRXJCN1VEMFhCQ0VVR3VmUGowVURtMzU2YVVnc3Y4bFBXNg?oc=5",
+     "published": "2026-12-30T12:21+00:00",
+     "summary": "OpenAI Lets You Update Your Business Name In ChatGPT Once Every 60 Days Search Engine Roundtable"
     },
     {
-     "title": "Anthropic Halts Spyware-Style Hidden Device Profiling in Claude Desktop After Discovery",
-     "source": "WinBuzzer",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTZPNUQxWGdzc3R6NVF3a2FDak5aT0VuYlA1aDU1bG1RWTJXUW5vTW9pY2JyU3djY04yblNaaTJhWWE4dUJXRTNOREZmeFpMM2otS3dwVURiRzk4WU9oVmpxeDJBOHVaWTFZYkNkeHFNOEZqNGJCbGNIcHdJMGlIb3daZUxlaGppOFctUmZTRmxvc01sOEd2M0ppWEVHQWFXNk5iRDB2eno0N2pVVm56Q3hpS2g4WFRrUWhoV09ra01lWWdDSkR3?oc=5",
-     "published": "2026-12-30T10:22+00:00",
-     "summary": "Anthropic Halts Spyware-Style Hidden Device Profiling in Claude Desktop After Discovery WinBuzzer"
+     "title": "Qwen-Audio-4 vs GPT Live 1.1: Price, Standby, No Scores",
+     "source": "OrcaRouter",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NZGxuX1owc1A3WUJDQnE3bHlYSXlpSlVlbkJWZ0pTNXhmR0huZ0VvQW1XZWZZVjh3VlBOQmgwNERUS0FETEV0aUdoMFlweWlxdU02d2M5c0d6TWxGaGJsbU9iek4yVWdfa0Zv?oc=5",
+     "published": "2026-12-30T12:01+00:00",
+     "summary": "Qwen-Audio-4 vs GPT Live 1.1: Price, Standby, No Scores OrcaRouter"
     },
     {
-     "title": "Forget biryani: Boiled eggs emerged as India's most searched recipe on ChatGPT in 2026",
-     "source": "Onmanorama",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2Vqd01nTENpYVVwbkhNRFI3SU1LZ3hqbkR6aUhLZTh3LTZZbTIyLTJsSUs2aHVGQlFtZU1YMG9OMmJQT2J0UmlTNTRlM3pKcElCQS1qckVBTmlxcTRLU1o1WEcxM3J5SDRsSVNJUVRaTWJlWTJBNDRtVkJqNGJfMFA3c1A0NEpHTFd1ZnRRc3Zvcnp3?oc=5",
-     "published": "2026-12-30T10:07+00:00",
-     "summary": "Forget biryani: Boiled eggs emerged as India's most searched recipe on ChatGPT in 2026 Onmanorama"
+     "title": "The Sequence Learning Loop - Issue #1003: Last Week in AI: The Zero-Piece Jigsaw",
+     "source": "TheSequence | Jesus Rodriguez",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sMHRMckYzVHp6NkJZXzhhY1FyQnpXOFhQRUF3Z0VRNFNsLV94MDIwaEcwV2dhall4RG05NDVzWWVwb0JaMEtla2lTa3dPMEpGZW4yLWFHRFpQY3F6LWpzZzE2bV93bEVZVDJVOW1xYXNOd1NBWFZuNXE2bw?oc=5",
+     "published": "2026-12-30T12:01+00:00",
+     "summary": "The Sequence Learning Loop - Issue #1003: Last Week in AI: The Zero-Piece Jigsaw TheSequence | Jesus Rodriguez"
     }
    ],
    "failed_feeds": []
