@@ -1,8 +1,10 @@
 {
  "brief_date": "2026-12-30",
  "weekday": "Wednesday",
- "generated_at_lisbon": "2026-12-30T07:54:33+00:00",
- "blocks_failed": [],
+ "generated_at_lisbon": "2026-12-30T11:13:14+00:00",
+ "blocks_failed": [
+  "ipma_warnings"
+ ],
  "sections_today": {
   "pt_news": true,
   "housing": false,
@@ -13,8 +15,8 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,393.40</td><td class=\"n\"><span class=\"down\">-0.34%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,936.33</td><td class=\"n\"><span class=\"down\">-0.61%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,455.94</td><td class=\"n\"><span class=\"down\">-0.05%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,459.00</td><td class=\"n\"><span class=\"up\">+0.05%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,087.75</td><td class=\"n\"><span class=\"up\">+0.24%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,810.00</td><td class=\"n\"><span class=\"muted\">-0.00%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0629</td><td class=\"n\"><span class=\"down\">-0.44%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-29 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Fog, 9–15°C, rain 13% (0.1 mm), wind 14 km/h NW (gusts 27). Sun 07:55–17:23.</div><div class=\"mv\"><b>Tomorrow</b>: Partly cloudy, 10–14°C, rain 3% (0.1 mm), wind 21 km/h N (gusts 41). Sun 07:55–17:23.</div><div class=\"mv\"><b>IPMA Orange: Agitação Marítima</b> (2026-12-31T12:00:00 to 2027-01-01T09:00:00) Ondas de noroeste com 5 a 5,5 metros de altura significativa e período de 15 a 16 segundos, podendo atingir 10 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2026-12-31T12:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2027-01-01T09:00:00 to 2027-01-02T00:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,393.40</td><td class=\"n\"><span class=\"down\">-0.34%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,936.33</td><td class=\"n\"><span class=\"down\">-0.61%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,455.94</td><td class=\"n\"><span class=\"down\">-0.05%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,456.00</td><td class=\"n\"><span class=\"up\">+0.01%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,102.50</td><td class=\"n\"><span class=\"up\">+0.29%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,788.00</td><td class=\"n\"><span class=\"down\">-0.05%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0613</td><td class=\"n\"><span class=\"down\">-0.58%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-29 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Fog, 9–15°C, rain 8% (0.1 mm), wind 16 km/h NW (gusts 30). Sun 07:55–17:23.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 10–14°C, rain 3% (0.3 mm), wind 21 km/h N (gusts 39). Sun 07:55–17:23.</div>",
   "movers": "<div class=\"mv\"><b>GEMI</b> <span class=\"up\">+16.85%</span> $1.56 — <!--CAUSE:GEMI--> <a href=\"https://www.cryptoprowl.com/releases/zcash-will-be-fully-post-quantum-by-end-of-january-cameron-winklevoss-says-8558\">CryptoProwl</a></div><div class=\"mv\"><b>ARQQ</b> <span class=\"up\">+6.11%</span> $19.28 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQVzhrSjJGOUVUdW1Qb3NfYkVjenNKUnp2NFJlWkpyYld5aUROZmJ0ME8wckpOdGxZaGZ5eG5UU2hZS0lISnYyNDNnQ2xzTHpvTjl0YUV1R3RwcUZrUGFpazRiN0p4aHlSQjR4SmU5SHVnamRlTW5ZUnNJSENUSTRtcE9BelBqMmVsbUlXMkdHOA?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>MU</b> <span class=\"down\">-4.54%</span> $712.35 — <!--CAUSE:MU--> <a href=\"https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html\">Yahoo Finance</a></div><div class=\"mv\"><b>BMNR</b> <span class=\"down\">-4.06%</span> $12.75 — <!--CAUSE:BMNR--> <a href=\"https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends\">decrypt</a></div>"
  },
  "watchlist": {
@@ -70,16 +72,16 @@
      "published": "2026-12-29T12:39+00:00"
     },
     {
+     "title": "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
+     "source": "Stocktwits",
+     "link": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-face-emboldened-china-in-2027-huawei-touts-record-150b-sales/cNdytDnRaQP",
+     "published": "2026-12-30T08:26+00:00"
+    },
+    {
      "title": "MU Risks Its Longest Losing Streak Of 2026 As China Deadline Looms — Analyst Downplays Memory Price Crash Fears",
      "source": "Stocktwits",
      "link": "https://stocktwits.com/news-articles/markets/equity/mu-risks-longest-losing-streak-2026-china-deadline-analyst-downplays-memory-price-crash-fears/cNdyrZORaQR",
      "published": "2026-12-30T07:37+00:00"
-    },
-    {
-     "title": "Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity",
-     "source": "Benzinga",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/microns-deep-discount-walmart-baffles-062513768.html",
-     "published": "2026-12-30T06:25+00:00"
     }
    ],
    "BMNR": [
@@ -90,16 +92,16 @@
      "published": "2026-12-29T16:34+00:00"
     },
     {
-     "title": "Bitmine Immersion Technologies (NASDAQ: BMNR) Pivots From ETH Accumulation To Share Buybacks As Self-Imposed 5% Supply Cap Bites",
-     "source": "Foreign Policy Journal",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRXlvOXVzYXJ5QkppNTkxaThGZENwYjRpQnFkMmxncnNKZ0swcmhvTkxISzMxRExkeFR1SzBZNUJHQkJES3pvOW4tOFNOMEZxbURmU3ZUVGxjUlgtem1GUFVhVHhGT0lSbnQzZzJoTV9oMDR0cTkxbzdkN28zTlVPbFdTLVROalNvZEN1ajRLMFFlZ0V1d25wRTgyQTBRRGlJUHAzYWVJR3JEZHZQV0R0QUZXdEltbFZsRjN2UU9sdEw4MVFfRl9VS2QzNU4yZlhfNVRPY2laM0ZyanZ1bXltVExlTTJndU9FdDlPdDFUa2gtNTJJc2Y4RHlobTQwT1ptQzdF?oc=5",
-     "published": "2026-12-30T03:53+00:00"
+     "title": "Key facts: BitMine bought back shares; ended 76-week Ether streak; staked about 5.2 million ETH",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcjNnenBrMEluSGt1bHV3STMyYWhzeHBDM1A0Ykd0Q1BTLTRVVzFXM2FncTh4anVBYUxqOUJxWFBhMDVRclNlZVJkRTdoWmg5ZEZCdkxhMEdaZlV0dUVzai0tU0ZualRQcW9CNlVuTWJVTkQwNTlYakk0TW9fUVJZQlVoaXltR0diRnc2TTNXUlE3ZmF2OEl2UzlkMmZZU1ZwWkhwSHVSMWp1TWZQYklmMXAyZmxuckQtUWowWG9BVFhNLXlRcVFnVUI0UnhTd0lWNE9SalphZlRrMDRROUZlRThZOFU1Y0tBUHc?oc=5",
+     "published": "2026-12-30T08:00+00:00"
     },
     {
-     "title": "BitMine Immersion Technologies (BMNR) Falls 4.1%, GF Score 50/100",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU3N3U3FVNTlhaTBMV0EtY05PLXRlYl9PTzYwdW8tR0Y1MnpjMXcyblE2Zm9zLWNKZ25OdFFtOGVmZDhfRW8ydUlXNklpRUxubXBnSEU3SnMyWlZhTGkyUFJSZ1dXdTh6TEVwMkhGNVlVVFRlbWMxXzktUDNwb1BGbm9FNHdGSmQzRWxVTWZndWN1X2tYcW9seEE2X3p3RzQ?oc=5",
-     "published": "2026-12-29T22:30+00:00"
+     "title": "BMNR Dec 2026 7.500 call (BMNR261231C00007500) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qamRRV2Z2bVhBTnIxc3VpTkRGa2ZRTHNQTzBOcmp2WGdhRkhrUW9YdGVkaGR0OTZGYlVJYVpiVTRNbFRJV0xUbG5uRERaXy1sQzZoRTZjUGNRVEJzUGhnejFSODlPUQ?oc=5",
+     "published": "2026-12-30T04:20+00:00"
     }
    ]
   }
@@ -202,46 +204,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "Pentágono alerta para avanços chineses na preparação de ataque a Taiwan",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/pentagono-alerta-para-avancos-chineses-na-preparacao-de-ataque-a-taiwan_n1788508",
-     "published": "2026-12-30T07:52+00:00",
-     "summary": "As Forças Armadas chinesas reforçaram em 2026 a preparação para uma eventual invasão anfíbia de Taiwan, segundo o Pentágono, que não precisou se Pequim terá, em 2027, capacidade para vencer um conflito pela ilha que env…"
-    },
-    {
-     "title": "Afinal os EUA atacaram por medo de Cuba?",
+     "title": "Água em Lisboa sobe 46 cêntimos por mês em 2027",
      "source": "Observador",
-     "link": "https://observador.pt/programas/ainda-bem-que-faz-essa-pergunta/afinal-os-eua-atacaram-por-medo-de-cuba/",
-     "published": "2026-12-30T07:51+00:00",
-     "summary": "O ataque a Havana que Trump jura a pés juntos que foi em defesa e a nova aposta de segurança da PJ contra o Cibercrime."
+     "link": "https://observador.pt/2026/12/30/agua-em-lisboa-mais-cara-46-centimos-por-mes-para-maioria-dos-clientes-em-2027/",
+     "published": "2026-12-30T11:13+00:00",
+     "summary": "Água sofre um novo aumento de preço em Lisboa a partir do início do ano. Para a maioria dos clientes domésticos da EPAL, a atualização representa mais 46 cêntimos na fatura mensal."
     },
     {
-     "title": "\"A intervenção militar dos EUA em Cuba era muito previsível\"",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/gabinete-de-guerra/a-intervencao-militar-dos-eua-em-cuba-era-muito-previsivel/",
-     "published": "2026-12-30T07:50+00:00",
-     "summary": "Francisco Proença Garcia admite que os EUA só atacaram Cuba porque sabem que têm poder para tal. O investigador critica ainda a ineficácia do Conselho de Segurança da ONU perante este conflito."
-    },
-    {
-     "title": "Universidade de Macau identifica como antimalárico atua contra cancro da pele",
+     "title": "Ucrânia e Rússia. Ataques mútuos matam e cortam eletricidade na véspera de tréguas",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/universidade-de-macau-identifica-como-antimalarico-atua-contra-cancro-da-pele_n1788507",
-     "published": "2026-12-30T07:49+00:00",
-     "summary": "Uma investigação da Universidade de Macau (UM) identificou o mecanismo através do qual um medicamento contra a malária pode travar o crescimento e a propagação do melanoma, um tipo agressivo de cancro da pele, anunciou…"
+     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/ucrania-e-russia-ataques-mutuos-matam-e-cortam-eletricidade-na-vespera-de-treguas_n1788554",
+     "published": "2026-12-30T11:12+00:00",
+     "summary": "A várias horas de começar uma trégua de 48 horas acordada para o Ano Novo, Moscovo atacou Kiev e outras cidades ucranianas enquanto a Ucrânia também atacou as zonas de fronteira, a Crimeia e a região do Mar Negro."
     },
     {
-     "title": "Reunião do Conselho de Segurança da ONU termina sem medidas",
+     "title": "Sinistralidade rodoviária: o que está a falhar?",
      "source": "Observador",
-     "link": "https://observador.pt/2026/12/30/conselho-de-seguranca-da-onu-termina-reuniao-sobre-ataque-a-cuba-sem-tomar-medidas/",
-     "published": "2026-12-30T07:47+00:00",
-     "summary": "Reunião de emergência do Conselho de Segurança da ONU sobre ataque dos EUA a Cuba acaba sem decisões, apesar dos apelos de Guterres e das críticas à operação por violação do direito internacional."
+     "link": "https://observador.pt/programas/explicador/sinistralidade-rodoviaria-o-que-esta-a-falhar/",
+     "published": "2026-12-30T11:12+00:00",
+     "summary": "Novo balanço dá conta de 18 mortos. Alain Areal (PRP) critica falta de estratégia. Carlos Barbosa (ACP) fala em ensino obsoleto. Manuel João Ramos (ACAM) alerta para falta de investimento."
     },
     {
-     "title": "Remessas entre China e Macau atingem 8,7 milhões de euros nas primeiras semanas",
+     "title": "Inflação em 2026 atingiu 3,1%",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/30/inflacao-em-2026-ficou-nos-31-em-dezembro-precos-desaceleraram/",
+     "published": "2026-12-30T11:10+00:00",
+     "summary": "Em dezembro a inflação desacelerou. Mas no conjunto do ano a taxa acelerou para 3,1%, face aos 2,3% em 2025."
+    },
+    {
+     "title": "Inflação desce para 3% em dezembro",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/economia/remessas-entre-china-e-macau-atingem-8-7-milhoes-de-euros-nas-primeiras-semanas_n1788499",
-     "published": "2026-12-30T07:45+00:00",
-     "summary": "O novo serviço de pagamentos transfronteiriços entre a China e Macau movimentou mais de 62 milhões de yuan (8,72 milhões de euros) nas primeiras duas semanas após o lançamento, anunciou a Autoridade Monetária de Macau (…"
+     "link": "https://www.rtp.pt/noticias/economia/inflacao-desce-para-3-em-dezembro_n1788555",
+     "published": "2026-12-30T11:09+00:00",
+     "summary": "É uma taxa inferior em 0,4 pontos percentuais à observada no mês anterior, de acordo com dados revelados na estimativa rápida do Instituto Nacional de Estatística. Esta desaceleração é explicada essencialmente pela dimi…"
+    },
+    {
+     "title": "Cuba. Papa pede diálogo para evitar \"espiral de violência\"",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/mundo/cuba-papa-pede-dialogo-para-evitar-espiral-de-violencia_n1788553",
+     "published": "2026-12-30T10:50+00:00",
+     "summary": "O papa Leão XIV pediu hoje aos Estados Unidos e a Cuba que dialoguem para \"evitar qualquer ação que possa agravar ainda mais a situação dos cubanos\" e travar a \"espiral de violência\"."
     }
    ],
    "failed_feeds": []
@@ -281,46 +283,46 @@
   "labs": {
    "items": [
     {
-     "title": "Nexdata Details How It Collects Active Perception Data for Robot Learning",
-     "source": "The Detroit News",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcy1iXzZJVFBKS2ZENjFKSzYxOXpQb21HQnpTZWRQWVlibUR3YlRNSXk1V3c3SkQxOHBXRUUxZlNSd19fbEtDemdkOW0tY0d0MmFkd0NvaTY5VUZka0l6emVsNVdoR0FlaTNuTnJfOWZyNFYtQTJXenIyZVJfVEZieWdGUjFNM2lIQjExa25FVU1mbDlEbF9SbFpmZklkY2lxTWJieVl4X0pOWTB5RHlaaWU2UmZSUXAzOWpGTVdHTFpFRnY0Q1gxYw?oc=5",
-     "published": "2026-12-30T07:47+00:00",
-     "summary": "Nexdata Details How It Collects Active Perception Data for Robot Learning The Detroit News"
+     "title": "Why Wall Street Loves Claude’s New 5.6 Models and What That Means for Anthropic Stock",
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXhLbmJzdTctNzNNNXRNSHR1WVY2akQ2VUM3X1lNOHZTd1NNVno0cXNuSVdieER2dVR6WklSZEJxaldtU01OWEtUWDNqTE14NGJWcHJQQ29fUlp1UWwzVEpEb1YzYW54OC1peG8yZTQ5M3d6V2dMd2NXSkpzUnVTaEhPX2pVbXNpZWFnOUEybTdMdjJoTmF4M2g2bk9WRkFkX25GZjlqS3RaNEQwRk1rU19IUTJRSXhOX0pPSmZOWWJpdG9FVzd3?oc=5",
+     "published": "2026-12-30T10:47+00:00",
+     "summary": "Why Wall Street Loves Claude’s New 5.6 Models and What That Means for Anthropic Stock Barchart.com"
     },
     {
-     "title": "ChatGPT limits reset again: OpenAI calls it the last for now",
-     "source": "Notebookcheck",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0U5M05jNXJhUjF1VXNzc0NSNlhFOUdPUXduZXBXZEVUaFR5Y1ZYX3BCRnBRSDVtVzItUnVldC1rcGEtdENUeW8wdkFsREVTUFRmdUZvVlpwc3puYnNyOFZTaWdacXVvRG5oelZKX1pwYlVmbTRDR0tpdTk1N3VNc1RWYVh1MVczX0NEUl9EckFCZU9RYzFCaU5zRXF5V2FVRVpLbmpfbw?oc=5",
-     "published": "2026-12-30T07:34+00:00",
-     "summary": "ChatGPT limits reset again: OpenAI calls it the last for now Notebookcheck"
+     "title": "ChatGPT Ads Excludes General Questions on Sensitive Topics",
+     "source": "https://www.thekeyword.co/",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04dzZTdWVsb3dCZHRjeGRDZFFxNjBubWFoNkM3Ml8yd3hkM0dzWHdMa25qXzR4SDA2Y2Vybl9QUVE2YzlLMTdvSU5iS0ZVLXFGalloMVZZaEd3S2Z1bkpoV0JrbE9zZGV5d05CbHhBUQ?oc=5",
+     "published": "2026-12-30T10:34+00:00",
+     "summary": "ChatGPT Ads Excludes General Questions on Sensitive Topics https://www.thekeyword.co/"
     },
     {
-     "title": "Claude Desktop Umber Finch: 153 Queries, 136 Fields",
-     "source": "shattered.io",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdXdSRFFzZ2Y5RmpIYVpZR25FQnZfb0pBTDBzRVc3QUc0VlpzWTdGTXJSYzVDZEFYdE85amhSX3daVXVha3NKQWZKblJDRER1VDZnOGdDczdUbzktMHJUTkRGNlRROWxyTGlYdVEwWjRPRTBfakNaVC1RQjN6enB3dU5Ceno4Y1lwRTlSWUwxc3c?oc=5",
-     "published": "2026-12-30T07:18+00:00",
-     "summary": "Claude Desktop Umber Finch: 153 Queries, 136 Fields shattered.io"
+     "title": "ChatGPT Ads Bars Landing Pages That Link to Instagram",
+     "source": "https://www.thekeyword.co/",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yVnlSejdXb1ktLV9MZ2VpVkNuQ21xSTJsWFE4Z3ZMVG9RZldZNnBBb09zUGFVMkZkWklEQmFnZXhnTDlwSTNJNU9RQWNTbEhpQmd2cE9TckxaRWM2VFZ6Z3dSam1hYkt1SWc?oc=5",
+     "published": "2026-12-30T10:34+00:00",
+     "summary": "ChatGPT Ads Bars Landing Pages That Link to Instagram https://www.thekeyword.co/"
     },
     {
-     "title": "Claude Code Spinner Verbs: Full List, Meanings, Off Switch",
-     "source": "Fello AI",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkVnFHeTBEY3BKdms3RU1ETFpUcndRRU9Fa041YTk1TlRka0c5ZDhjYTJqR3FKMEZHQ0pCZklnSHBWRDAzVDhTQkFaNUtxeGRncEJsaU9BSjZidw?oc=5",
-     "published": "2026-12-30T07:09+00:00",
-     "summary": "Claude Code Spinner Verbs: Full List, Meanings, Off Switch Fello AI"
+     "title": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVdieGw0bkEtelM3WnkzTVpwbWRPUGVvcWY3Ri10OTY1bE1ldUd3Q3B1d0g0YkpMVERLNEJYNGFJRUJkREFJUmxuVldDRk9rQ3Zpd3JRR3J5VXk3Um91V09pcG5iU3FlX1czUXZ2dFZFcXhEZzVlMHBPVVp2ZGJCai1QYWpsVEk5Vm9uRUpiSTBwd05rdXcyUHM5WVREZVE?oc=5",
+     "published": "2026-12-30T10:30+00:00",
+     "summary": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’ Yahoo Finance"
     },
     {
-     "title": "OpenAI Loses Ground to Anthropic as Altman Replacement Talk Emerges",
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObG13c1U0RGptNG12bFc5bHhEWmRvNFdzaEhUSWdXeUFQNndiaFFYWlBHdXhSSzhGWlJPU3YwN3l3dGZCT2d0UUQ5VFJJSkF5U2hVaHhESHJScmQzcUFKUE05dnJDVkFNbXdEVmVuT3lzbjh2TDJuU3lZTklzV0RDZVVmUk5xWlpx?oc=5",
-     "published": "2026-12-30T06:18+00:00",
-     "summary": "OpenAI Loses Ground to Anthropic as Altman Replacement Talk Emerges 조선일보"
+     "title": "Anthropic Halts Spyware-Style Hidden Device Profiling in Claude Desktop After Discovery",
+     "source": "WinBuzzer",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTZPNUQxWGdzc3R6NVF3a2FDak5aT0VuYlA1aDU1bG1RWTJXUW5vTW9pY2JyU3djY04yblNaaTJhWWE4dUJXRTNOREZmeFpMM2otS3dwVURiRzk4WU9oVmpxeDJBOHVaWTFZYkNkeHFNOEZqNGJCbGNIcHdJMGlIb3daZUxlaGppOFctUmZTRmxvc01sOEd2M0ppWEVHQWFXNk5iRDB2eno0N2pVVm56Q3hpS2g4WFRrUWhoV09ra01lWWdDSkR3?oc=5",
+     "published": "2026-12-30T10:22+00:00",
+     "summary": "Anthropic Halts Spyware-Style Hidden Device Profiling in Claude Desktop After Discovery WinBuzzer"
     },
     {
-     "title": "GPT-6.3 hits 95.6% compliance editing model weights without gradients",
-     "source": "MLQ.ai",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlZ2S2drUURxa0R0cXJZY3BHREk5VVpOT0R3SC10WE16UHMwZ0xFQjc3UEx3YWFUTU5aZnVMQVNtNVFIdXBSdk4zbTdoakxRV3Z2aEJnZjFaUC1YWXZDZ0FmREZ0R2Fnb1pNUXcwX0ZjaFpnUzYwNldHeGE3d1FIRXZLeWtvd21PYURIMmdiWTU?oc=5",
-     "published": "2026-12-30T06:05+00:00",
-     "summary": "GPT-6.3 hits 95.6% compliance editing model weights without gradients MLQ.ai"
+     "title": "Forget biryani: Boiled eggs emerged as India's most searched recipe on ChatGPT in 2026",
+     "source": "Onmanorama",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2Vqd01nTENpYVVwbkhNRFI3SU1LZ3hqbkR6aUhLZTh3LTZZbTIyLTJsSUs2aHVGQlFtZU1YMG9OMmJQT2J0UmlTNTRlM3pKcElCQS1qckVBTmlxcTRLU1o1WEcxM3J5SDRsSVNJUVRaTWJlWTJBNDRtVkJqNGJfMFA3c1A0NEpHTFd1ZnRRc3Zvcnp3?oc=5",
+     "published": "2026-12-30T10:07+00:00",
+     "summary": "Forget biryani: Boiled eggs emerged as India's most searched recipe on ChatGPT in 2026 Onmanorama"
     }
    ],
    "failed_feeds": []
