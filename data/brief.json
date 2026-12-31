@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-31",
  "weekday": "Thursday",
- "generated_at_lisbon": "2026-12-31T06:23:07+00:00",
+ "generated_at_lisbon": "2026-12-31T07:57:12+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -13,9 +13,9 @@
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,331.44</td><td class=\"n\"><span class=\"down\">-0.84%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,729.82</td><td class=\"n\"><span class=\"down\">-0.83%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">49,962.51</td><td class=\"n\"><span class=\"down\">-0.98%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,374.75</td><td class=\"n\"><span class=\"down\">-0.23%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">27,770.50</td><td class=\"n\"><span class=\"down\">-0.18%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,146.00</td><td class=\"n\"><span class=\"down\">-0.34%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0595</td><td class=\"n\"><span class=\"down\">-0.32%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-30 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Partly cloudy, 9–14°C, rain 13% (0.1 mm), wind 21 km/h N (gusts 38). Sun 07:55–17:23.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 9–14°C, rain 5%, wind 16 km/h W (gusts 29). Sun 07:55–17:24.</div><div class=\"mv\"><b>IPMA Orange: Agitação Marítima</b> (2026-12-31T12:00:00 to 2027-01-01T09:00:00) Ondas de noroeste com 5 a 5,5 metros de altura significativa e período de 15 a 16 segundos, podendo atingir 10 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2026-12-31T12:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2027-01-01T09:00:00 to 2027-01-02T18:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
-  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"up\">+17.89%</span> $22.73 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxORFFPT05oWFFkdmFFWmtPanRUbHJPRlVFUlRZMGZQSWFKenlYb3plcHF1ZUs0QWJ1TmNiMWttZDIyN0JHbGlHbjRpVXA0VDRfc1ZhWDNlNnFZamZQZ3o5TDVrYURiY3hqZDJuUlNEd1B2U21VUWwzYk1IbjNVYUNzeDEzTjhwRFU3SWJOT2hFNklrNHQydzlFUw?oc=5\">Quantisnow</a></div><div class=\"mv\"><b>NET</b> <span class=\"up\">+4.90%</span> $417.01 — <!--CAUSE:NET--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html\">Insider Monkey</a></div><div class=\"mv\"><b>BTC</b> <span class=\"up\">+4.91%</span> $51,132.00 — <!--CAUSE:BTC--> <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQT3BGXzlkcXNmelhLMFNEMXZsV21UUDM0eXBQOGhoOHI4YVpUMXNqTjE3NElybkVFVERPYW96UUtYckxnQnd6YzdxQlFma2xLZ2ZaYXROVmR0TG9xR2c2SVlLTlBaYllqVTdlOWRtX29SQ0FqZ2RNMGM4SHpzNWdJSlc1QUotN0x6djB4NmM0SHRROWRuQTFNMVhrLWhhT2c?oc=5\">深潮TechFlow</a></div><div class=\"mv\"><b>ETH</b> <span class=\"up\">+4.39%</span> $1,647.16 — <!--CAUSE:ETH--> <a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQeWxocVhDcm13all2dkNUYWZ2aTdVajF6bllsV2RiUjlUMk9iSlR0TFNHaHo3VFlhZ2RhZ0xDWExxaFdWd2VGU1ozRy1TNUtWSmkteE5abDRSc0lKM0tMX2Fwb2wtSFRzdVZsX3FCLU1oMWJSQ3ZiZV8xWWlGU29fRURKT1hzY2ptY0w2LWFCSGR6R1JYczN2M3VMVzdLczZY?oc=5\">Traders Union</a></div>"
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,331.44</td><td class=\"n\"><span class=\"down\">-0.84%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,729.82</td><td class=\"n\"><span class=\"down\">-0.83%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">49,962.51</td><td class=\"n\"><span class=\"down\">-0.98%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,363.25</td><td class=\"n\"><span class=\"down\">-0.38%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">27,721.00</td><td class=\"n\"><span class=\"down\">-0.35%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,080.00</td><td class=\"n\"><span class=\"down\">-0.47%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0575</td><td class=\"n\"><span class=\"down\">-0.51%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-30 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 10–14°C, rain 13% (0.2 mm), wind 21 km/h N (gusts 38). Sun 07:55–17:23.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 9–14°C, rain 5% (0.3 mm), wind 16 km/h W (gusts 28). Sun 07:55–17:24.</div><div class=\"mv\"><b>IPMA Orange: Agitação Marítima</b> (2026-12-31T12:00:00 to 2027-01-01T09:00:00) Ondas de noroeste com 5 a 5,5 metros de altura significativa e período de 15 a 16 segundos, podendo atingir 10 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2026-12-31T12:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2027-01-01T09:00:00 to 2027-01-02T18:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
+  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"up\">+17.89%</span> $22.73 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxORFFPT05oWFFkdmFFWmtPanRUbHJPRlVFUlRZMGZQSWFKenlYb3plcHF1ZUs0QWJ1TmNiMWttZDIyN0JHbGlHbjRpVXA0VDRfc1ZhWDNlNnFZamZQZ3o5TDVrYURiY3hqZDJuUlNEd1B2U21VUWwzYk1IbjNVYUNzeDEzTjhwRFU3SWJOT2hFNklrNHQydzlFUw?oc=5\">Quantisnow</a></div><div class=\"mv\"><b>NET</b> <span class=\"up\">+4.90%</span> $417.01 — <!--CAUSE:NET--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html\">Insider Monkey</a></div><div class=\"mv\"><b>BTC</b> <span class=\"up\">+5.50%</span> $51,213.00 — <!--CAUSE:BTC--> <a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbTZzc2g1LXJtWXc4LWxFN3NBdE0xcTRkSTZ5S3JSb2Z3WVk5X1pwMVJpNnRsY1FEZ0F2WXM0TzlYenp0Z1pUUmE3d2tzdEhMNzllQnhFSWdKa3BVQ1VXM1Atb1hJRkt1MHNsZEJHX0dfWWxWdHVyTmJJWHFKVDRXRjEyb1ZwZjNFcWdhSVlMbUJrbkhXLWU3eVB6b3hDM0RzQVF3QWo0cHpfWXdpWGU0VWJnTUdPWHlwS29nWFBQYVlmUWtyQWx0YWtpeUdNU1ZaTGV6UnUyM0dpTjdiWVNjY1A0cnR5SnVsN3RBUA?oc=5\">www.tmgm.com</a></div><div class=\"mv\"><b>ETH</b> <span class=\"up\">+4.69%</span> $1,645.65 — <!--CAUSE:ETH--> <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9DbWN3OS1mVWtEQ1BlSGdBTkZYVXVndm1wTjlQLUVHbDF2eFZ3N1h6NGgzaVplTFNyLXhzM0w3MEQyanZMUHNZdFQ0X2FjSzFWaEFWMV9FME5tUkxNSlJnbjBXZkxZM1I0Z0V6cXpDRWRITFVvMkE?oc=5\">OG Prediction Markets</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-30",
@@ -64,42 +64,42 @@
    ],
    "BTC": [
     {
-     "title": "After 425 Days of Bitcoin’s Decline, Institutional Price Targets for 2027 Range From $10,000 to $200,000",
-     "source": "深潮TechFlow",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT3BGXzlkcXNmelhLMFNEMXZsV21UUDM0eXBQOGhoOHI4YVpUMXNqTjE3NElybkVFVERPYW96UUtYckxnQnd6YzdxQlFma2xLZ2ZaYXROVmR0TG9xR2c2SVlLTlBaYllqVTdlOWRtX29SQ0FqZ2RNMGM4SHpzNWdJSlc1QUotN0x6djB4NmM0SHRROWRuQTFNMVhrLWhhT2c?oc=5",
-     "published": "2026-12-31T06:15+00:00"
+     "title": "Bitcoin Price Forecast: CryptoQuant sees BTC reaching $84K in 2027 as bottoming continues",
+     "source": "www.tmgm.com",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbTZzc2g1LXJtWXc4LWxFN3NBdE0xcTRkSTZ5S3JSb2Z3WVk5X1pwMVJpNnRsY1FEZ0F2WXM0TzlYenp0Z1pUUmE3d2tzdEhMNzllQnhFSWdKa3BVQ1VXM1Atb1hJRkt1MHNsZEJHX0dfWWxWdHVyTmJJWHFKVDRXRjEyb1ZwZjNFcWdhSVlMbUJrbkhXLWU3eVB6b3hDM0RzQVF3QWo0cHpfWXdpWGU0VWJnTUdPWHlwS29nWFBQYVlmUWtyQWx0YWtpeUdNU1ZaTGV6UnUyM0dpTjdiWVNjY1A0cnR5SnVsN3RBUA?oc=5",
+     "published": "2026-12-31T07:56+00:00"
     },
     {
-     "title": "BTC price at 2 AM EST on Dec 31, 2026",
-     "source": "Robinhood",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWstQnM4RTZiMXlXTkFqR2R3dFF3TEV2NTJTVFc5RlZzZTRrV0NLdUMzczdzVUd6NjBER0todTIwUzhpVTRubVhySVdXUUhidFRJcnFmUng4WjVnYkoyQW1HbnVVUklPcWtwZTZ3TlhsVkRSVS1PSGRxbVhmU1czUGFZNEZLNlVkdG82OGZoVEVmaFlMWkw4dW9OTHNpRnI1NURKaGczT3Jnbm40ekVv?oc=5",
-     "published": "2026-12-31T06:08+00:00"
-    },
-    {
-     "title": "Bitcoin price Today at 1:05 am ET Prediction & Odds - Bitcoin",
+     "title": "Bitcoin price Today at 2:55 am ET Prediction & Odds - Bitcoin",
      "source": "OG Prediction Markets",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94eDJQWkpWN0dnNnlUSjRRWVMtXzAzZTNoTXdBQ1pMVDFsb2dKS0FOLWV0d0doZFNpWDA3d0RYRnJPelVVMkJ1SV9TS3pIUUUzd3YxTE1zX2pUbXFQYTM5bmRmVHVDaE42VTVXOTRhVVFoRks4?oc=5",
-     "published": "2026-12-31T06:04+00:00"
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LYm1KSWhNQ3dGb0NwNU8tNC1IcERiVl9kRlJfZ0phd0YyYjRDTTN2S0ZvcjJ2b2pwaTJ6SElZNUpJTjh3VDRrOUlydUtQSzVzMm13UWt4RkJCVEI3YWRzVVZ3STdSOUxabDh5S0dlYmczTWpN?oc=5",
+     "published": "2026-12-31T07:54+00:00"
+    },
+    {
+     "title": "Crypto price predictions 2027: Dogecoin, Venice Token (VVV), Near Protocol",
+     "source": "Invezz",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQkVRc1ZMN0E5b2lFckRQRTQySnZScU1qajVTdmVkQjBhTWFxZmVxa0dvdXlxNjRBbG90aG5DQnpJNUtZZEJRTnIyUWR4MXRNaVFCNVNhRHBnaVJfeHVibk9QN2NfNElDX3IwcldEZmVOODhqR25VUjlnbld2NHNJdVBJQ2w1elBUVEpJYm54RlNGLWdsWDNya0hhTUduaGlhRzhzVzFDZ2FKLXhJaG5aNQ?oc=5",
+     "published": "2026-12-31T07:42+00:00"
     }
    ],
    "ETH": [
     {
-     "title": "Ethereum price prediction: Bullish setup with upside focus toward $1,682 resistance",
-     "source": "Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeWxocVhDcm13all2dkNUYWZ2aTdVajF6bllsV2RiUjlUMk9iSlR0TFNHaHo3VFlhZ2RhZ0xDWExxaFdWd2VGU1ozRy1TNUtWSmkteE5abDRSc0lKM0tMX2Fwb2wtSFRzdVZsX3FCLU1oMWJSQ3ZiZV8xWWlGU29fRURKT1hzY2ptY0w2LWFCSGR6R1JYczN2M3VMVzdLczZY?oc=5",
-     "published": "2026-12-31T06:13+00:00"
-    },
-    {
-     "title": "ETH price at 2 AM EST on Dec 31, 2026",
-     "source": "Robinhood",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNREl5MThkbGZPTldLYTB3a055MUIyZ3pYSHlGTkVwQ3NjZVI1MXRkQlhYczZ3LVJyNmh6cng1d2NZTWhuRHdOaUNHNkE4Ykx6NDF2MUxoUXUxVnRHbGZfLW5HOUQ0RV9TY3huN18xemc0cEJxcGtFYzNlcEUxTGlxN1BhYU5XODZIc28wZllWZ3V5aGducTZwLU8yRFZydUNrQUEwZXgtLXBxZmY4WFM0?oc=5",
-     "published": "2026-12-31T06:04+00:00"
-    },
-    {
-     "title": "Ethereum price Today at 4:00 am ET Prediction & Odds - Ethereum",
+     "title": "Ethereum price Today at 3:00 am ET Prediction & Odds - Ethereum",
      "source": "OG Prediction Markets",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PV1N3ZVBnYVk5b1ZITGtrMDRGbF9XaWZzOXZvcGQwUUVNdG9ZYTcwOWQxY20tM3lBX29XWVNnOG9hNWpWNDVOcHgwVXBoYzlCNi1udWREMEN3bklWVGZndWNWMkhGN3J6emdjOV9EQkQwY19YZ0E?oc=5",
-     "published": "2026-12-31T05:58+00:00"
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DbWN3OS1mVWtEQ1BlSGdBTkZYVXVndm1wTjlQLUVHbDF2eFZ3N1h6NGgzaVplTFNyLXhzM0w3MEQyanZMUHNZdFQ0X2FjSzFWaEFWMV9FME5tUkxNSlJnbjBXZkxZM1I0Z0V6cXpDRWRITFVvMkE?oc=5",
+     "published": "2026-12-31T07:50+00:00"
+    },
+    {
+     "title": "Ethereum price on 31 Dec at 2:50 am ET Prediction & Odds - Ethereum",
+     "source": "OG Prediction Markets",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xU2g3Q29TemZfcnVlVTJybmd5RFZibXcwNElCSEtJanNZM2xoUnZsUzJkaEFuM0hyWFc1SU5TQkZzdlFyMXBadEJ5WFlQVVdEaldXTzJxdEozYW9jYmxEMmpFWnJ3Q0NGdG4zd0ZnbzE4aGhTTHc?oc=5",
+     "published": "2026-12-31T07:50+00:00"
+    },
+    {
+     "title": "Ethereum price Today at 2:40 am ET Prediction & Odds - Ethereum",
+     "source": "OG Prediction Markets",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EQklaZlB3RW5MaEdJYWl0NVFiY3dnMW5sNmx3RmRtQVZFZ3NIa3lRVTJneUtPVGF0dDJMeEtPLU9uT2M1VW9zUS1kdWRWbnFvNzB4cVNsQmpxWDcySG1KNGdzdk5Pb0JwSk1PTHN0anlhLVppWFE?oc=5",
+     "published": "2026-12-31T07:38+00:00"
     }
    ]
   }
@@ -195,52 +195,59 @@
   "pt_news": {
    "items": [
     {
-     "title": "Safety and security in Portugal: Challenges ahead",
+     "title": "Adeus 2026 significa adeus a problemas?",
+     "source": "Observador",
+     "link": "https://observador.pt/programas/ainda-bem-que-faz-essa-pergunta/adeus-2026-significa-adeus-a-problemas/",
+     "published": "2026-12-31T07:54+00:00",
+     "summary": "O ano termina, mas os problemas mantém-se. Entre custo de vida, habitação, CPI em atraso e as dúvidas com o orçamento, 2027 promete ser um ano cheio de contas para pagar e problemas por resolver."
+    },
+    {
+     "title": "CIA: drones cubanos não tinham capacidade para atingir EUA",
+     "source": "Observador",
+     "link": "https://observador.pt/2026/12/31/cia-diz-que-drones-cubanos-nao-tinham-capacidade-para-atingir-eua/",
+     "published": "2026-12-31T07:50+00:00",
+     "summary": "As conclusões dos serviços secretos norte-americanos contradizem os alertas do Presidente dos Estados Unidos, Donald Trump, sobre a ameaça representada pelo alegado programa militar cubano,"
+    },
+    {
+     "title": "Formula 1: The Algarve’s biggest race yet",
      "source": "Portugal Resident",
-     "link": "https://www.portugalresident.com/safety-and-security-in-portugal-challenges-ahead/",
-     "published": "2026-12-31T06:20+00:00",
-     "summary": "Regardless of where we live, in a city, town or rural area, the challenges we face when it comes to safety and security are broadly similar. These include the effects The post Safety and security in Portugal: Challenges…"
+     "link": "https://www.portugalresident.com/formula-1-the-algarves-biggest-race-yet/",
+     "published": "2026-12-31T07:50+00:00",
+     "summary": "When Formula 1 returns to the Algarve between June 18 and 20, 2027, it will be a very different experience from the two previous visits of the world’s premier motorsport The post Formula 1: The Algarve’s biggest race ye…"
     },
     {
-     "title": "6h ISP sobe a 31 de dezembro mas baixa a 1 de janeiro",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/6h-isp-sobe-a-31-de-dezembro-mas-baixa-a-1-de-janeiro_a1_1788711",
-     "published": "2026-12-31T06:17+00:00",
-     "summary": ""
+     "title": "Irão: Trump pode avançar com ataques a larga escala em breve",
+     "source": "Observador",
+     "link": "https://observador.pt/liveblogs/trump-pondera-avancar-com-ataques-a-larga-escala-ao-em-breve-israel-ja-foi-informado/",
+     "published": "2026-12-31T07:47+00:00",
+     "summary": "Após reunião com membros da administração, Trump está inclinado para avançar com ataques em larga escala. Pentágono tem uma série de planos preparados e Israel está a ser informado dos progressos."
     },
     {
-     "title": "Antigo Presidente do Panamá condenado a 10 anos de prisão por branqueamento de capitais",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/antigo-presidente-do-panama-condenado-a-10-anos-de-prisao-por-branqueamento-de-capitais_n1788690",
-     "published": "2026-12-31T06:16+00:00",
-     "summary": "Um tribunal do Panamá condenou o antigo Presidente Ricardo Martinelli a 10 anos de prisão por branqueamento de capitais, num caso relacionado com o pagamento de milhões de dólares em subornos pela construtora brasileira…"
-    },
-    {
-     "title": "Beyond the beaches: the cultural life that brings Portugal together",
+     "title": "Embracing data centres – but at what (environmental) cost?",
      "source": "Portugal Resident",
-     "link": "https://www.portugalresident.com/beyond-the-beaches-the-cultural-life-that-brings-portugal-together/",
-     "published": "2026-12-31T06:15+00:00",
-     "summary": "Over the past 27 years, I have attended countless exhibitions, concerts and festivals, yet I am still discovering new experiences as every village, town and city has its own celebrations, The post Beyond the beaches: th…"
+     "link": "https://www.portugalresident.com/embracing-data-centres-but-at-what-environmental-cost/",
+     "published": "2026-12-31T07:45+00:00",
+     "summary": "The typical complaint about these hives of computing is that they guzzle energy, use large quantities of water (for cooling the machinery in constant use), emit CO2, and produce a The post Embracing data centres – but a…"
     },
     {
-     "title": "Ataque com drones no Sudão mata operador de câmara da Al Jazeera",
+     "title": "Despiste de autocarro na Turquia provoca 23 mortos e 25 feridos",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/ataque-com-drones-no-sudao-mata-operador-de-camara-da-al-jazeera_n1788689",
-     "published": "2026-12-31T06:14+00:00",
-     "summary": "A estação de televisão Al Jazeera anunciou hoje a morte de um operador de câmara num ataque com drones contra a cidade de Gedaref, no leste do Sudão, perto da Etiópia."
-    },
-    {
-     "title": "An exciting time for Algarve wines",
-     "source": "Portugal Resident",
-     "link": "https://www.portugalresident.com/an-exciting-time-for-algarve-wines/",
-     "published": "2026-12-31T06:10+00:00",
-     "summary": "Algarve wine production is a competitive business, and producers are pushing themselves to make better wine, becoming increasingly conscientious about the environment, and preserving local culture while reflecting the A…"
+     "link": "https://www.rtp.pt/noticias/mundo/despiste-de-autocarro-na-turquia-provoca-23-mortos-e-25-feridos_n1788707",
+     "published": "2026-12-31T07:42+00:00",
+     "summary": "Um autocarro despistou-se e caiu numa vala numa estrada no nordeste da Turquia, a poucas horas de viagem da Geórgia, provocando 23 mortos e 25 feridos, anunciou hoje o ministro do Interior turco."
     }
    ],
    "failed_feeds": []
   },
   "housing": {
    "items": [
+    {
+     "title": "Renda fixa deixa dólar e Bolsa para trás e lidera ranking de aplicações em 2026",
+     "source": "O GLOBO",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYnY1WTJqOXgzc1BzNXdBMjRKMmxHN3I4VFVTRWkxb0dHRFJUaHJhb0ZsTGRXT203eTdIYUl4SWhrMmp1SmxWT3kwT29WR1JRVGhCUTd2MGxOZ3ZXWDNhSVVyZmJwdUd3a3VYajl3WHBWN0I5WmNVNHc2eV9JdThFTW83TUpWYVl1R0lVdVFuUTdCajBjaTdqVWtHZGQ2anhUUDJybnpuN1J1TGRWX0FuN213cjlmTkk1Z0Ria0JSakV4SFBicDFuamF3ZjJpSXpoN2pzdmt1U2VTMUFya0M3TdIB7wFBVV95cUxNbllBZlJ5VHNJNFdua3FUa09ZMHZpU1NBZGp3R19ENUxzZTVTbHhldFJPR2RDdVN1b0Q3TVM1TTNra05FbWdrX3VSSFNaSkhZenBJSnpRdjdHRjJtRUJWc0dnZjdXZFV3ZGQ1TTFUZ3NYbUM3eGpfdFJQSV9ORjM4X1VLRVlfb19YTFpTQlFMQkNhN0x2b09tREpVWUl2YmkxbzhuWUFmT1lESE4yZzdkN1JpV1VvZ1BUQk4wa1kxMzBhMS1KZm11bi1BV1NiWGpLV0JaZW1Ub3AyOG9rX0NGdEVrOTg0ejBaSUc4VUdlaw?oc=5",
+     "published": "2026-12-31T07:00+00:00",
+     "summary": "Renda fixa deixa dólar e Bolsa para trás e lidera ranking de aplicações em 2026 O GLOBO"
+    },
     {
      "title": "3h Economia portuguesa poderá abrandar em 2027 devido à IA, geopolítica e habitação",
      "source": "RTP",
@@ -254,13 +261,6 @@
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWVI1LVczNDJqZlJIeVJ6dXdiZHhRdWdXNUY1anF5bndEWnlaQTZiRW1HZVBiQ0pHc3pYN3g1VVBnU1hiUndfQ0NPUmhCLUd1M1J2SlY2TjFIeWhyam1ZWXZ6MzJfTVVtMXo2WWhWelZQOXZvVk9NZ181Ump2LUNPUlNPcHpPSjVOVGdqRFVQUlpTeDM0Ymx4SDA4RGlPZkRRYnFxVjkxRXpLdzFuQXdNd2RkSmNNVXN2UEhEYzNFallMUQ?oc=5",
      "published": "2026-12-31T02:57+00:00",
      "summary": "“Não arrendamos apenas quartos”: a aposta de um casal na habitação partilhada contacto.lu"
-    },
-    {
-     "title": "O que o caso de D. Ilarina nos revela",
-     "source": "AbrilAbril",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSd0x2Sm5ZZjZpQURqNi1FQm56ZXB2d2syZjZ5VTEyNTBNZGw5UGdTWVY3NGtzNzhXdWZRTHFJSWlfV0JENTh0TE9oa1FkR0pYalFYMUNRWGtfemp6bjZ3U1VQT21zMHpDeHBRTDNfbE1KUkxNaVFjSUJOZw?oc=5",
-     "published": "2026-12-31T01:20+00:00",
-     "summary": "O que o caso de D. Ilarina nos revela AbrilAbril"
     },
     {
      "title": "Lisbon woman, 90, offered deal to avoid eviction",
@@ -362,46 +362,46 @@
   "labs": {
    "items": [
     {
-     "title": "SpaceX Secretly Used Anthropic's Claude to Train Grok",
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjBnNVhBZHVNTXFTLXRPUjI4QkxGSi1TQkRzc2ltaE5hU3dkNzdPYWlDbWZWdUZIYmxTSko0SWhIV0FlOWdtZFoxU0FsUEJWSmx0Z2x5c2JGazREdFRrOGFoVm05ajdYMjYwcGgwQjctNzYxMUdOekZ5QXZFOWNYeEhaMHBTZUg1?oc=5",
+     "title": "New OpenAI`s year-end trends report revealed how Indians used ChatGPT in 2026",
+     "source": "Mid-Day",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHRIWktEcDBHRjI0QzlMVVM3LTFPMGRqV1I0NDltQnVjakFxbWpGZVJOb2dmOGJlX19NeUxkcGhBSnpGN085UVFzRGNEOXdZajJDanI3QjlnSDJ1NzBFNWNtZWFuSFZuZWluVW5mdklwZFFEUm1ibWkzcWdUYWlwR2lNOHdBbm5aUTVrLVF3VF9TZjZmZDlSd2RXaS1IekdrVWRoeFdObWFNVmxyZHJ4Qk5WSHIweC1HNERkYQ?oc=5",
+     "published": "2026-12-31T07:53+00:00",
+     "summary": "New OpenAI`s year-end trends report revealed how Indians used ChatGPT in 2026 Mid-Day"
+    },
+    {
+     "title": "Qwen-Audio-4-ASR vs GPT Transcribe: Accuracy Wins, Speed Lags",
+     "source": "OrcaRouter",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwN0hCbFQ2TTlKMDRVcjRoNjEzUURmR2lXVHYyWXN2TE1xMHZEcWdsRDJwMndoSko0RnBXV3VublczQ2hzaFE5NDdKTWtpTnlLZzZtaEM1SnE5WUhRb1Jwb1J2dEI0Tm1Xd3RRTjgtVC1iWms?oc=5",
+     "published": "2026-12-31T07:43+00:00",
+     "summary": "Qwen-Audio-4-ASR vs GPT Transcribe: Accuracy Wins, Speed Lags OrcaRouter"
+    },
+    {
+     "title": "Grok Trained on Claude, NYT Says; Musk Calls Data Microscopic but Anthropic Terms Set No Minimum",
+     "source": "Tech Times",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT2VDNEd5UjZLNXc4a25ma21zMTlUYUh1ampUbmZKM045LVg1RWdKUnFsenY0cHJrMzlURFlIekRaZkdSNGJFZHlpc1hfQmdPeXhJTkxMRTIxOHRmRnlPdzBFanhSbXZia3d5R0NpX1FZVWprNk1Scnd3YUU2eXN4LXFXWWJYVE1mUmpVdnZTTktHQVhzZUoxTUtUaXBDYmpFdmMtY0J5c2dzSnNCUWpFOVA1U1ZWNl9rYTNwbmxacTN6dTRmaEJhal9RWUhxNmUwTlJ1S2s4SnpUdw?oc=5",
+     "published": "2026-12-31T07:30+00:00",
+     "summary": "Grok Trained on Claude, NYT Says; Musk Calls Data Microscopic but Anthropic Terms Set No Minimum Tech Times"
+    },
+    {
+     "title": "Anthropic to ramp up cybersecurity investments even at cost of slower AI development",
+     "source": "Anadolu Ajansı",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUUxPMmR0NHczbnlCTHFJMVpBTDdsV1B1dExCMHd3MjBUVVhkU25FQXdHOFEwRURTdHJfeUxqUnFQREN1T0E4NFpwM2RRT3Z2X21NeWxUYXh3YnE0T3p0U0pZMk9ibGRzSWNPbDVTT1I2ZzY3SlFQQ0dBUjNQOHFTODNYUmRqbDFCdkVRelRKSEEteWJoNU81SFE1SUpwdk9ja0hfa0hLb2tUcC16V3pEbHNBQW1YNDJ5b19r?oc=5",
+     "published": "2026-12-31T07:24+00:00",
+     "summary": "Anthropic to ramp up cybersecurity investments even at cost of slower AI development Anadolu Ajansı"
+    },
+    {
+     "title": "NYT: SpaceX Used Anthropic’s Claude for Over a Year to Train Chatbot Grok",
+     "source": "ForkLog",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3N3Z3JMWnhaYUJrRzBEM0d6WUtkOEN4Vk04LTZCYW5ESFBkSjExYjJLYmhkOURmSFdaRVd6Mnhta01zOWhtbjNuWktZaF9CVVJMVEhyei1CMmR3MDN4RVdiV1pfRUZ1ejBDMWVNR3NDWUl3SjBubzlXN0xXNDFJQV9LcXM2elRNX0FSMFFjeW8wZXhCLWVWMjdjVQ?oc=5",
+     "published": "2026-12-31T07:18+00:00",
+     "summary": "NYT: SpaceX Used Anthropic’s Claude for Over a Year to Train Chatbot Grok ForkLog"
+    },
+    {
+     "title": "ChatGPT identifies car faults through sound analysis",
+     "source": "KarloBag.eu",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSXlydmw5WG43ZjAzcHBCVG05bU4xMGxuLWJROGxEWk9haWxrcDFNWkVsdXp3RFdCNVVqMFF2azVjck1LLUhtUDJzMF9IQUZOVzRSOVJPU05xWEEyYlRqbmVpeVNtc3FjTDZNY192OGtwWTJNM3ZDbHlWWXNNTTFuYWM3Tk40R0tEaUU4bHQ5VWlWS1hzR1ZzYUtBTkYwd1ZTSWhsbHQ2ZEgzaWVDMm50UUNwUExVZGNnbHRwcjFB?oc=5",
      "published": "2026-12-31T06:12+00:00",
-     "summary": "SpaceX Secretly Used Anthropic's Claude to Train Grok 조선일보"
-    },
-    {
-     "title": "Tesla Anthropic Deal Follows Data Dispute",
-     "source": "remio",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JcG9BNHdIUVd0aTlsaWNvVWhhQXRCNlg5WTc3VU1QTFdjRU5jRjJRV0hzRVdFbzBxVzRTRVZFd3ZzQXp3TFdvTERubnV3OTRkUlRYZFVheS0ydV9hZ1hqMGI0Zm9XSEtVMFNDWElqdHdyTlVoU0xiMVJvWQ?oc=5",
-     "published": "2026-12-31T05:55+00:00",
-     "summary": "Tesla Anthropic Deal Follows Data Dispute remio"
-    },
-    {
-     "title": "What the GPT-Live 1.2 delegation failure report establishes",
-     "source": "remio",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZUTZhV0g5cTBIaHhnSWJ5OEZDWkVyVGEtYk5vTDd1dDZxWElwYkhzN3lDLTd5SWlXckRTdHdsWmZPalVaU3FMZ05ETy04TlBFNUFETUszT0UyTEltejh0WDZOeklWWEVxRDVnOWc1bnJxQlkxeVNhSFhR?oc=5",
-     "published": "2026-12-31T05:51+00:00",
-     "summary": "What the GPT-Live 1.2 delegation failure report establishes remio"
-    },
-    {
-     "title": "Anthropic CEO says hack prevented, days after Google code stolen",
-     "source": "The Malaysian Reserve",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNi1oLXFiVHZHNEREWjQzajViWkFCSksxZmhuZ0s5MXcyUE5oQkhWaHViZ1JDbTJxVGVLZUZaMzRXV1BmM2ltdy1NVWUySk1BdEl6U3ZsaDZkNlNIeUdPSzNSdlpnNmNSQ19pbV9DWWRLYVBWUWVkOXR6THNVZnFqQUR0ekhwQXA5QzJJMzF6LWV2ckRrdzloU2FMSUp5LUZZaldlOWcxbGVpZUE?oc=5",
-     "published": "2026-12-31T05:45+00:00",
-     "summary": "Anthropic CEO says hack prevented, days after Google code stolen The Malaysian Reserve"
-    },
-    {
-     "title": "US Clinical Laboratory Services Market Trends, Growth",
-     "source": "Spherical Insights",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa0szWmp2ZURJeVMtbFZkOTFWUTVLc0taS1BWS1p2aEhmYkdjbEhEa3MxQkhOQzZqSV83eWpKbHkxdkxYVTBJai12NVlISWNqUW1oZnkwQ1Q4SmRvY2JtaUxpYk1KbmltY3B6MDl6bUZ6dmV5eDE1N0hvNm5yQldPNWZ1a3g5S2JTTTVQT3NrcmxRNDk0NzNHVGYtd2hWTkVLLVBZcE1uRlpCbVBuZWgxa3h6LXlsVTRDalR3aUNfQmlOallqUzFtdHV6OVJmVTlaRjJJYkg5ZHlLcUY0LXc?oc=5",
-     "published": "2026-12-31T05:18+00:00",
-     "summary": "US Clinical Laboratory Services Market Trends, Growth Spherical Insights"
-    },
-    {
-     "title": "How To Use ChatGPT In VS Code With The Official Codex Extension",
-     "source": "Dataconomy",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lcXZLY1VYeWcxU09FekdndDRaaFRYNEtBSnVnbWNZdFowaG1GcW5Ca1IzWkktX2RpbGJmdW1BYlZSY3pZWjRBLWdxRk5RYmkzc2tjWVAyUHNMX19xTV9KYS1NdE9GUzdmSUJwUEt6QzQ?oc=5",
-     "published": "2026-12-31T03:12+00:00",
-     "summary": "How To Use ChatGPT In VS Code With The Official Codex Extension Dataconomy"
+     "summary": "ChatGPT identifies car faults through sound analysis KarloBag.eu"
     }
    ],
    "failed_feeds": []
