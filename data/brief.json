@@ -1,105 +1,105 @@
 {
- "brief_date": "2026-12-30",
- "weekday": "Wednesday",
- "generated_at_lisbon": "2026-12-30T12:58:52+00:00",
+ "brief_date": "2026-12-31",
+ "weekday": "Thursday",
+ "generated_at_lisbon": "2026-12-31T06:23:07+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
-  "housing": false,
-  "immigration_tax": false,
+  "housing": true,
+  "immigration_tax": true,
   "ai": true,
   "labs": true,
   "software": true
  },
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
-  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,393.40</td><td class=\"n\"><span class=\"down\">-0.34%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,936.33</td><td class=\"n\"><span class=\"down\">-0.61%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">50,455.94</td><td class=\"n\"><span class=\"down\">-0.05%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,470.00</td><td class=\"n\"><span class=\"up\">+0.20%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">28,192.50</td><td class=\"n\"><span class=\"up\">+0.61%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,863.00</td><td class=\"n\"><span class=\"up\">+0.10%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0610</td><td class=\"n\"><span class=\"down\">-0.62%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-29 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Fog, 9–15°C, rain 8% (0.2 mm), wind 14 km/h NW (gusts 27). Sun 07:55–17:23.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 10–14°C, rain 3% (0.3 mm), wind 22 km/h N (gusts 40). Sun 07:55–17:23.</div><div class=\"mv\"><b>IPMA Orange: Agitação Marítima</b> (2026-12-31T12:00:00 to 2027-01-01T09:00:00) Ondas de noroeste com 5 a 5,5 metros de altura significativa e período de 15 a 16 segundos, podendo atingir 10 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2026-12-31T12:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2027-01-01T09:00:00 to 2027-01-02T07:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
-  "movers": "<div class=\"mv\"><b>GEMI</b> <span class=\"up\">+16.85%</span> $1.56 — <!--CAUSE:GEMI--> <a href=\"https://www.cryptoprowl.com/releases/zcash-will-be-fully-post-quantum-by-end-of-january-cameron-winklevoss-says-8558\">CryptoProwl</a></div><div class=\"mv\"><b>ARQQ</b> <span class=\"up\">+6.11%</span> $19.28 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQVzhrSjJGOUVUdW1Qb3NfYkVjenNKUnp2NFJlWkpyYld5aUROZmJ0ME8wckpOdGxZaGZ5eG5UU2hZS0lISnYyNDNnQ2xzTHpvTjl0YUV1R3RwcUZrUGFpazRiN0p4aHlSQjR4SmU5SHVnamRlTW5ZUnNJSENUSTRtcE9BelBqMmVsbUlXMkdHOA?oc=5\">GuruFocus</a></div><div class=\"mv\"><b>MU</b> <span class=\"down\">-4.54%</span> $712.35 — <!--CAUSE:MU--> <a href=\"https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html\">Yahoo Finance</a></div><div class=\"mv\"><b>BMNR</b> <span class=\"down\">-4.06%</span> $12.75 — <!--CAUSE:BMNR--> <a href=\"https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends\">decrypt</a></div>"
+  "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,331.44</td><td class=\"n\"><span class=\"down\">-0.84%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,729.82</td><td class=\"n\"><span class=\"down\">-0.83%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">49,962.51</td><td class=\"n\"><span class=\"down\">-0.98%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,374.75</td><td class=\"n\"><span class=\"down\">-0.23%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">27,770.50</td><td class=\"n\"><span class=\"down\">-0.18%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">50,146.00</td><td class=\"n\"><span class=\"down\">-0.34%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0595</td><td class=\"n\"><span class=\"down\">-0.32%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-30 session; futures and FX vs previous close.</div>",
+  "weather": "<div class=\"mv\"><b>Today</b>: Partly cloudy, 9–14°C, rain 13% (0.1 mm), wind 21 km/h N (gusts 38). Sun 07:55–17:23.</div><div class=\"mv\"><b>Tomorrow</b>: Overcast, 9–14°C, rain 5%, wind 16 km/h W (gusts 29). Sun 07:55–17:24.</div><div class=\"mv\"><b>IPMA Orange: Agitação Marítima</b> (2026-12-31T12:00:00 to 2027-01-01T09:00:00) Ondas de noroeste com 5 a 5,5 metros de altura significativa e período de 15 a 16 segundos, podendo atingir 10 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2026-12-31T09:00:00 to 2026-12-31T12:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2027-01-01T09:00:00 to 2027-01-02T18:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
+  "movers": "<div class=\"mv\"><b>ARQQ</b> <span class=\"up\">+17.89%</span> $22.73 — <!--CAUSE:ARQQ--> <a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxORFFPT05oWFFkdmFFWmtPanRUbHJPRlVFUlRZMGZQSWFKenlYb3plcHF1ZUs0QWJ1TmNiMWttZDIyN0JHbGlHbjRpVXA0VDRfc1ZhWDNlNnFZamZQZ3o5TDVrYURiY3hqZDJuUlNEd1B2U21VUWwzYk1IbjNVYUNzeDEzTjhwRFU3SWJOT2hFNklrNHQydzlFUw?oc=5\">Quantisnow</a></div><div class=\"mv\"><b>NET</b> <span class=\"up\">+4.90%</span> $417.01 — <!--CAUSE:NET--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html\">Insider Monkey</a></div><div class=\"mv\"><b>BTC</b> <span class=\"up\">+4.91%</span> $51,132.00 — <!--CAUSE:BTC--> <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQT3BGXzlkcXNmelhLMFNEMXZsV21UUDM0eXBQOGhoOHI4YVpUMXNqTjE3NElybkVFVERPYW96UUtYckxnQnd6YzdxQlFma2xLZ2ZaYXROVmR0TG9xR2c2SVlLTlBaYllqVTdlOWRtX29SQ0FqZ2RNMGM4SHpzNWdJSlc1QUotN0x6djB4NmM0SHRROWRuQTFNMVhrLWhhT2c?oc=5\">深潮TechFlow</a></div><div class=\"mv\"><b>ETH</b> <span class=\"up\">+4.39%</span> $1,647.16 — <!--CAUSE:ETH--> <a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQeWxocVhDcm13all2dkNUYWZ2aTdVajF6bllsV2RiUjlUMk9iSlR0TFNHaHo3VFlhZ2RhZ0xDWExxaFdWd2VGU1ozRy1TNUtWSmkteE5abDRSc0lKM0tMX2Fwb2wtSFRzdVZsX3FCLU1oMWJSQ3ZiZV8xWWlGU29fRURKT1hzY2ptY0w2LWFCSGR6R1JYczN2M3VMVzdLczZY?oc=5\">Traders Union</a></div>"
  },
  "watchlist": {
-  "session_date": "2026-12-29",
+  "session_date": "2026-12-30",
   "threshold_pct": 4.0,
   "no_movers": false,
   "mover_headlines": {
-   "GEMI": [
-    {
-     "title": "Zcash Will Be \"Fully\" Post-Quantum by End of January, Cameron Winklevoss Says",
-     "source": "CryptoProwl",
-     "link": "https://www.cryptoprowl.com/releases/zcash-will-be-fully-post-quantum-by-end-of-january-cameron-winklevoss-says-8558",
-     "published": "2026-12-29T19:09+00:00"
-    },
-    {
-     "title": "Nasdaq sold Gemini shares to the Winklevoss fund at $1.25, a 95% loss on its 2025 price",
-     "source": "Coinspeaker",
-     "link": "https://www.coinspeaker.com/nasdaq-sells-gemini-shares-winklevoss-1-25/",
-     "published": "2026-12-29T16:11+00:00"
-    },
-    {
-     "title": "Winklevoss Twins Buy More Gemini Stock — Far Below Their May Investment Price",
-     "source": "Stocktwits",
-     "link": "https://stocktwits.com/news-articles/markets/equity/winklevoss-twins-buy-more-gemini-stock-far-below-their-may-investment-price/cNdw04ORaaD",
-     "published": "2026-12-29T04:58+00:00"
-    }
-   ],
    "ARQQ": [
     {
-     "title": "Is Arqit Quantum (ARQQ) Overvalued After 6.1% Rally?",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVzhrSjJGOUVUdW1Qb3NfYkVjenNKUnp2NFJlWkpyYld5aUROZmJ0ME8wckpOdGxZaGZ5eG5UU2hZS0lISnYyNDNnQ2xzTHpvTjl0YUV1R3RwcUZrUGFpazRiN0p4aHlSQjR4SmU5SHVnamRlTW5ZUnNJSENUSTRtcE9BelBqMmVsbUlXMkdHOA?oc=5",
-     "published": "2026-12-30T00:01+00:00"
+     "title": "only one print had size, and it was a sell at $30.00",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORFFPT05oWFFkdmFFWmtPanRUbHJPRlVFUlRZMGZQSWFKenlYb3plcHF1ZUs0QWJ1TmNiMWttZDIyN0JHbGlHbjRpVXA0VDRfc1ZhWDNlNnFZamZQZ3o5TDVrYURiY3hqZDJuUlNEd1B2U21VUWwzYk1IbjNVYUNzeDEzTjhwRFU3SWJOT2hFNklrNHQydzlFUw?oc=5",
+     "published": "2026-12-31T00:30+00:00"
     },
     {
-     "title": "Why Has Arqit Quantum (NASDAQ:ARQQ) Jumped 7% as Quantum Stocks Rally?",
-     "source": "Kalkine",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUFKa2tWbFk2bTFzd1hSSkZBYUo2WlRjQzcyU0NmQV81Z0RYejVMbnZ3WV9DLXF3VHMwVEgwbGJSSjhyb3JaeXo5Yk9UZzdkeDd3bWhmMmt5ZnUwTVAyNldaVTFSQ1dZeFpocE53QjhNRWpka3RIaFJGVWlfbTQ1c1ZXZkVmbXVHbVd3bjl4TTZxbno4ZVBHS2JSc2pJMTF0MUdWOFhHQQ?oc=5",
-     "published": "2026-12-29T18:23+00:00"
+     "title": "What Has Sent Arqit Quantum (NASDAQ:ARQQ) Up About 19% While Worries Over Q-Day Spread?",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUHpRZ3A1V3VzSGpCTHZtcG8tTEZjWVR3VGx6R1FWeUNxN2psMUFYRHJyYXN3QXBLeFFRVjBzOTNLU1dsNldLMm5sazJ6NERzdnFpUDJCQWVWODVaZ0Q1eU1xLXY3U0NkU2dHbzBLN1ZZenkzYlB6OUMzM2dVMHJYWFQzdldHdVZvODc4NFNuamhpa0pseldfeTBZbVMyVFF2bEhoTHJkZzZUSkEyWlRPX19FLTIxMkMt?oc=5",
+     "published": "2026-12-30T17:57+00:00"
     },
     {
-     "title": "Which Holds Up Best Among the Top 3 Speculative Year-End Rallies: Conduent (NASDAQ:CNDT), Cypherpunk Technologies (NASDAQ:CYPH) or Arqit Quantum (NASDAQ:ARQQ)?",
-     "source": "Kalkine",
-     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQdnB6X1JwQzNyWWtYZkRPbkQ1Q25OQ21OVXM5anhzMGlIVlBaWk11ZDFtNVJRS1VHUHVNc3g5RkdhLXU3ZU90YXM4X2loNUhfamtqRnk4dWMzYkUtT1NQMXJxRWJlS3pCSUN3Qm9oWGV4QWpUSjFVWnFEZXhzamUzMXlvVG1UZnBqOFFMUlE0UjR0NGRfdmQyby1HWElHUVBaRHBvdVJCRUNTMWxCb2dILTFucnVqdWdYVjhyUWtaZFJQUkRiUFB6VlJhUFFmRlhnT2cySmNvY251RVl6THpRdDM0QXN0RGNNTGlDMGg1NzR3bkl4dDhWX19ZODNZYWFVQTd2TXREN3RzMWkzLWkwQ19YYzZHVE0?oc=5",
-     "published": "2026-12-29T18:23+00:00"
+     "title": "Wednesday's ETF Movers: BUG, DTCR",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lMF9wYUd4Q1dnRlE1cUdka082bTVsUFRtakgwMDdSWGpkLVU0cm1ZSjhOODBXSW5yVHdaQk03RWk2cFJ3V0Y5YWxUWHVnbVhHeWxHdXlUS1FpT1VCVjBvNjRRUkp6dE1ITUI5bkZHSQ?oc=5",
+     "published": "2026-12-30T17:07+00:00"
     }
    ],
-   "MU": [
+   "NET": [
     {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
-     "source": "Yahoo Finance",
-     "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
-     "published": "2026-12-29T12:39+00:00"
+     "title": "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
+     "source": "Insider Monkey",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html",
+     "published": "2026-12-31T04:06+00:00"
     },
     {
-     "title": "1 Glorious Growth Stock Down 33% to Buy Hand Over Fist in January",
-     "source": "Motley Fool",
-     "link": "https://www.fool.com/investing/2026/12/30/1-glorious-growth-stock-down-33-buy-hand-over-fist-january/",
-     "published": "2026-12-30T12:25+00:00"
+     "title": "How AI Contract Wins At Cloudflare (NET) Has Changed Its Investment Story",
+     "source": "Simply Wall St.",
+     "link": "https://finance.yahoo.com/technology/ai/articles/ai-contract-wins-cloudflare-net-011033032.html",
+     "published": "2026-12-31T01:10+00:00"
     },
     {
-     "title": "SK Hynix Stock Gains After $7 Billion ASML Equipment Deal",
+     "title": "Cloudflare Stock Rises 7.7%. A $7.9 Billion AI Contract Matters More",
      "source": "GuruFocus.com",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-gains-7-120942934.html",
-     "published": "2026-12-30T12:09+00:00"
+     "link": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-stock-rises-7-7-215112321.html",
+     "published": "2026-12-30T21:51+00:00"
     }
    ],
-   "BMNR": [
+   "BTC": [
     {
-     "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-     "source": "decrypt",
-     "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-     "published": "2026-12-29T16:34+00:00"
+     "title": "After 425 Days of Bitcoin’s Decline, Institutional Price Targets for 2027 Range From $10,000 to $200,000",
+     "source": "深潮TechFlow",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT3BGXzlkcXNmelhLMFNEMXZsV21UUDM0eXBQOGhoOHI4YVpUMXNqTjE3NElybkVFVERPYW96UUtYckxnQnd6YzdxQlFma2xLZ2ZaYXROVmR0TG9xR2c2SVlLTlBaYllqVTdlOWRtX29SQ0FqZ2RNMGM4SHpzNWdJSlc1QUotN0x6djB4NmM0SHRROWRuQTFNMVhrLWhhT2c?oc=5",
+     "published": "2026-12-31T06:15+00:00"
     },
     {
-     "title": "Key facts: BitMine bought back shares; ended 76-week Ether streak; staked about 5.2 million ETH",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcjNnenBrMEluSGt1bHV3STMyYWhzeHBDM1A0Ykd0Q1BTLTRVVzFXM2FncTh4anVBYUxqOUJxWFBhMDVRclNlZVJkRTdoWmg5ZEZCdkxhMEdaZlV0dUVzai0tU0ZualRQcW9CNlVuTWJVTkQwNTlYakk0TW9fUVJZQlVoaXltR0diRnc2TTNXUlE3ZmF2OEl2UzlkMmZZU1ZwWkhwSHVSMWp1TWZQYklmMXAyZmxuckQtUWowWG9BVFhNLXlRcVFnVUI0UnhTd0lWNE9SalphZlRrMDRROUZlRThZOFU1Y0tBUHc?oc=5",
-     "published": "2026-12-30T08:00+00:00"
+     "title": "BTC price at 2 AM EST on Dec 31, 2026",
+     "source": "Robinhood",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWstQnM4RTZiMXlXTkFqR2R3dFF3TEV2NTJTVFc5RlZzZTRrV0NLdUMzczdzVUd6NjBER0todTIwUzhpVTRubVhySVdXUUhidFRJcnFmUng4WjVnYkoyQW1HbnVVUklPcWtwZTZ3TlhsVkRSVS1PSGRxbVhmU1czUGFZNEZLNlVkdG82OGZoVEVmaFlMWkw4dW9OTHNpRnI1NURKaGczT3Jnbm40ekVv?oc=5",
+     "published": "2026-12-31T06:08+00:00"
     },
     {
-     "title": "Bitmine Immersion Technologies (NASDAQ: BMNR) Pivots From ETH Accumulation To Share Buybacks As Self-Imposed 5% Supply Cap Bites",
-     "source": "Foreign Policy Journal",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRXlvOXVzYXJ5QkppNTkxaThGZENwYjRpQnFkMmxncnNKZ0swcmhvTkxISzMxRExkeFR1SzBZNUJHQkJES3pvOW4tOFNOMEZxbURmU3ZUVGxjUlgtem1GUFVhVHhGT0lSbnQzZzJoTV9oMDR0cTkxbzdkN28zTlVPbFdTLVROalNvZEN1ajRLMFFlZ0V1d25wRTgyQTBRRGlJUHAzYWVJR3JEZHZQV0R0QUZXdEltbFZsRjN2UU9sdEw4MVFfRl9VS2QzNU4yZlhfNVRPY2laM0ZyanZ1bXltVExlTTJndU9FdDlPdDFUa2gtNTJJc2Y4RHlobTQwT1ptQzdF?oc=5",
-     "published": "2026-12-30T03:53+00:00"
+     "title": "Bitcoin price Today at 1:05 am ET Prediction & Odds - Bitcoin",
+     "source": "OG Prediction Markets",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94eDJQWkpWN0dnNnlUSjRRWVMtXzAzZTNoTXdBQ1pMVDFsb2dKS0FOLWV0d0doZFNpWDA3d0RYRnJPelVVMkJ1SV9TS3pIUUUzd3YxTE1zX2pUbXFQYTM5bmRmVHVDaE42VTVXOTRhVVFoRks4?oc=5",
+     "published": "2026-12-31T06:04+00:00"
+    }
+   ],
+   "ETH": [
+    {
+     "title": "Ethereum price prediction: Bullish setup with upside focus toward $1,682 resistance",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeWxocVhDcm13all2dkNUYWZ2aTdVajF6bllsV2RiUjlUMk9iSlR0TFNHaHo3VFlhZ2RhZ0xDWExxaFdWd2VGU1ozRy1TNUtWSmkteE5abDRSc0lKM0tMX2Fwb2wtSFRzdVZsX3FCLU1oMWJSQ3ZiZV8xWWlGU29fRURKT1hzY2ptY0w2LWFCSGR6R1JYczN2M3VMVzdLczZY?oc=5",
+     "published": "2026-12-31T06:13+00:00"
+    },
+    {
+     "title": "ETH price at 2 AM EST on Dec 31, 2026",
+     "source": "Robinhood",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNREl5MThkbGZPTldLYTB3a055MUIyZ3pYSHlGTkVwQ3NjZVI1MXRkQlhYczZ3LVJyNmh6cng1d2NZTWhuRHdOaUNHNkE4Ykx6NDF2MUxoUXUxVnRHbGZfLW5HOUQ0RV9TY3huN18xemc0cEJxcGtFYzNlcEUxTGlxN1BhYU5XODZIc28wZllWZ3V5aGducTZwLU8yRFZydUNrQUEwZXgtLXBxZmY4WFM0?oc=5",
+     "published": "2026-12-31T06:04+00:00"
+    },
+    {
+     "title": "Ethereum price Today at 4:00 am ET Prediction & Odds - Ethereum",
+     "source": "OG Prediction Markets",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PV1N3ZVBnYVk5b1ZITGtrMDRGbF9XaWZzOXZvcGQwUUVNdG9ZYTcwOWQxY20tM3lBX29XWVNnOG9hNWpWNDVOcHgwVXBoYzlCNi1udWREMEN3bklWVGZndWNWMkhGN3J6emdjOV9EQkQwY19YZ0E?oc=5",
+     "published": "2026-12-31T05:58+00:00"
     }
    ]
   }
@@ -118,13 +118,6 @@
    "ex_date": "2026-12-01",
    "pay_date": "2027-01-04",
    "amount": 0.94,
-   "amount_is_last": true
-  },
-  {
-   "ticker": "GS",
-   "ex_date": "2026-12-02",
-   "pay_date": "2026-12-30",
-   "amount": 5.0,
    "amount_is_last": true
   },
   {
@@ -202,78 +195,166 @@
   "pt_news": {
    "items": [
     {
-     "title": "Menino de 11 anos torna-se o principal líder budista da Mongólia",
+     "title": "Safety and security in Portugal: Challenges ahead",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/safety-and-security-in-portugal-challenges-ahead/",
+     "published": "2026-12-31T06:20+00:00",
+     "summary": "Regardless of where we live, in a city, town or rural area, the challenges we face when it comes to safety and security are broadly similar. These include the effects The post Safety and security in Portugal: Challenges…"
+    },
+    {
+     "title": "6h ISP sobe a 31 de dezembro mas baixa a 1 de janeiro",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/menino-de-11-anos-torna-se-o-principal-lider-budista-da-mongolia_n1788565",
-     "published": "2026-12-30T12:56+00:00",
-     "summary": "Um menino de 11 anos, nascido nos Estados Unidos, tornou-se o líder budista de mais alto nível na Mongólia, após uma cerimónia num mosteiro na capital, Ulan Bator."
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/6h-isp-sobe-a-31-de-dezembro-mas-baixa-a-1-de-janeiro_a1_1788711",
+     "published": "2026-12-31T06:17+00:00",
+     "summary": ""
     },
     {
-     "title": "Quatro urgências de Ginecologia e Obstetrícia encerradas na véspera de Ano Novo",
+     "title": "Antigo Presidente do Panamá condenado a 10 anos de prisão por branqueamento de capitais",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/pais/quatro-urgencias-de-ginecologia-e-obstetricia-encerradas-na-vespera-de-ano-novo_n1788561",
-     "published": "2026-12-30T12:56+00:00",
-     "summary": "Quatro urgências de Ginecologia e Obstetrícia vão estar encerradas na véspera de Ano Novo, enquanto no primeiro dia de 2027 estarão encerradas três urgências destas especialidades e uma de Pediatria, segundo as escalas…"
+     "link": "https://www.rtp.pt/noticias/mundo/antigo-presidente-do-panama-condenado-a-10-anos-de-prisao-por-branqueamento-de-capitais_n1788690",
+     "published": "2026-12-31T06:16+00:00",
+     "summary": "Um tribunal do Panamá condenou o antigo Presidente Ricardo Martinelli a 10 anos de prisão por branqueamento de capitais, num caso relacionado com o pagamento de milhões de dólares em subornos pela construtora brasileira…"
     },
     {
-     "title": "EUA aconselham cidadãos americanos em Cuba a ficarem em casa",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/30/cuba-eua-aconselham-cidadaos-americanos-na-ilha-a-permanecerem-em-casa/",
-     "published": "2026-12-30T12:54+00:00",
-     "summary": "Alerta foi justificado com base no \"aumento das tensões em Cuba\". Cidadãos americanos foram aconselhados a limitar presença em espaços públicos e a estarem atentos a cancelamentos e atrasos de voos."
+     "title": "Beyond the beaches: the cultural life that brings Portugal together",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/beyond-the-beaches-the-cultural-life-that-brings-portugal-together/",
+     "published": "2026-12-31T06:15+00:00",
+     "summary": "Over the past 27 years, I have attended countless exhibitions, concerts and festivals, yet I am still discovering new experiences as every village, town and city has its own celebrations, The post Beyond the beaches: th…"
     },
     {
-     "title": "Ilustrador Luís Silva, autor de \"O Livro da Avó\", morre aos 58 anos",
+     "title": "Ataque com drones no Sudão mata operador de câmara da Al Jazeera",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/cultura/ilustrador-luis-silva-autor-de-o-livro-da-avo-morre-aos-58-anos_n1788569",
-     "published": "2026-12-30T12:54+00:00",
-     "summary": "O ilustrador Luís Silva, vencedor da primeira edição do Prémio Bissaya Barreto de Literatura para a Infância, em 2008, com \"O Livro da Avó\", morreu aos 58 anos, anunciou o PCP da Póvoa de Varzim."
+     "link": "https://www.rtp.pt/noticias/mundo/ataque-com-drones-no-sudao-mata-operador-de-camara-da-al-jazeera_n1788689",
+     "published": "2026-12-31T06:14+00:00",
+     "summary": "A estação de televisão Al Jazeera anunciou hoje a morte de um operador de câmara num ataque com drones contra a cidade de Gedaref, no leste do Sudão, perto da Etiópia."
     },
     {
-     "title": "Costa procurará segundo mandato no Conselho Europeu",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/30/costa-devera-procurar-segundo-mandato-no-conselho-europeu-em-maio-com-apoio-portugues/",
-     "published": "2026-12-30T12:52+00:00",
-     "summary": "António Costa deverá procurar manter-se na presidência do Conselho Europeu por mais dois anos e meio, contando com o apoio de Portugal e o entendimento das principais famílias políticas europeias."
-    },
-    {
-     "title": "Ataque ucraniano faz 10 mortos na região russa de Kursk",
-     "source": "Observador",
-     "link": "https://observador.pt/2026/12/30/ataque-ucraniano-faz-pelo-menos-10-mortos-na-regiao-russa-de-kursk/",
-     "published": "2026-12-30T12:51+00:00",
-     "summary": "Dez pessoas morreram e 27 ficaram feridas após ataque atribuído às forças ucranianas contra a cidade russa de Lgov, junto à fronteira com a Ucrânia, atingindo uma mercearia e uma esquadra da polícia."
+     "title": "An exciting time for Algarve wines",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/an-exciting-time-for-algarve-wines/",
+     "published": "2026-12-31T06:10+00:00",
+     "summary": "Algarve wine production is a competitive business, and producers are pushing themselves to make better wine, becoming increasingly conscientious about the environment, and preserving local culture while reflecting the A…"
     }
    ],
    "failed_feeds": []
   },
   "housing": {
-   "skipped": true
+   "items": [
+    {
+     "title": "3h Economia portuguesa poderá abrandar em 2027 devido à IA, geopolítica e habitação",
+     "source": "RTP",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjBvZ0xlcVlmZ1NSU0NMSGZQWGowNWJ6by1TN3JUYkgtd2x4UHgzaXFkWUpzVFFVbnJMUzF5QjZ3RFUyMk80U0c2dVltaFR0SC02NmhPTnJwRjNhRXhVZWpEaUFnZXdZd3A4VHhGNGhjWURJbUpDTXRtYm5PWWZIS01NQ3AzenRlYVhBU01xX2g2YTktTXVxa3FjcUh2X3ItN0hTYTd4dWpiT3Z4cHdhZkNQTktpTUNGbWNVc0VWMW9UR2FTZ1ltSFVLa2VmcXVvUEFlNjNFZw?oc=5",
+     "published": "2026-12-31T03:15+00:00",
+     "summary": "3h Economia portuguesa poderá abrandar em 2027 devido à IA, geopolítica e habitação RTP"
+    },
+    {
+     "title": "“Não arrendamos apenas quartos”: a aposta de um casal na habitação partilhada",
+     "source": "contacto.lu",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWVI1LVczNDJqZlJIeVJ6dXdiZHhRdWdXNUY1anF5bndEWnlaQTZiRW1HZVBiQ0pHc3pYN3g1VVBnU1hiUndfQ0NPUmhCLUd1M1J2SlY2TjFIeWhyam1ZWXZ6MzJfTVVtMXo2WWhWelZQOXZvVk9NZ181Ump2LUNPUlNPcHpPSjVOVGdqRFVQUlpTeDM0Ymx4SDA4RGlPZkRRYnFxVjkxRXpLdzFuQXdNd2RkSmNNVXN2UEhEYzNFallMUQ?oc=5",
+     "published": "2026-12-31T02:57+00:00",
+     "summary": "“Não arrendamos apenas quartos”: a aposta de um casal na habitação partilhada contacto.lu"
+    },
+    {
+     "title": "O que o caso de D. Ilarina nos revela",
+     "source": "AbrilAbril",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSd0x2Sm5ZZjZpQURqNi1FQm56ZXB2d2syZjZ5VTEyNTBNZGw5UGdTWVY3NGtzNzhXdWZRTHFJSWlfV0JENTh0TE9oa1FkR0pYalFYMUNRWGtfemp6bjZ3U1VQT21zMHpDeHBRTDNfbE1KUkxNaVFjSUJOZw?oc=5",
+     "published": "2026-12-31T01:20+00:00",
+     "summary": "O que o caso de D. Ilarina nos revela AbrilAbril"
+    },
+    {
+     "title": "Lisbon woman, 90, offered deal to avoid eviction",
+     "source": "The Portugal News",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmU2SXRRX213a3AtdVkyRnVBc2NhWF9sRE55allrNlBXZWtLNEtEUDljekdyQU9sZFJ4ZUxfU2pPOVFuQTBmVjMzVDExQzlza3ZxU1YzQmx2Qkk5Q1BtdHNJanNzekVFUTFwM1RHRnlfVXJESTUxU3FocW9aQVZOdk1nSHk0TjI0RlZ6ckU1Szk2Q0tLejNTRFRFZ21LWG55UTJzVg?oc=5",
+     "published": "2026-12-30T19:24+00:00",
+     "summary": "Lisbon woman, 90, offered deal to avoid eviction The Portugal News"
+    },
+    {
+     "title": "Hungary Publishes Law Ending Its Golden Visa From 1 January 2027",
+     "source": "SchengenVisaInfo",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjNNeFk1XzJmQ21BblpyMS1fNVJIMENEODFpWDFnOHRmZXNQbi1pdWpRWDZ3VjZXLVByMjdJX2o5UlB5Y3FlcWJlazVSYXIweVJ5UGhXVEFhdmhoeEJ3N1FQaGZEa0Y4Nl9EUTBWSnoyUDBhTURLX2docHBQbnZMWERIN19SdWY3WVVfZzIzM1NZWU56T19DZGNVQjVLMEdM?oc=5",
+     "published": "2026-12-30T11:37+00:00",
+     "summary": "Hungary Publishes Law Ending Its Golden Visa From 1 January 2027 SchengenVisaInfo"
+    },
+    {
+     "title": "Emerging Markets for Real Estate Investment in 2026 and Beyond",
+     "source": "Nomad Capitalist",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWZ3Mmx0emE1blh3QzJmRjBtTkhwemdOcXl3WEEtZlJKem5KQ0tVNnhfSlRGQ0RZa3hrR2tmR1gwREQ4b1NBbzNDUC00bFNpb2d1bVQ5SEFzMWRwMW9TS18yNkwyTHNCb3N4QXliMno3Y0hST0NIYVk3TTBCX1BFNVI0emxiRXM?oc=5",
+     "published": "2026-12-30T09:57+00:00",
+     "summary": "Emerging Markets for Real Estate Investment in 2026 and Beyond Nomad Capitalist"
+    }
+   ],
+   "failed_feeds": []
   },
   "immigration_tax": {
-   "skipped": true
+   "items": [
+    {
+     "title": "Portugal reforça política de imigração e brasileiros devem ficar atentos às exigências de vistos",
+     "source": "R7 Entretenimento",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbXpFWkhFaU5IMjNaZEZDdzB5Q0M4RXNvUHI3VHpENDZ0cXl4OEo3ZXAzODRKRkRsRERHRUQwVVA0YW43YlNpM014MVpMU2JveVRCMmFHc2Y0N21jNHNNM05nXzNEZzVTdThPRHhPZDdtX3BTRERiLXBCQ0NFLWE4Y3FTcnE3TldYR2ZRY0ZCX3BsTEtmNExoNnN1U3lQanV6Y0xDVkJzcUx6T09PZ2Q3ZGNCek1QbmEzekk0dm1FZDJYdm54VnJOaE91MVBPbmlTYVEtT1k3dGM4SlM0di0xZGdVSDB6cXA2Q2VaNWZTMTJGLXJOdFVxNjdwSVJmSnJZVE4yWUVTOENuSFJYWExvMEhvODNZQQ?oc=5",
+     "published": "2026-12-31T05:00+00:00",
+     "summary": "Portugal reforça política de imigração e brasileiros devem ficar atentos às exigências de vistos R7 Entretenimento"
+    },
+    {
+     "title": "Seguro promulga aumento do salário mínimo para 970 euros em 2027. Orçamento do Estado 2027, também promulgado pelo Presidente, prevê isenção de IRS para vencimentos até aos 970 euros mensais.",
+     "source": "Faceb…",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZXhLR3pobmNVVWQ2NlFDdmlxOWtFY1c0MGs5Q1pqaHFQRjdPLS1zRldDQTN0VFFLN3c3ZGF6UHg0bjFSVmlyM1BCdjM5cnJrVkdBYXlxdEFsV1FSUW5TVy1EU19VNDRQdTJGWWJjaFpkZVFsN2E0alF2YjV6LVRIdWRkUGRTaHV6aTJDbjNPLWpoX2tZSHV1NDB1bTd2bE15cEx2aFRLbW0ya0EyU3RkeHFRSkpKMWJ3RUV2Z0tYSENNMnNSZ3Npam5nZFk3Z2dlc1dUdG5UejJkWHpETlpKeG9SNk95Q1Ytc3NCR3psTFlvQkU?oc=5",
+     "published": "2026-12-31T02:37+00:00",
+     "summary": "Seguro promulga aumento do salário mínimo para 970 euros em 2027. Orçamento do Estado 2027, também promulgado pelo Presidente, prevê isenção de IRS para vencimentos até aos 970 euros mensais. Facebook"
+    },
+    {
+     "title": "Exercício conjunto de prevenção e combate à imigração ilegal.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT05MVTZKTGJDeURfU2Z5b0lXU2Nlem1jRFhrNmtwdnVZakhuUVRyVXE2OERTZDFDOXMtUGloNGt1Q0U1T3RPY3NRUDJyckZ5NTVRVkc0b1hQcXoyQVRDMlFwNGs5TDJCSGZLWDNqeS02TUh6czREcXlSTjA0Zm9xNGZHb2l2TUU?oc=5",
+     "published": "2026-12-31T01:55+00:00",
+     "summary": "Exercício conjunto de prevenção e combate à imigração ilegal. Vietnam.vn"
+    },
+    {
+     "title": "Hungary Residency by Investment: Current Rules, Proposed Changes, and What To Expect",
+     "source": "Nomad Capitalist",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaXJYazg1QktoVVQtV2RPeXlqenpBRl9iQlhNZUhlMWFLTjRpVlo4TzdjOUNtMHRfQTM1X3Fpa2dJR0NBa09CYWFoVmhoczZ6RVJQc04tU2ExZEFoaG9DbjZSRWVhaENReWJpYkZsVlo0VFN4ODRZUmZTVGtUblNXNA?oc=5",
+     "published": "2026-12-30T10:37+00:00",
+     "summary": "Hungary Residency by Investment: Current Rules, Proposed Changes, and What To Expect Nomad Capitalist"
+    },
+    {
+     "title": "Phnom Penh Real Estate Market: A Guide for Foreign Investors",
+     "source": "Nomad Capitalist",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FdXJqVGstOGEtTkY1QWdBM29odlkwdVBYaC1ZQTdLb3pLWnRjc0RqRUk0SEdfUTM1RHh1RWl0dy1CMWluc0MweUkxZHVuUk1LdEFPZE9Da0RmQi1kR1JRa1prZG9Lc3NtWkl6dWJfQnl6M2JW?oc=5",
+     "published": "2026-12-30T09:57+00:00",
+     "summary": "Phnom Penh Real Estate Market: A Guide for Foreign Investors Nomad Capitalist"
+    },
+    {
+     "title": "Albania Real Estate Investment Opportunities for Foreign Investors",
+     "source": "Nomad Capitalist",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkhoeXg4dW16dGI2em9TQzA5SUJob2o2bmhrODV1R3BSTVNiMl9Md3dxdTB3YU16M0p2N1dnTnJhcFNoNHg3U0F1c2NGTC0wckxYQm1OckNhWDhaLWc5aDVNaU9vVVhMdy1IMElNTnVrOFR2Q3J2WW0zSmRBWUYtc1RRMjlKdE43?oc=5",
+     "published": "2026-12-30T09:52+00:00",
+     "summary": "Albania Real Estate Investment Opportunities for Foreign Investors Nomad Capitalist"
+    }
+   ],
+   "failed_feeds": []
   },
   "ai": {
    "items": [
+    {
+     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "published": "2026-12-30T09:28-05:00",
+     "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports…"
+    },
+    {
+     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "published": "2026-12-30T08:00-05:00",
+     "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The c…"
+    },
     {
      "title": "The year AI hacked it all",
      "source": "The Verge AI",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
      "published": "2026-12-30T07:00-05:00",
      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting i…"
-    },
-    {
-     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-     "published": "2026-12-30T06:00-05:00",
-     "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automa…"
-    },
-    {
-     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-     "source": "The Verge AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-     "published": "2026-12-29T17:44-05:00",
-     "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, repor…"
     }
    ],
    "failed_feeds": []
@@ -281,46 +362,46 @@
   "labs": {
    "items": [
     {
-     "title": "Developers revolt as Claude Opus 5.6 silently deletes code it deems unethical",
-     "source": "Dealroom",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmFQZ2Fnd3NhSkxHLWVtMjFObV9IUUpvXzBBYUk1SkR2d1RlQjd4NDAtejNiOUVQME9pbEVJaVlhVGthSk4wNjkzVXFGX2Q2anoycEVRSlY4XzFzMklCMUdHNlpLVUxHTUlaRXhkem9fOWVkZlk2ZUpWOEtQeUlPSVJlb2JKcTN5cWJIUWgyU1FjMFotaHZXSFpiM29qWlZHeHA4c2p2RGVhVGpkaF96eg?oc=5",
-     "published": "2026-12-30T12:57+00:00",
-     "summary": "Developers revolt as Claude Opus 5.6 silently deletes code it deems unethical Dealroom"
+     "title": "SpaceX Secretly Used Anthropic's Claude to Train Grok",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjBnNVhBZHVNTXFTLXRPUjI4QkxGSi1TQkRzc2ltaE5hU3dkNzdPYWlDbWZWdUZIYmxTSko0SWhIV0FlOWdtZFoxU0FsUEJWSmx0Z2x5c2JGazREdFRrOGFoVm05ajdYMjYwcGgwQjctNzYxMUdOekZ5QXZFOWNYeEhaMHBTZUg1?oc=5",
+     "published": "2026-12-31T06:12+00:00",
+     "summary": "SpaceX Secretly Used Anthropic's Claude to Train Grok 조선일보"
     },
     {
-     "title": "Anthropic 2026: Key Coming-of-Age Milestone Arrives While Outstanding Financial Bills Remain Unresolved",
-     "source": "36Kr",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEdm02cjExbXRsT29sXzF5aXVmcGdpR0NHSFdBbmVYUXJKdWVLa29FLVdiN045NUhuc2JZbkpBTlNoX054anhNUV9UdC1wZE9Ed1Vv?oc=5",
-     "published": "2026-12-30T12:44+00:00",
-     "summary": "Anthropic 2026: Key Coming-of-Age Milestone Arrives While Outstanding Financial Bills Remain Unresolved 36Kr"
+     "title": "Tesla Anthropic Deal Follows Data Dispute",
+     "source": "remio",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JcG9BNHdIUVd0aTlsaWNvVWhhQXRCNlg5WTc3VU1QTFdjRU5jRjJRV0hzRVdFbzBxVzRTRVZFd3ZzQXp3TFdvTERubnV3OTRkUlRYZFVheS0ydV9hZ1hqMGI0Zm9XSEtVMFNDWElqdHdyTlVoU0xiMVJvWQ?oc=5",
+     "published": "2026-12-31T05:55+00:00",
+     "summary": "Tesla Anthropic Deal Follows Data Dispute remio"
     },
     {
-     "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
-     "source": "ABC13 Houston",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamNJWHltNU5ZdGZQejRXT05fNE1fNGlYSjQ0S0lueHphbGJXSl91cWFXVHgtRGNwZWpwTUdDQ0hqTDE0U2dURXMxOF9pWDhuc1MxWWJzb3M0Nl9sZjJ2YW5vTjc1UUZncjlLVUJSRUoxOUdMeExNanF0MlE3Ql9ERXJqckxRTTRFOU5FTTdTZVF4b0RrMV96YnNCaHdfOVV1S1lsWG9CNV9CYUwzMEkzRGlRM2NOdldyb09N?oc=5",
-     "published": "2026-12-30T12:39+00:00",
-     "summary": "Leaders of top AI companies are set to testify before Congress in February as security fears grow ABC13 Houston"
+     "title": "What the GPT-Live 1.2 delegation failure report establishes",
+     "source": "remio",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZUTZhV0g5cTBIaHhnSWJ5OEZDWkVyVGEtYk5vTDd1dDZxWElwYkhzN3lDLTd5SWlXckRTdHdsWmZPalVaU3FMZ05ETy04TlBFNUFETUszT0UyTEltejh0WDZOeklWWEVxRDVnOWc1bnJxQlkxeVNhSFhR?oc=5",
+     "published": "2026-12-31T05:51+00:00",
+     "summary": "What the GPT-Live 1.2 delegation failure report establishes remio"
     },
     {
-     "title": "OpenAI Lets You Update Your Business Name In ChatGPT Once Every 60 Days",
-     "source": "Search Engine Roundtable",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PQllEX3M0Z0ctanJFN0s4SXU3NlZnLU1jSWxCV0xzLUtIUXdsUExQNmJXRXVQMXlPMEx0QnlKenVWQ09Ga3BWSHVONnFFRF9VRlRmX2ZpRXJCN1VEMFhCQ0VVR3VmUGowVURtMzU2YVVnc3Y4bFBXNg?oc=5",
-     "published": "2026-12-30T12:21+00:00",
-     "summary": "OpenAI Lets You Update Your Business Name In ChatGPT Once Every 60 Days Search Engine Roundtable"
+     "title": "Anthropic CEO says hack prevented, days after Google code stolen",
+     "source": "The Malaysian Reserve",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNi1oLXFiVHZHNEREWjQzajViWkFCSksxZmhuZ0s5MXcyUE5oQkhWaHViZ1JDbTJxVGVLZUZaMzRXV1BmM2ltdy1NVWUySk1BdEl6U3ZsaDZkNlNIeUdPSzNSdlpnNmNSQ19pbV9DWWRLYVBWUWVkOXR6THNVZnFqQUR0ekhwQXA5QzJJMzF6LWV2ckRrdzloU2FMSUp5LUZZaldlOWcxbGVpZUE?oc=5",
+     "published": "2026-12-31T05:45+00:00",
+     "summary": "Anthropic CEO says hack prevented, days after Google code stolen The Malaysian Reserve"
     },
     {
-     "title": "Qwen-Audio-4 vs GPT Live 1.1: Price, Standby, No Scores",
-     "source": "OrcaRouter",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NZGxuX1owc1A3WUJDQnE3bHlYSXlpSlVlbkJWZ0pTNXhmR0huZ0VvQW1XZWZZVjh3VlBOQmgwNERUS0FETEV0aUdoMFlweWlxdU02d2M5c0d6TWxGaGJsbU9iek4yVWdfa0Zv?oc=5",
-     "published": "2026-12-30T12:01+00:00",
-     "summary": "Qwen-Audio-4 vs GPT Live 1.1: Price, Standby, No Scores OrcaRouter"
+     "title": "US Clinical Laboratory Services Market Trends, Growth",
+     "source": "Spherical Insights",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa0szWmp2ZURJeVMtbFZkOTFWUTVLc0taS1BWS1p2aEhmYkdjbEhEa3MxQkhOQzZqSV83eWpKbHkxdkxYVTBJai12NVlISWNqUW1oZnkwQ1Q4SmRvY2JtaUxpYk1KbmltY3B6MDl6bUZ6dmV5eDE1N0hvNm5yQldPNWZ1a3g5S2JTTTVQT3NrcmxRNDk0NzNHVGYtd2hWTkVLLVBZcE1uRlpCbVBuZWgxa3h6LXlsVTRDalR3aUNfQmlOallqUzFtdHV6OVJmVTlaRjJJYkg5ZHlLcUY0LXc?oc=5",
+     "published": "2026-12-31T05:18+00:00",
+     "summary": "US Clinical Laboratory Services Market Trends, Growth Spherical Insights"
     },
     {
-     "title": "The Sequence Learning Loop - Issue #1003: Last Week in AI: The Zero-Piece Jigsaw",
-     "source": "TheSequence | Jesus Rodriguez",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sMHRMckYzVHp6NkJZXzhhY1FyQnpXOFhQRUF3Z0VRNFNsLV94MDIwaEcwV2dhall4RG05NDVzWWVwb0JaMEtla2lTa3dPMEpGZW4yLWFHRFpQY3F6LWpzZzE2bV93bEVZVDJVOW1xYXNOd1NBWFZuNXE2bw?oc=5",
-     "published": "2026-12-30T12:01+00:00",
-     "summary": "The Sequence Learning Loop - Issue #1003: Last Week in AI: The Zero-Piece Jigsaw TheSequence | Jesus Rodriguez"
+     "title": "How To Use ChatGPT In VS Code With The Official Codex Extension",
+     "source": "Dataconomy",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lcXZLY1VYeWcxU09FekdndDRaaFRYNEtBSnVnbWNZdFowaG1GcW5Ca1IzWkktX2RpbGJmdW1BYlZSY3pZWjRBLWdxRk5RYmkzc2tjWVAyUHNMX19xTV9KYS1NdE9GUzdmSUJwUEt6QzQ?oc=5",
+     "published": "2026-12-31T03:12+00:00",
+     "summary": "How To Use ChatGPT In VS Code With The Official Codex Extension Dataconomy"
     }
    ],
    "failed_feeds": []
