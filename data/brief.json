@@ -1,7 +1,7 @@
 {
  "brief_date": "2027-01-01",
  "weekday": "Friday",
- "generated_at_lisbon": "2027-01-01T06:23:01+00:00",
+ "generated_at_lisbon": "2027-01-01T08:17:40+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -70,16 +70,16 @@
      "published": "2026-12-31T13:00+00:00"
     },
     {
-     "title": "SYM Dec 2026 26.000 put (SYM261231P00026000) Stock Price, News, Quote & History",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15WG9ZMlltVVhCcXpMaHRhZ2JYMjNxVGJENUFZSEhCRkY2eVFBcGJNa2FMY3VkRGQ0bjZlb3RqenBGWENtd2xjUVhhZk5vV284RWJ5NU5HQXFaUHV4UEJpR1gyZHg?oc=5",
-     "published": "2027-01-01T00:09+00:00"
-    },
-    {
      "title": "Symbotic (SYM): Value Trap or Bargain?",
      "source": "GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GVHBHRzB4Q0JET2ZjbzBHWm1OY1h0aXVLUVZQM1liRnhhSmhpNTQ5S1Y4MjZkMGdIcmxiclFLcDQ0ZWsxZHRVazhNc2tFZU1TWjlJYlp0R3R6VGdpdTViOG0xT2YzTlYzSW12cng5REY2S2MtMkFUSDMxWm52Zw?oc=5",
      "published": "2026-12-31T23:19+00:00"
+    },
+    {
+     "title": "Symbotic (SYM) Down 4.4%: GF Value $53.53 vs $30.72",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vSHNsOU9nZDZIT05FVmFHZ2dBU3RtQVFWQm5uaVVidzBhOFM3SjFpaUtNcFBKbmY0VVBHMm9sN2c4SEREWVRfLXl0RFh0N1U?oc=5",
+     "published": "2026-12-31T22:47+00:00"
     }
    ],
    "QBTS": [
@@ -188,46 +188,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "As notícias das 6h",
+     "title": "Health minister promises major overhaul of Portugal’s emergency services in 2027",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/health-minister-promises-major-overhaul-of-portugals-emergency-services-in-2027/",
+     "published": "2027-01-01T08:17+00:00",
+     "summary": "Portugal’s Health Minister Ana Paula Martins has promised a major overhaul of emergency services across the country in 2027, defending the centralisation of specialist care as a solution to persistent The post Health mi…"
+    },
+    {
+     "title": "Primeiro-ministro elege saúde e habitação como principais testes do Governo em 2027",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/politica/primeiro-ministro-elege-saude-e-habitacao-como-principais-testes-do-governo-em-2027_a1788870",
+     "published": "2027-01-01T08:14+00:00",
+     "summary": "Luís Montenegro Recebeu o Jornal de Notícias em casa, em Espinho, e olhou para 2027. Definiu quais os desafios do país e do Governo."
+    },
+    {
+     "title": "As notícias das 8h",
      "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2597/",
-     "published": "2027-01-01T06:14+00:00",
+     "link": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2625/",
+     "published": "2027-01-01T08:13+00:00",
      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
     },
     {
-     "title": "O auto de inauguração da estátua de um bispo",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/a-nossa-cultura/o-auto-de-inauguracao-da-estatua-de-um-bispo/",
-     "published": "2027-01-01T06:02+00:00",
-     "summary": "Fala-se da estátua do bispo D. António Alves Martins, executada por Teixeira Lopes, homenageando este bispo-político que foi deputado e condenado à morte (mas fugiu)."
-    },
-    {
-     "title": "5h. Xi Jinping defende maior cooperação internacional",
-     "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1597/",
-     "published": "2027-01-01T05:13+00:00",
-     "summary": "Presidente chinês diz que inteligência artificial deve ser usada para aumentar a capacidade das indústrias. Ainda, Presidente cubano diz que diálogo respeitoso com Estados Unidos é possível."
-    },
-    {
-     "title": "4h António Damásio foi \"dos maiores cientistas contemporâneos\"",
+     "title": "Sobe para 20 o número de mortos nas estradas durante operação Natal e Ano Novo",
      "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/4h-antonio-damasio-foi-dos-maiores-cientistas-contemporaneos_a1_1788845",
-     "published": "2027-01-01T04:20+00:00",
-     "summary": ""
+     "link": "https://www.rtp.pt/noticias/pais/sobe-para-20-o-numero-de-mortos-nas-estradas-durante-operacao-natal-e-ano-novo_n1788869",
+     "published": "2027-01-01T08:03+00:00",
+     "summary": "O Secretário de Estado da Proteção Civil esteve ao início da madrugada em Coimbra a acompanhar a operação de fiscalização da PSP nas estradas."
     },
     {
-     "title": "3h Discurso Ano Novo: Macron quer que 2027 seja sinónimo de paz",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/3h-discurso-ano-novo-macron-quer-que-2027-seja-sinonimo-de-paz_a1_1788841",
-     "published": "2027-01-01T03:47+00:00",
-     "summary": ""
+     "title": "Explosão durante festejos de Ano Novo em França faz mais de 20 feridos",
+     "source": "Público",
+     "link": "https://www.publico.pt/2027/01/01/mundo/noticia/explosao-durante-festejos-ano-novo-franca-faz-20-feridos-2199931",
+     "published": "2027-01-01T08:01+00:00",
+     "summary": "Incêndio de uma fogueira na origem do incidente. Não há pessoas em risco de vida."
     },
     {
-     "title": "2h Presidente da República lamenta perda de António Damásio",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/noticiario-antena1/2h-presidente-da-republica-lamenta-perda-de-antonio-damasio_a1_1788835",
-     "published": "2027-01-01T02:26+00:00",
-     "summary": ""
+     "title": "Portugal’s stricter nationality rules come into force today",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/portugals-stricter-nationality-rules-come-into-force-today/",
+     "published": "2027-01-01T07:58+00:00",
+     "summary": "Portugal’s new nationality regulations come into force today (January 1), paving the way for the full implementation of the nationality law approved by Parliament in April 2026. The changes significantly The post Portug…"
     }
    ],
    "failed_feeds": []
@@ -253,46 +253,46 @@
   "labs": {
    "items": [
     {
-     "title": "Anthropic Admits Claude Chats Shared With Outside Firm - Anthropic (NASDAQ:ANT)",
+     "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+     "source": "The Decoder",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkhjWUtDN1Iyd3JhUjB4LXRVTVMzVWZFQU5rT3BLMkpzR1BUb1pLRjZROElRWVVhVU5NNllfUWhhMnRqdFF3aTJFTk1EbUhMcUdkV21UZFVoS2xEcDAyX2pmQ2szSDdyNmtfMjVsNmZBMkFmcTZpbFdJa1FMR3dDb0ttQjlxWHd4Ylp0NkpwNkpJOHNid3pldVBFNVg1ZzBsVVRzSTJrc3BzSVRE?oc=5",
+     "published": "2027-01-01T08:01+00:00",
+     "summary": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift The Decoder"
+    },
+    {
+     "title": "Just Typed 'Hi'! 2 Seconds Later, ChatGPT Secretly Sent Private Code, Passwords to OpenAI Despite Privacy Settings",
+     "source": "International Business Times, Singapore Edition",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTFhrekFodzA3a2NleTR6UWRMd0lXMHhVNlZ4RWhIdzVxV1F5dEVvaURzbmhZZFN4c1NScmViRTg0eURlaExuNmpYQ1ozUEdUc3pUR3IyM0lERXRkUmRyWC1VWUE5cjgtM1pndjRseWc1MmRYU010QTBFblBuU1lHZ3ZIelFLOWtERGNobzFSbE54M1FBTEJ1Q2dVSUxtZmdFY0pHWmc1VDlOZ0ZXNFVWNDRfYTBpTDZ5ZHc?oc=5",
+     "published": "2027-01-01T07:58+00:00",
+     "summary": "Just Typed 'Hi'! 2 Seconds Later, ChatGPT Secretly Sent Private Code, Passwords to OpenAI Despite Privacy Settings International Business Times, Singapore Edition"
+    },
+    {
+     "title": "ChatGPT's desktop app 'caught' sending private code to OpenAI, even when AI training and analytics turned",
+     "source": "The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNRkhwZFdfWDBJQ25tOVQyZkx5ckQxZVYtTXVfV0ZmMlNyT0NRc09IRmJQZXFmclRIRWU4TVR6bWdiR0lXR0x2VjhhS1ZiMDRNMmR5OENNM1h5bFJzaURrOEVqWWJXTkRvUDBKSlZtYjQwUmdLUXI4MlMyWHRHbVdiWjRoeWZlT1pBbW16MnBqZFBMMUE0c3FobXFOSkkzWExEZ1l2a2hXc1MzbDZzYWdEX1hMaV9QaXdYYl9CaFBFa0RkVzdyUGxhS3lYUzN5OUNuelZqUHlrb0VBLW44ZkVSNVBnRmpKSHg3X0dZTkF1cDJ0U0NzZ1IzclptajRxdThqLUZ2QjBkbjNkRFY4YnM0dms4V245aUJCQUQzTEItV1hMZjNva2hmSkdrMWFhRDRELWZuQzlfN3BjNW4yYzFMald3enNmRDRfNHRJSVFMV0taUjFnRDJGXzlCdTF1S21rd1loeUlyUnpmQ0lKQjI5c1VqVUkwbEVhVTRNRHdGc9IBhANBVV95cUxQT29rRTNRWHU2THc3Xzd1N0hVLU1NTVBnenFscHRqRDZ3enJKaWFRV2FFcG52M3JneEN6SEVYMGpEbWJSRzRjeEp2a2lwQUpsV3AzSWlBVWZKTjNtUWxDSnh2Wm5XNWNZRzBTa0VhWHR6SzZYWVhxQXNRbjJyZXktSTU4eUlpdVlpV3FJTjRNd3lNLWpQdlAwbkhmTmN3UWMyNWVtZEdpUGtKTDZxX1pXVzhnYXc5WFBfY3NkUXlYY0NscTA4RVR1NmxRNmg1VjZkZk5GandROTUwbC0wbDRZdFRQcnJ6czNxaEFBcWdEb1VZd1F1aFBXdjE3THdqakh1bVM0Vl9ZOVRFdHVKWV9valdRVlY1NXRnakd5aHdSUnFySXZQWTRYb0h3bDFSVFcyNDNMZ1dLVm9XZl9sUlo1b2EyS2dMQ09kZmFpYUM5cWhPNy1ydHU2WVJ0UWxKb1gwT2JnczJtdE9DS09QYnlhWE9MV0taM2p1bXpwVGNVbGJDV1U4?oc=5",
+     "published": "2027-01-01T07:56+00:00",
+     "summary": "ChatGPT's desktop app 'caught' sending private code to OpenAI, even when AI training and analytics turned The Times of India"
+    },
+    {
+     "title": "Anthropic and OpenAI sketch plans to share their wealth ahead of IPOs",
+     "source": "Fast Company",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNdjF6SkNRR05jTWxkcnpiVDZGV2dmRFAwcTVLTEcxaU9rY3ZidG9ibVMtYnFBMnJLcE9Yc2xYYlc2LXpGWTJHd2dtTElfbndMM00wOTFpMVdQTlNFbW5HQVVvU2M3NE9JMmdLeXY4UXUyOWJwZ1BLdUVlSVI5YW1yMlhFdVpDWHBBQTFOLXlEdkRGOTdWY0VTVk94VWowMTcxVHdVa29IWHJyQWk4ckpOVkRvdXpyTkxHblBHaFZ0VUgyLTdqZk5FR2g2emswelR0cFhVS0UwM1lmWEg5Qno5UlhCalFFLWhBRXJOVkluTENyNmRQd3ZtZ2FUS0dMSm01RXBXamZYb0s?oc=5",
+     "published": "2027-01-01T07:33+00:00",
+     "summary": "Anthropic and OpenAI sketch plans to share their wealth ahead of IPOs Fast Company"
+    },
+    {
+     "title": "Anthropic Valuation Could More Than Double to $4.75 Trillion in 2027, Says SemiAnalysis: ‘Easy Prediction",
      "source": "Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNngzMXlWbEk5QW9VT3JtOW5USjhoNU1JYjZXUDMzM1pPTHNmeWx2WEFpY3pIZWRUeXlwdTVJbHZzQTZIOUV5czh4dEtNV0Y2d2ZRQnNydHBFc1BxejFmbmxIY29xclM0ODhaNDNqYkpOc1J2bTRZNnEza1E4ZmhaVlR4QllWeHpBU2QtRGZBR2ZieG1kbTl2Y3l1VEFKd1dnSXN4NkdnS2lVODFwMWpzUWpKbzFfalZTMWJoRVFUZ093dw?oc=5",
-     "published": "2027-01-01T06:04+00:00",
-     "summary": "Anthropic Admits Claude Chats Shared With Outside Firm - Anthropic (NASDAQ:ANT) Benzinga"
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWGFsZlpsd1Rja2JNQV9fVEdkWTBsN2VNa2RHNDJiZ1J5OEdTWXNDUUdMUmNsMmk3b1M4MVIwS2E0blkwb0o0bzVMRko5VlNPM0lROHFoVXQySnBPTHVsMHZzc0h3VW5vOHc5aDhKWGhoWTNaNjljRWtZd0tjUFIwdDF0TDhLUFcxRDJYSDZKVXhzZHF2RUlybzRRdU5CVkI0SEo2NUlSNnBzcGZCb3RycExtem05N0FjVTRDLW1pcWxveWFPZ1FrdFVoM1c3VkRZMWtnb3pCRl9MU29RRjgwdHpQZDl1a2tDdGc?oc=5",
+     "published": "2027-01-01T07:30+00:00",
+     "summary": "Anthropic Valuation Could More Than Double to $4.75 Trillion in 2027, Says SemiAnalysis: ‘Easy Prediction Benzinga"
     },
     {
-     "title": "Anthropic Audits Data Practices After Sending Claude Data to Sift",
-     "source": "ClashReport",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQczJaM1VDcWRna05aYmRtYjJCc1NMR0pBaE53Y0FxM0UyOVJLTDhxU2Z6YmRWNTNYMGVyRnZqdWp4MGpUeG1GZDlzYTZJelpXRm84RTliczc2WXF6d21KRUVsZlpWa0kzZ1FiTGZ5RGM4X01WN1EzSk4tLTJ0ZlZjRExxc0JKc0toT2c5UXdGRmFkQ01TbkVtOXM1bjVnbWdMZ09tZFExVXFib2E1VmV3Q3BlVXZuUUJIWGI2ZzFlSE8tUQ?oc=5",
-     "published": "2027-01-01T05:41+00:00",
-     "summary": "Anthropic Audits Data Practices After Sending Claude Data to Sift ClashReport"
-    },
-    {
-     "title": "ChatGPT's Mac app leaked private code despite privacy opt-outs",
-     "source": "Dealroom",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObkh4bElJVXdLVlJ4Qk9pMTRSajF4MEdZci13NW9idHRBVHAtWkNGSjM1c1JtWlRFWlVrWVZXbmZfc2htdzBkRnRRVUtiWHBaN0Vwbk9KcUNYSE8zUjlaSTRZX2hlbWNwWktSLXBLTjc0eEZnNk10SHd3U01oZ3lRVEt4a21uZ2JTaU9Cb2RpeXdkT2FmZnF5X1hYeGw?oc=5",
-     "published": "2027-01-01T05:37+00:00",
-     "summary": "ChatGPT's Mac app leaked private code despite privacy opt-outs Dealroom"
-    },
-    {
-     "title": "Anthropic Sent AI Conversation Titles to External Company for 2 and a Half Years",
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNGVTUGRuR1c5UHpQcHpralQ4cEozNFhPX2NOeXVYa2tUbUNteHRLRUN1WWZ6M1RZaHpMaUZBekFMRndFY3NJLTZSXzR5U2RnZEo4aXZJU09Yb2h4T0FRUW13TGtoMklsd3g4ajUwdGNaRWd5ZldQRFhyWnZyZFcwczhMZkFJMUNk?oc=5",
-     "published": "2027-01-01T05:33+00:00",
-     "summary": "Anthropic Sent AI Conversation Titles to External Company for 2 and a Half Years 조선일보"
-    },
-    {
-     "title": "\"BEYOND THE RESOLUTION\" on Morning Energy",
-     "source": "WMNF 88.5 FM",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zOF9IRVNTQm04aFRYOG1nWlpFS1dnR1JfSzlNLXNPSlctdEJmSVlZeWZjWVE4QXFNY0ROakFQTVphcjJWeW5SZU9OZUc0RWY3OFlUanoyVXpXR0JteFRBc0MwbFd0dFFwbVYxeGxB?oc=5",
-     "published": "2027-01-01T02:06+00:00",
-     "summary": "\"BEYOND THE RESOLUTION\" on Morning Energy WMNF 88.5 FM"
-    },
-    {
-     "title": "Privacy Switch Proves Useless: ChatGPT Desktop Caught Silently Uploading Developers' Local Code",
-     "source": "BigGo Finance",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5janc5N1JyTjBzOGxOdmExUnhUYTJHOWZiSWJDcXpuSlptcDRHaWFxR2JSTUI3SVZOa0dIYTAxT1R3OUxaZklpUWZWSEI0Y2drRGdrZjV3aEY5OWg4LWxTbUZva3NDZXZzdDl1TzlNblRPUUttV2c?oc=5",
-     "published": "2027-01-01T02:05+00:00",
-     "summary": "Privacy Switch Proves Useless: ChatGPT Desktop Caught Silently Uploading Developers' Local Code BigGo Finance"
+     "title": "OpenAI Admits ChatGPT Desktop Sent Users' Code Changes To Its Servers Even With Analytics Turned Off",
+     "source": "OfficeChai",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcVVaUW9nai1nM0dRLVZIWkZIRWp2Qzk3WnFBVVoxMmxWU09YdEV3REJJSGJSMGdIbXZxYl9qeUpqUDJSeTJDWF8wcU1BY3BVamVtd3FQb2VwdjNnbnZUaVdxLVVzbEVXWUZ3SlJnaVZIdXVJTVhEM0JwS3NTNDgtR2Y5OFcweDZ2Y3VxNXh1YlNVeHBwMUdDbzJsb3Y5Y0o4dVNtTkRTRUQwaEdwaEdXUUNHcU5MV1JaZG1WcjU5T2huQTZh?oc=5",
+     "published": "2027-01-01T06:55+00:00",
+     "summary": "OpenAI Admits ChatGPT Desktop Sent Users' Code Changes To Its Servers Even With Analytics Turned Off OfficeChai"
     }
    ],
    "failed_feeds": []
