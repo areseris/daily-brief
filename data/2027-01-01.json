@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T11:47:04+00:00",
-  "generated_at_lisbon": "2027-01-01T11:47:04+00:00",
+  "generated_at_utc": "2027-01-01T13:49:53+00:00",
+  "generated_at_lisbon": "2027-01-01T13:49:53+00:00",
   "brief_date": "2027-01-01",
   "markets": {
     "indices": {
@@ -802,21 +802,21 @@
     "all": [
       {
         "ticker": "BTC",
-        "price_usd": 49499,
-        "change_24h_pct": -2.99,
-        "as_of_utc": "2027-01-01T11:47:08+00:00"
+        "price_usd": 49528,
+        "change_24h_pct": -2.71,
+        "as_of_utc": "2027-01-01T13:49:41+00:00"
       },
       {
         "ticker": "ETH",
-        "price_usd": 1615.67,
-        "change_24h_pct": -1.45,
-        "as_of_utc": "2027-01-01T11:47:08+00:00"
+        "price_usd": 1623.03,
+        "change_24h_pct": -0.92,
+        "as_of_utc": "2027-01-01T13:49:28+00:00"
       },
       {
         "ticker": "SOL",
-        "price_usd": 60.73,
-        "change_24h_pct": -0.88,
-        "as_of_utc": "2027-01-01T11:47:08+00:00"
+        "price_usd": 61.05,
+        "change_24h_pct": -2.25,
+        "as_of_utc": "2027-01-01T13:49:41+00:00"
       }
     ],
     "source": "CoinGecko"
@@ -831,9 +831,9 @@
       "temp_min_c": 10.0,
       "rain_chance_pct": 3,
       "rain_mm": 0.3,
-      "wind_max_kmh": 19.2,
-      "gusts_max_kmh": 33.8,
-      "wind_from_deg": 281,
+      "wind_max_kmh": 19.4,
+      "gusts_max_kmh": 34.2,
+      "wind_from_deg": 277,
       "sunrise": "07:55",
       "sunset": "17:24"
     },
@@ -843,10 +843,10 @@
       "temp_max_c": 15.6,
       "temp_min_c": 12.9,
       "rain_chance_pct": 38,
-      "rain_mm": 1.1,
-      "wind_max_kmh": 31.8,
-      "gusts_max_kmh": 58.3,
-      "wind_from_deg": 277,
+      "rain_mm": 1.5,
+      "wind_max_kmh": 32.8,
+      "gusts_max_kmh": 60.5,
+      "wind_from_deg": 279,
       "sunrise": "07:56",
       "sunset": "17:25"
     }

@@ -1,7 +1,7 @@
 {
  "brief_date": "2027-01-01",
  "weekday": "Friday",
- "generated_at_lisbon": "2027-01-01T11:47:04+00:00",
+ "generated_at_lisbon": "2027-01-01T13:49:53+00:00",
  "blocks_failed": [],
  "sections_today": {
   "pt_news": true,
@@ -14,8 +14,8 @@
  "css": ".up{color:#137333}.down{color:#C5221F}.muted{opacity:.7}.tbl{width:100%;border-collapse:collapse}.tbl td,.tbl th{padding:4px 8px;text-align:left}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}.mv{margin:6px 0}@media (prefers-color-scheme:dark){.up{color:#81C995}.down{color:#F28B82}}",
  "html": {
   "markets": "<table class=\"tbl\"><tr><td>S&amp;P 500</td><td class=\"n\">7,265.61</td><td class=\"n\"><span class=\"down\">-0.90%</span></td></tr><tr><td>Nasdaq Composite</td><td class=\"n\">24,493.17</td><td class=\"n\"><span class=\"down\">-0.96%</span></td></tr><tr><td>Dow Jones</td><td class=\"n\">49,520.78</td><td class=\"n\"><span class=\"down\">-0.88%</span></td></tr><tr><td>S&amp;P 500 futures</td><td class=\"n\">7,315.50</td><td class=\"n\"><span class=\"down\">-1.03%</span></td></tr><tr><td>Nasdaq 100 futures</td><td class=\"n\">27,493.25</td><td class=\"n\"><span class=\"down\">-1.17%</span></td></tr><tr><td>Dow futures</td><td class=\"n\">49,806.00</td><td class=\"n\"><span class=\"down\">-1.01%</span></td></tr><tr><td>EUR/USD</td><td class=\"n\">1.0552</td><td class=\"n\"><span class=\"down\">-0.43%</span></td></tr></table><div class=\"muted\">Index closes are for the 2026-12-31 session; futures and FX vs previous close.</div>",
-  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 10–14°C, rain 3% (0.3 mm), wind 19 km/h W (gusts 34). Sun 07:55–17:24.</div><div class=\"mv\"><b>Tomorrow</b>: Light rain, 13–16°C, rain 38% (1.1 mm), wind 32 km/h W (gusts 58). Sun 07:56–17:25.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2027-01-01T11:03:00 to 2027-01-02T18:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
-  "movers": "<div class=\"mv\"><b>RGTI</b> <span class=\"down\">-5.44%</span> $9.90 — <!--CAUSE:RGTI--> <a href=\"https://www.tikr.com/blog/d-wave-quantum-is-down-74-from-its-january-high-what-will-it-take-to-get-back-to-32?ref=yahoofinance&amp;tlnk=yf-270101-gf9hmvf5\">TIKR</a></div><div class=\"mv\"><b>SCCO</b> <span class=\"up\">+4.53%</span> $145.92 — <!--CAUSE:SCCO--> <a href=\"https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/\">Motley Fool</a></div><div class=\"mv\"><b>SYM</b> <span class=\"down\">-4.39%</span> $30.72 — <!--CAUSE:SYM--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/trending-stock-symbotic-inc-sym-130003218.html\">Zacks</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"down\">-4.09%</span> $8.45 — <!--CAUSE:QBTS--> <a href=\"https://www.tikr.com/blog/d-wave-quantum-is-down-74-from-its-january-high-what-will-it-take-to-get-back-to-32?ref=yahoofinance&amp;tlnk=yf-270101-gf9hmvf5\">TIKR</a></div>"
+  "weather": "<div class=\"mv\"><b>Today</b>: Overcast, 10–14°C, rain 3% (0.3 mm), wind 19 km/h W (gusts 34). Sun 07:55–17:24.</div><div class=\"mv\"><b>Tomorrow</b>: Light rain, 13–16°C, rain 38% (1.5 mm), wind 33 km/h W (gusts 60). Sun 07:56–17:25.</div><div class=\"mv\"><b>IPMA Yellow: Agitação Marítima</b> (2027-01-01T11:03:00 to 2027-01-02T18:00:00) Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.</div>",
+  "movers": "<div class=\"mv\"><b>RGTI</b> <span class=\"down\">-5.44%</span> $9.90 — <!--CAUSE:RGTI--> <a href=\"https://www.tikr.com/blog/d-wave-quantum-is-down-74-from-its-january-high-what-will-it-take-to-get-back-to-32?ref=yahoofinance&amp;tlnk=yf-270101-gf9hmvf5\">TIKR</a></div><div class=\"mv\"><b>SCCO</b> <span class=\"up\">+4.53%</span> $145.92 — <!--CAUSE:SCCO--> <a href=\"https://247wallst.com/investing/2027/01/01/freeport-mcmoran-plummeted-20-in-3-months-this-j-p-morgan-analyst-expects-a-60-rebound-soon/\">24/7 Wall St.</a></div><div class=\"mv\"><b>SYM</b> <span class=\"down\">-4.39%</span> $30.72 — <!--CAUSE:SYM--> <a href=\"https://finance.yahoo.com/markets/stocks/articles/trending-stock-symbotic-inc-sym-130003218.html\">Zacks</a></div><div class=\"mv\"><b>QBTS</b> <span class=\"down\">-4.09%</span> $8.45 — <!--CAUSE:QBTS--> <a href=\"https://www.tikr.com/blog/d-wave-quantum-is-down-74-from-its-january-high-what-will-it-take-to-get-back-to-32?ref=yahoofinance&amp;tlnk=yf-270101-gf9hmvf5\">TIKR</a></div>"
  },
  "watchlist": {
   "session_date": "2026-12-31",
@@ -44,6 +44,12 @@
    ],
    "SCCO": [
     {
+     "title": "Freeport-McMoran Plummeted 20% in 3 Months: This J.P. Morgan Analyst Expects a 60% Rebound Soon",
+     "source": "24/7 Wall St.",
+     "link": "https://247wallst.com/investing/2027/01/01/freeport-mcmoran-plummeted-20-in-3-months-this-j-p-morgan-analyst-expects-a-60-rebound-soon/",
+     "published": "2027-01-01T12:15+00:00"
+    },
+    {
      "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
      "source": "Motley Fool",
      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
@@ -54,12 +60,6 @@
      "source": "Simply Wall St.",
      "link": "https://finance.yahoo.com/markets/commodities/articles/copper-tariffs-just-changed-case-210837974.html",
      "published": "2026-12-31T21:08+00:00"
-    },
-    {
-     "title": "Why Southern Copper Investors Could Turn To ETFs Now",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/why-southern-copper-investors-could-171031286.html",
-     "published": "2026-12-31T17:10+00:00"
     }
    ],
    "SYM": [
@@ -76,10 +76,10 @@
      "published": "2027-01-01T00:09+00:00"
     },
     {
-     "title": "Symbotic (SYM): Value Trap or Bargain?",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GVHBHRzB4Q0JET2ZjbzBHWm1OY1h0aXVLUVZQM1liRnhhSmhpNTQ5S1Y4MjZkMGdIcmxiclFLcDQ0ZWsxZHRVazhNc2tFZU1TWjlJYlp0R3R6VGdpdTViOG0xT2YzTlYzSW12cng5REY2S2MtMkFUSDMxWm52Zw?oc=5",
-     "published": "2026-12-31T23:19+00:00"
+     "title": "SYM Dec 2026 43.000 put (SYM261231P00043000) interactive stock chart",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aSkdWblcxOXhmbXJURTFtdDMtN0Q4M1dfY1lMTXE1dUV4WTU1dExNRDR4aWlVOE52MEoxTmVvVWpPWWpaaHpUdlBueW1Wc3M5NEc3eE93UUdKRkI1QkhZWDA0R2dmcURFWGtscw?oc=5",
+     "published": "2026-12-31T23:38+00:00"
     }
    ],
    "QBTS": [
@@ -188,46 +188,46 @@
   "pt_news": {
    "items": [
     {
-     "title": "Do samba no Tejo ao pagode no Algarve, virada do ano em Portugal tem sotaque brasileiro",
-     "source": "Público",
-     "link": "https://www.publico.pt/2027/01/01/publico-brasil/noticia/samba-tejo-pagode-algarve-virada-ano-portugal-sotaque-brasileiro-2199935",
-     "published": "2027-01-01T11:31+00:00",
-     "summary": "Milhares foram às ruas em Lisboa, no Funchal e na Figueira da Foz para receber 2027. Capital portuguesa liderou as buscas de voos internacionais feitas no Brasil."
+     "title": "Christmas/ New Year death toll rises to 21 (as per this morning)",
+     "source": "Portugal Resident",
+     "link": "https://www.portugalresident.com/christmas-new-year-death-toll-rises-to-21-as-per-this-morning/",
+     "published": "2027-01-01T13:49+00:00",
+     "summary": "Since the start of the Christmas and New Year operations conducted by the GNR and PSP, 21 people have died in accidents on Portuguese roads, a source from the National The post Christmas/ New Year death toll rises to 21…"
     },
     {
-     "title": "Acidentes nas estradas portuguesas causaram 21 mortes na quadra festiva",
-     "source": "Público",
-     "link": "https://www.publico.pt/2027/01/01/sociedade/noticia/acidentes-estradas-portuguesas-causaram-21-mortes-quadra-festiva-2199937",
-     "published": "2027-01-01T11:27+00:00",
-     "summary": "Dados provisórios apontam para mais de 400 detenções, entre operações da GNR e da PSP nos últimos dias."
-    },
-    {
-     "title": "Papa diz que culto ao poder não vai salvar o mundo",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/papa-diz-que-culto-ao-poder-nao-vai-salvar-o-mundo_n1788892",
-     "published": "2027-01-01T11:23+00:00",
-     "summary": "O Papa Leão XIV afirmou hoje que existe no mundo \"uma grande necessidade de salvação\", mas que o \"culto ao poder\" e a aceleração tecnológica não a podem garantir \"de modo algum\"."
-    },
-    {
-     "title": "Comando ucraniano denuncia 4.000 violações da trégua",
-     "source": "RTP Notícias",
-     "link": "https://www.rtp.pt/noticias/mundo/comando-ucraniano-denuncia-4-000-violacoes-da-tregua_n1788888",
-     "published": "2027-01-01T11:20+00:00",
-     "summary": "O comando-geral ucraniano denunciou cerca de 4.000 violações da trégua de Ano Novo da Rússia, que realizou ataques nos quais pelo menos três pessoas morreram e onze ficaram feridas."
-    },
-    {
-     "title": "As notícias das 11h",
+     "title": "Papa faz apelo a autoridades de Moçambique após massacre",
      "source": "Observador",
-     "link": "https://observador.pt/programas/noticiario/as-noticias-das-11h-1374/",
-     "published": "2027-01-01T11:14+00:00",
-     "summary": "As notícias na Rádio Observador. Aconteça o que acontecer."
+     "link": "https://observador.pt/2027/01/01/papa-pede-respeito-pela-vida-e-pela-liberdade-religiosa-em-mocambique/",
+     "published": "2027-01-01T13:48+00:00",
+     "summary": "O Papa Leão XIV pediu respeito pela vida e pela liberdade religiosa em Moçambique. Fê-lo durante a oração do Ângelus, na praça de São Pedro."
     },
     {
-     "title": "O nosso Dune preferido é... David Lynch ou Star Wars ?",
-     "source": "Público",
-     "link": "https://www.publico.pt/2027/01/01/culturaipsilon/podcast/dune-preferido-david-lynch-star-wars-2199844",
-     "published": "2027-01-01T11:14+00:00",
-     "summary": "Duna: Parte Três pôs-nos a discutir o mal amado Dune de David Lynch. E já que estávamos com Lynch, fomos até ao seu melhor: não Veludo Azul , não; O Homem Elefante ."
+     "title": "Festas de passagem de ano multiplicaram-se por todo o país",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/pais/festas-de-passagem-de-ano-multiplicaram-se-por-todo-o-pais_v1788905",
+     "published": "2027-01-01T13:44+00:00",
+     "summary": "De norte a sul do país, milhares de pessoas festejaram nas ruas a chegada do Novo Ano. À meia noite, foram revelados os primeiros desejos para 2027."
+    },
+    {
+     "title": "Milhares de pessoas encheram a Baía do Funchal na passagem de ano",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/pais/milhares-de-pessoas-encheram-a-baia-do-funchal-na-passagem-de-ano_v1788904",
+     "published": "2027-01-01T13:41+00:00",
+     "summary": "Foram lançadas 21 toneladas de fogo de artifício. O espetáculo durou 8 minutos."
+    },
+    {
+     "title": "Consumo de eletricidade bate recorde em 2026",
+     "source": "Observador",
+     "link": "https://observador.pt/2027/01/01/consumo-de-eletricidade-bate-recorde-em-2026-com-renovaveis-a-diminuirem-peso-russia-ainda-fornece-gas-natural-a-portugal/",
+     "published": "2027-01-01T13:39+00:00",
+     "summary": "Foi batido mais uma vez recorde no consumo de eletricidade em 2026. Está a crescer desde 2021. No gás natural houve queda de consumo."
+    },
+    {
+     "title": "13h Papa pede atenção a liberdade religiosa em Moçambique",
+     "source": "RTP Notícias",
+     "link": "https://www.rtp.pt/noticias/noticiario-antena1/13h-papa-pede-atencao-a-liberdade-religiosa-em-mocambique_a1_1788903",
+     "published": "2027-01-01T13:26+00:00",
+     "summary": ""
     }
    ],
    "failed_feeds": []
@@ -241,6 +241,20 @@
   "ai": {
    "items": [
     {
+     "title": "Meet the new tech laws of 2027",
+     "source": "The Verge AI",
+     "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "published": "2027-01-01T08:00-05:00",
+     "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic…"
+    },
+    {
+     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+     "source": "Ars Technica AI",
+     "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "published": "2027-01-01T12:00+00:00",
+     "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+    },
+    {
      "title": "2026’s biggest power play",
      "source": "The Verge AI",
      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
@@ -253,46 +267,46 @@
   "labs": {
    "items": [
     {
-     "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
-     "source": "Business Insider",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUx2amRNcGRRX3BaaDFxcmR3QnlZSXhYZFhWVndHa21fSkVXaExmV2xWOHA2NHlyWWpVZTRJQnNnT1NIUVNram8tamRTSXJnU2dnaUQyWlBHZlZkeHB0YTNQd1RfY0JVS0I4ZEVyN2pxXzluSjk4b0ZlMEppRllTdzJTYXVBa2l1VjY5dUJZVHQ0NHVleWlsMWMyZTVvWGNE?oc=5",
-     "published": "2027-01-01T11:11+00:00",
-     "summary": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research Business Insider"
+     "title": "OpenAI confirms its ChatGPT and Codex desktop app uploaded local code diffs despite privacy opt-outs",
+     "source": "OpenTools",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSUxwMUNYREVNZG5vWThkeWZuUmNnM0tjWk9MUFJULVNIV1haZnVfN09pZTk4dHNVQ3hKcld0ZXdHVVZXbzVkOUdKZVhnbVM3aUtiRzg3NTlVNzNMSk9QUVRXdWlURVl4dXFBS3BPTE40Y1RPZ3dhNnZvSVlmelF6QTRZX2lEaU1jR2hR?oc=5",
+     "published": "2027-01-01T13:43+00:00",
+     "summary": "OpenAI confirms its ChatGPT and Codex desktop app uploaded local code diffs despite privacy opt-outs OpenTools"
     },
     {
-     "title": "ChatGPT’s desktop app sent OpenAI private code, even from people who opted out",
-     "source": "Martin Cid Magazine",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRkMzUDZDVlZwQzRYVjdmd1QwSE5KN2wzN2N5THVud3ZwdE1nTTRDMEMzbkYyZnphUl81ZXZ4MzJrYXZILXdhXzRGLWFSQUNWcTdtQmtqalVOS050My1ndU1Pb0tjQlhvbkRLLXVCMWFId25lTE1IQ1hTcDNKZTExX1g5bkRZTXprOTlVc1M4RER2bTFULXBnN1dSa29nbUM0UzdzRkJB?oc=5",
-     "published": "2027-01-01T11:04+00:00",
-     "summary": "ChatGPT’s desktop app sent OpenAI private code, even from people who opted out Martin Cid Magazine"
+     "title": "Anthropic, Micron, Palo Alto Networks and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdHlGT3B5WmY3SU52eUFPMlp2NWlpbDV2WmpHVGJuVnU1S1M1dENvbGg0Y0JhRmNwVHV3UmlNWlp5eTQyb25FQ2FlTjJYUGpTRW5XMkJDQk1zMFF2S2JTLWhab2NFVTBXMm1oajlmTWNZQmkxRTJjMF9OQnBYTlk3YWw3ZGF4c044blhmbUk5OGp3Zm1DX283UmxqeFo2QW4wVkVRZnlCYkxaRHNXX3dMbW5nMURIVkt1ZHVQaHJnbEFLbWlCMGJjMGd6bm9zR0o3a19YWUVuQVFVbTZOeXgwRVlkTHZ0SHVqdkI1ZjhR?oc=5",
+     "published": "2027-01-01T13:43+00:00",
+     "summary": "Anthropic, Micron, Palo Alto Networks and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week Benzinga"
     },
     {
-     "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-     "source": "CNBC",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
-     "published": "2027-01-01T11:00+00:00",
-     "summary": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 CNBC"
+     "title": "Anthropic Launches Claude 3D Builds to Turn Text Prompts into 3D Printable Models",
+     "source": "3D Printing Industry",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHFtMDN0aW1GbUVPbHJ6TWR1b1p2NlRnMHppWng2TWpEQndqNk9YRnNURVU4dmQ0c3N2T0VyTjlnT21uQVJIUkI0M29mVVhOd05QM2VhbndycmcwNmNORGRRQkxMeXNSaFgybzVNVkxLMjJ2b0tmOUJMbmhxZC1DNTZpSkx5VTFUaGhTWXpJY214NmEtbTBsYnVtczlfMnZxMHB1RklqaXhmcU5jY2ktMlY4TFNjdFhVZ1JEbFpPY3dNZGs?oc=5",
+     "published": "2027-01-01T13:43+00:00",
+     "summary": "Anthropic Launches Claude 3D Builds to Turn Text Prompts into 3D Printable Models 3D Printing Industry"
     },
     {
-     "title": "v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
-     "source": "Ollama releases",
-     "link": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
-     "published": "2027-01-01T10:59+00:00",
-     "summary": "Apps moved from a browser download kept their quarantine flag, so macOS ran them from a temporary mount. On upgrade, the old version's mount could outlive it and stop the new one from launching. Clear the flag before in…"
+     "title": "Anthropic's Soaring Stock Could Be the Very Thing Keeping It Out of the S&P 500",
+     "source": "finance.biggo.com",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xQjJzdnRhWTRxQnFSU19IWVRfNnNpRjNuNU9HZVBPZDJScFUyMU9sX3VDR0FVY1plX3lPMXktQXlhWU1Cc2gwOEpfeE5wTG1CeHlsNEJxQUZ1b2tzd0MyQ2ZEbHJ6OXRJQ0I2cVdyUG1uNDMwTXc?oc=5",
+     "published": "2027-01-01T13:35+00:00",
+     "summary": "Anthropic's Soaring Stock Could Be the Very Thing Keeping It Out of the S&P 500 finance.biggo.com"
     },
     {
-     "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
-     "source": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPTTlFd3hncnYxcEd6TmUtdzVJTlRsMnRCTEJmQXNkaGR2RUNwdE5WeHU1N0sxZS04V1lqejVHaGdZTU9kbWdTWUtuWjU5SmxZSE9aMjFpYlBJMFhZSERfTmlRempLUXVDckRIa25ySG13SmQtQS1JeVROQ1JYZDFjRTEzVE9SODlTMjRYTG96UHhOXzBFU0QzaHp2VU5sRkVlemRYYXU0Nzhod2RsRDY0cFlKT3IxcnVzTDFYdzFIbHdYR0p0MmpVQnhxSGFUX0xBSkxJUkFCaFpCRXh5TlN2SWNWSV9oZlg4eWFMeDhJQXhhSEtGa2RzdDRQeExvbWl4Y2NUd0RfSTBJdTJqV2tkUU85b2wydw?oc=5",
-     "published": "2027-01-01T10:42+00:00",
-     "summary": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. The Globe and Mail"
+     "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+     "source": "The Decoder",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5",
+     "published": "2027-01-01T13:23+00:00",
+     "summary": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic The Decoder"
     },
     {
-     "title": "ChatGPT desktop bug sent local code and .env files to OpenAI",
-     "source": "Pasquale Pillitteri",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONXdsSDdlVUlJRVlYdnpUYVNEbzh2cjJMT1RzMXlUekpPY1FxTTdLVDVxMU5KaXNZYmt2M1pMUnFiNVRlcWJNMEk3OWgyMS1jSEJJRVlFVG9pVldCYXJDZkRUOTV2UWdYQ1Y1dURsRGl6TkFRLWZVSEFHUjJZQUpDVmh4dk9wR0VMQ1E?oc=5",
-     "published": "2027-01-01T10:34+00:00",
-     "summary": "ChatGPT desktop bug sent local code and .env files to OpenAI Pasquale Pillitteri"
+     "title": "ChatGPT Desktop Sent Simulated Private Code and Test Passwords to OpenAI After Researchers Simply Typed 'Hi'",
+     "source": "www.techtimes.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOajN1eTQ5eHI4elNqVW9EdktDUWpEQVB0WFN1YzhHQ0hVNTFudXVMYkc3VGwtdXo4THpxWXhDNm5rdFBEdnZ6MHNMV3lVcG8yOFNwY3NBVDFxdHFlUVVDUWZZUmtzU2c3LWF3RGNXNHMyUnB1VDZHZEdiUDUwZk9fT0NvVzJyTEVReU9pLWZKYw?oc=5",
+     "published": "2027-01-01T12:14+00:00",
+     "summary": "ChatGPT Desktop Sent Simulated Private Code and Test Passwords to OpenAI After Researchers Simply Typed 'Hi' www.techtimes.co.uk"
     }
    ],
    "failed_feeds": []
